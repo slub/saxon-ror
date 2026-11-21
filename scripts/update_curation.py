@@ -44,7 +44,7 @@ Two modes:
 
     ``--only <suffix> ...`` narrows the search to the named records. Every other
     record's links are carried over untouched, so the written map is complete
-    either way.
+    either way. Links of records no longer in ``records.json`` are dropped.
 
 default (enrich)
     Reads ``data/curation.json`` and fetches each referenced issue's current
@@ -207,9 +207,16 @@ def seed(existing: dict[str, list[int]], only: list[str] | None = None) -> dict[
     links are carried over untouched, so a narrowed run still writes a complete
     map. An empty (but not ``None``) ``only`` searches nothing -- an empty
     selection means "no records", never "all records".
+
+    Links of records that have left records.json are dropped, in every mode,
+    and the dropped suffixes are printed.
     """
-    merged = {k: list(v) for k, v in existing.items()}
     suffixes = _suffixes()
+    current = set(suffixes)
+    merged = {k: list(v) for k, v in existing.items() if k in current}
+    dropped = sorted(set(existing) - current)
+    if dropped:
+        print(f"  dropped (no longer in records.json): {', '.join(dropped)}")
     if only is not None:
         wanted = set(only)
         suffixes = [sfx for sfx in suffixes if sfx in wanted]
