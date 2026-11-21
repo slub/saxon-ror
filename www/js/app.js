@@ -12,7 +12,9 @@
     dataBase: "data", // resolved at load time
     issues: null, // object: suffix -> [{number,title,state,url}] (best-effort)
     history: null, // object: suffix -> [{version,event,date,url}] (best-effort)
-    openalex: null, // Map: suffix -> entity (lazy, per record)
+    companionMeta: new Map(), // source -> pending or successful metadata load
+    re3data: new Map(), // suffix -> projection record (lazy, successful loads only)
+    detailToken: 0, // bumped per detail render; stale async results compare against it
     filters: { q: "", types: new Set(), city: "", statuses: new Set(["active"]) },
   };
 
@@ -355,6 +357,7 @@
   const EXTID_LABELS = { wikidata: "Wikidata", isni: "ISNI", fundref: "Funder ID (Crossref)", grid: "GRID" };
 
   function renderDetail(sfx) {
+    const token = ++state.detailToken;
     const container = document.getElementById("detail-content");
     container.innerHTML = "";
     const rec = state.byId.get(sfx);
@@ -462,9 +465,14 @@
     container.appendChild(grid);
 
     // OpenAlex panel (lazy)
-    const panel = el("section", { class: "openalex-panel", attrs: { "aria-label": t("openalexTitle") } });
+    const panel = el("section", { class: "companion-panel openalex-panel", attrs: { "aria-label": t("openalexTitle") } });
     container.appendChild(panel);
-    loadOpenalexPanel(rec, panel);
+    loadOpenalexPanel(rec, panel, token);
+
+    // re3data panel (lazy)
+    const r3 = el("section", { class: "companion-panel re3data-panel", attrs: { "aria-label": t("re3dataTitle") } });
+    container.appendChild(r3);
+    loadRe3dataPanel(rec, r3, token);
   }
 
   function nameLine(label, names) {
@@ -642,36 +650,90 @@
     return el("div", { class: "kv" }, [el("span", { class: "k", text: k }), el("span", { class: "v" }, [val])]);
   }
 
+  // ---- Companion metadata (lazy, per source) ----------------------------
+  async function loadCompanionMeta(source) {
+    if (state.companionMeta.has(source)) return state.companionMeta.get(source);
+    const pending = (async () => {
+      try {
+        const r = await fetch(`${state.dataBase}/reuse/${source}/meta.json`, { cache: "no-cache" });
+        if (r.status === 404) return { status: "absent" };
+        if (!r.ok) throw new Error("metadata unavailable");
+        const block = await r.json();
+        const ids = (v) => Array.isArray(v) && v.every((id) => typeof id === "string");
+        if (!block || typeof block.retrieved !== "string" || !ids(block.missing_ror_ids) ||
+            (source === "re3data" && !ids(block.matched_ror_ids))) {
+          throw new Error("invalid companion metadata");
+        }
+        return { status: "ready", block };
+      } catch (_) {
+        return { status: "error" };
+      }
+    })();
+    state.companionMeta.set(source, pending);
+    const result = await pending;
+    if (result.status !== "ready") state.companionMeta.delete(source);
+    return result;
+  }
+
+  function companionSourceLine(source, block, sfx = null) {
+    const url = source === "openalex" ? "https://openalex.org/" : "https://www.re3data.org/";
+    const license = block.license === "CC0-1.0" ? "CC0 1.0" : (block.license || "—");
+    const parts = [
+      el("span", { text: `${t("companionSource")}: ` }),
+      el("a", { text: `${source}.org`, attrs: { href: url, target: "_blank", rel: "noopener" } }),
+      el("span", { text: ` · ${license} · ${t("companionRetrieved")(block.retrieved)}` }),
+    ];
+    if (sfx) {
+      parts.push(el("span", { text: " · " }));
+      parts.push(el("a", {
+        text: t("companionData"),
+        attrs: { href: `${state.dataBase}/reuse/${source}/records/${sfx}.json`, target: "_blank", rel: "noopener" },
+      }));
+    }
+    return el("p", { class: "companion-source" }, parts);
+  }
+
   // ---- OpenAlex (lazy, per record) ---------------------------------------
-  async function loadOpenalexPanel(rec, panel) {
+  async function loadOpenalexPanel(rec, panel, token) {
     panel.appendChild(el("h2", { text: t("openalexTitle") }));
     panel.appendChild(el("p", { class: "derived-note", text: t("openalexDerived") }));
 
-    // Known miss from meta.json → no fetch.
-    const missing = (state.meta && state.meta.reuse && state.meta.reuse.openalex &&
-      state.meta.reuse.openalex.missing_ror_ids) || [];
-    if (missing.includes(rec.id)) {
-      panel.appendChild(el("p", { class: "empty", text: t("openalexNone") }));
-      return;
-    }
-
     const status = el("p", { class: "loading", text: t("openalexLoading") });
     panel.appendChild(status);
-
-    let entity = null;
-    try {
-      const r = await fetch(`${state.dataBase}/reuse/openalex/records/${suffix(rec)}.json`, { cache: "no-cache" });
-      if (r.ok) entity = await r.json();
-    } catch (_) {
-      /* treat as miss */
-    }
-    status.remove();
-
-    if (!entity) {
-      panel.appendChild(el("p", { class: "empty", text: t("openalexNone") }));
+    const meta = await loadCompanionMeta("openalex");
+    if (token !== state.detailToken || !panel.isConnected) return;
+    if (meta.status !== "ready") {
+      status.remove();
+      panel.appendChild(el("p", { class: "empty", text: t(meta.status === "absent" ? "openalexNoCompanion" : "openalexError") }));
       return;
     }
-    renderOpenalex(entity, rec, panel);
+    const block = meta.block;
+    if (block.missing_ror_ids.includes(rec.id)) {
+      status.remove();
+      panel.appendChild(el("p", { class: "empty", text: t("openalexNone") }));
+      panel.appendChild(companionSourceLine("openalex", block));
+      return;
+    }
+    let content = null;
+    let message = "openalexError";
+    try {
+      const r = await fetch(`${state.dataBase}/reuse/openalex/records/${suffix(rec)}.json`, { cache: "no-cache" });
+      if (r.status === 404) message = "openalexUnavailable";
+      if (r.ok) {
+        const entity = await r.json();
+        if (entity && entity.ror === rec.id && typeof entity.id === "string") {
+          const fragment = document.createDocumentFragment();
+          renderOpenalex(entity, rec, fragment);
+          content = fragment;
+        }
+      }
+    } catch (_) {
+      content = null;
+    }
+    if (token !== state.detailToken || !panel.isConnected) return;
+    status.remove();
+    panel.appendChild(content || el("p", { class: "empty", text: t(message) }));
+    panel.appendChild(companionSourceLine("openalex", block));
   }
 
   function renderOpenalex(e, rec, panel) {
@@ -766,6 +828,199 @@
       }
     });
     return svg;
+  }
+
+  // ---- re3data (lazy, per record) ----------------------------------------
+  // Four states stay distinct: no companion, a confirmed miss, a record the
+  // last evaluation did not cover yet, and a failed load.
+  const RE3DATA_ROLES = new Set(["general", "technical", "funding"]);
+  const RE3DATA_TYPES = new Set([
+    "disciplinary", "governmental", "institutional", "multidisciplinary", "project-related", "other",
+  ]);
+
+  // Only http(s) URLs from external data become links; anything else is text.
+  function safeHttpUrl(value) {
+    if (typeof value !== "string" || !value.trim()) return null;
+    try {
+      const u = new URL(value.trim());
+      return u.protocol === "http:" || u.protocol === "https:" ? u.href : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  async function loadRe3dataPanel(rec, panel, token) {
+    panel.appendChild(el("h2", { text: t("re3dataTitle") }));
+    panel.appendChild(el("p", { class: "derived-note", text: t("re3dataDerived") }));
+
+    const status = el("p", { class: "loading", text: t("re3dataLoading") });
+    panel.appendChild(status);
+    const meta = await loadCompanionMeta("re3data");
+    if (token !== state.detailToken || !panel.isConnected) return;
+    if (meta.status !== "ready") {
+      status.remove();
+      panel.appendChild(el("p", { class: "empty", text: t(meta.status === "absent" ? "re3dataNoCompanion" : "re3dataError") }));
+      return;
+    }
+    const block = meta.block;
+    const sfx = suffix(rec);
+    if (block.missing_ror_ids.includes(rec.id)) {
+      status.remove();
+      panel.appendChild(el("p", { class: "empty", text: t("re3dataNone") }));
+      panel.appendChild(companionSourceLine("re3data", block));
+      return;
+    }
+    if (!block.matched_ror_ids.includes(rec.id)) {
+      status.remove();
+      panel.appendChild(el("p", { class: "empty", text: t("re3dataNotEvaluated") }));
+      panel.appendChild(companionSourceLine("re3data", block));
+      return;
+    }
+    try {
+      let data = state.re3data.get(sfx);
+      if (!data) {
+        const r = await fetch(`${state.dataBase}/reuse/re3data/records/${sfx}.json`, { cache: "no-cache" });
+        if (!r.ok) throw new Error("re3data record unavailable");
+        data = await r.json();
+        if (!isRe3dataProjection(data, rec.id)) throw new Error("invalid re3data projection");
+      }
+      if (token !== state.detailToken || !panel.isConnected) return;
+      // Render off-DOM; only a complete result may enter the cache or the page.
+      const content = renderRe3data(data, sfx, block);
+      state.re3data.set(sfx, data);
+      panel.appendChild(content);
+    } catch (_) {
+      if (token !== state.detailToken || !panel.isConnected) return;
+      state.re3data.delete(sfx);
+      panel.appendChild(el("p", { class: "empty", text: t("re3dataError") }));
+      panel.appendChild(companionSourceLine("re3data", block));
+    } finally {
+      status.remove();
+    }
+  }
+
+  // Check identity and structure; scalar fields come from our validated export.
+  function isRe3dataProjection(body, rorId) {
+    const nonempty = (v) => Array.isArray(v) && v.length > 0;
+    return body?.ror_id === rorId && nonempty(body.repositories) && body.repositories.every((repo) =>
+      repo && typeof repo.re3data_id === "string" && typeof repo.name === "string" && repo.name !== "" &&
+      Array.isArray(repo.types) && nonempty(repo.matched_institutions) &&
+      repo.matched_institutions.every((inst) =>
+        inst?.ror_id === rorId && Array.isArray(inst.responsibility_types)
+      )
+    );
+  }
+
+  function renderRe3data(data, sfx, block) {
+    const panel = document.createDocumentFragment();
+    // Repositories still online first, then by name; ids break ties.
+    const repos = data.repositories.slice().sort((a, b) =>
+      (a.offline_date ? 1 : 0) - (b.offline_date ? 1 : 0) ||
+      String(a.name).localeCompare(String(b.name), undefined, { sensitivity: "base" }) ||
+      String(a.re3data_id).localeCompare(String(b.re3data_id))
+    );
+    panel.appendChild(el("p", { class: "r3-count", text: t("re3dataCount")(repos.length) }));
+    const list = el("ul", { class: "r3-list" }, repos.map(re3dataRepo));
+    panel.appendChild(list);
+
+    const roles = new Set();
+    repos.forEach((r) =>
+      (r.matched_institutions || []).forEach((i) => (i.responsibility_types || []).forEach((x) => roles.add(x)))
+    );
+    panel.appendChild(re3dataRoleLegend(roles));
+    panel.appendChild(companionSourceLine("re3data", block, sfx));
+    return panel;
+  }
+
+  function re3dataRepo(repo) {
+    const href = safeHttpUrl(repo.url);
+    const name = href
+      ? el("a", { class: "r3-name", text: repo.name, attrs: { href, target: "_blank", rel: "noopener" } })
+      : el("span", { class: "r3-name", text: repo.name });
+    const head = el("div", { class: "r3-head" }, [name]);
+    const types = (repo.types || []).map((x) => (RE3DATA_TYPES.has(x) ? t(`r3type_${x}`) : x));
+    if (types.length) head.appendChild(el("span", { class: "r3-types", text: types.join(" · ") }));
+
+    const parts = [head];
+    // The schema allows planned dates, so the date is quoted, not interpreted.
+    if (repo.offline_date) {
+      parts.push(el("p", { class: "r3-status", text: t("re3dataOffline")(repo.offline_date) }));
+    }
+    if (repo.closed_date) {
+      parts.push(el("p", { class: "r3-status", text: t("re3dataClosed")(repo.closed_date) }));
+    }
+
+    const entries = repo.matched_institutions || [];
+    entries.forEach((inst) => parts.push(re3dataEntry(inst)));
+
+    const links = el("div", { class: "r3-links" });
+    const entryUrl = safeHttpUrl(repo.re3data_url);
+    if (entryUrl) {
+      links.appendChild(
+        el("a", { class: "chip", text: t("re3dataEntry"), attrs: { href: entryUrl, target: "_blank", rel: "noopener" } })
+      );
+    }
+    // The source path is built from the validated id, not taken from the data.
+    if (/^r3d\d{9}$/.test(repo.re3data_id || "")) {
+      links.appendChild(
+        el("a", {
+          class: "chip",
+          text: t("re3dataSourceXml"),
+          attrs: { href: `${state.dataBase}/reuse/re3data/sources/${repo.re3data_id}.xml`, target: "_blank", rel: "noopener" },
+        })
+      );
+    }
+    parts.push(links);
+    return el("li", { class: "r3-repo" }, parts);
+  }
+
+  // One institution entry carrying this record's ROR id, with its own roles.
+  function re3dataEntry(inst) {
+    const roles = (inst.responsibility_types || []).map((role) =>
+      RE3DATA_ROLES.has(role)
+        ? el("span", { class: `r3-role r3-role-${role}`, text: t(`r3role_${role}`) })
+        : el("span", { class: "r3-role r3-role-other", text: t("r3roleOther")(role) })
+    );
+    if (!roles.length) roles.push(el("span", { class: "r3-role r3-role-none", text: t("r3roleNone") }));
+
+    const rows = [
+      el("div", { class: "r3-roles" }, roles),
+      el("div", { class: "r3-entry-name" }, [
+        el("span", { class: "r3-k", text: `${t("re3dataNamedAs")}: ` }),
+        el("span", { text: inst.name || "—" }),
+      ]),
+    ];
+    const start = inst.responsibility_start_date;
+    const end = inst.responsibility_end_date;
+    if (start || end) {
+      rows.push(
+        el("div", { class: "r3-period" }, [
+          el("span", { class: "r3-k", text: `${t("re3dataPeriod")}: ` }),
+          el("span", { text: `${start || "…"} – ${end || "…"}` }),
+        ])
+      );
+    }
+    return el("div", { class: "r3-entry" }, rows);
+  }
+
+  function re3dataRoleLegend(roles) {
+    const items = [];
+    ["general", "technical", "funding"].forEach((role) => {
+      if (roles.has(role)) {
+        items.push(el("li", {}, [
+          el("span", { class: "r3-legend-term", text: `${t(`r3role_${role}`)}: ` }),
+          el("span", { text: t(`r3roleDef_${role}`) }),
+        ]));
+      }
+    });
+    if ([...roles].some((r) => !RE3DATA_ROLES.has(r))) {
+      items.push(el("li", { text: t("r3roleDef_other") }));
+    }
+    return el("details", { class: "r3-legend" }, [
+      el("summary", { text: t("re3dataRolesHelp") }),
+      el("ul", {}, items),
+      el("p", { text: t("re3dataRolesCaveat") }),
+    ]);
   }
 
   // ---- Router -------------------------------------------------------------
