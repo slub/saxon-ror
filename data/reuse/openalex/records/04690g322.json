@@ -19,14 +19,14 @@
     "Eilenburger Elektrolyse - und Umwelttechnik (Germany)"
   ],
   "repositories": [],
-  "works_count": 15,
-  "works_count_with_children": 15,
-  "works_count_with_children_and_predecessors": 15,
-  "cited_by_count": 67,
+  "works_count": 16,
+  "works_count_with_children": 16,
+  "works_count_with_children_and_predecessors": 16,
+  "cited_by_count": 72,
   "summary_stats": {
-    "2yr_mean_citedness": 0.25,
-    "h_index": 5,
-    "i10_index": 2
+    "2yr_mean_citedness": 0.5,
+    "h_index": 6,
+    "i10_index": 1
   },
   "ids": {
     "openalex": "https://openalex.org/I4210151716",
@@ -57,7 +57,7 @@
       "year": 2025,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 2
+      "cited_by_count": 3
     },
     {
       "year": 2024,
@@ -99,7 +99,7 @@
       "year": 2018,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 2
+      "cited_by_count": 1
     },
     {
       "year": 2017,
@@ -111,13 +111,13 @@
       "year": 2016,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 3
+      "cited_by_count": 4
     },
     {
       "year": 2015,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 3
+      "cited_by_count": 2
     },
     {
       "year": 2014,
@@ -129,14 +129,14 @@
       "year": 2013,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 1
+      "cited_by_count": 0
     }
   ],
   "roles": [
     {
       "role": "institution",
       "id": "https://openalex.org/I4210151716",
-      "works_count": 15
+      "works_count": 16
     }
   ],
   "topics": [
@@ -210,6 +210,24 @@
       "domain": {
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10133",
+      "display_name": "News Media Framing and Political Communication",
+      "count": 1,
+      "score": 0.031599998474121094,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3315",
+        "display_name": "Communication"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
       }
     },
     {
@@ -571,31 +589,13 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T11831",
-      "display_name": "Chemical Synthesis and Reactions",
-      "count": 1,
-      "score": 0.9833999872207642,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1605",
-        "display_name": "Organic Chemistry"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/16",
-        "display_name": "Chemistry"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T12959",
-      "display_name": "Engineering and Materials Science Studies",
-      "value": 3.98e-05,
+      "display_name": "Automotive Lightweight Materials and Body Structures",
+      "value": 3.89e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2210",
         "display_name": "Mechanical Engineering"
@@ -612,7 +612,7 @@
     {
       "id": "https://openalex.org/T14465",
       "display_name": "Leadership, Behavior, and Decision-Making Studies",
-      "value": 3.86e-05,
+      "value": 3.77e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1803",
         "display_name": "Management Science and Operations Research"
@@ -629,7 +629,7 @@
     {
       "id": "https://openalex.org/T13406",
       "display_name": "Human Resources and Workforce",
-      "value": 3.31e-05,
+      "value": 3.2e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3305",
         "display_name": "Geography, Planning and Development"
@@ -646,7 +646,7 @@
     {
       "id": "https://openalex.org/T14392",
       "display_name": "Geoscience and Mining Technology",
-      "value": 2.61e-05,
+      "value": 2.59e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2213",
         "display_name": "Safety, Risk, Reliability and Quality"
@@ -663,7 +663,7 @@
     {
       "id": "https://openalex.org/T13276",
       "display_name": "University-Industry-Government Innovation Models",
-      "value": 1.94e-05,
+      "value": 1.89e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1405",
         "display_name": "Management of Technology and Innovation"
@@ -678,26 +678,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12482",
-      "display_name": "Tunneling and Rock Mechanics",
-      "value": 1.82e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2205",
-        "display_name": "Civil and Structural Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T13171",
       "display_name": "Polymer Science and PVC",
-      "value": 1.82e-05,
+      "value": 1.81e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2507",
         "display_name": "Polymers and Plastics"
@@ -712,9 +695,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12482",
+      "display_name": "Tunneling and Rock Mechanics",
+      "value": 1.79e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2205",
+        "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12780",
       "display_name": "Heavy Metal Pollution Remediation",
-      "value": 1.72e-05,
+      "value": 1.69e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2312",
         "display_name": "Water Science and Technology"
@@ -731,7 +731,7 @@
     {
       "id": "https://openalex.org/T12017",
       "display_name": "Recycling and Waste Management Techniques",
-      "value": 1.71e-05,
+      "value": 1.68e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2311",
         "display_name": "Waste Management and Disposal"
@@ -746,9 +746,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T13766",
+      "display_name": "Media, Journalism, and Communication History",
+      "value": 1.53e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1202",
+        "display_name": "History"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12106",
       "display_name": "Surface Treatment and Residual Stress",
-      "value": 1.38e-05,
+      "value": 1.37e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2210",
         "display_name": "Mechanical Engineering"
@@ -765,7 +782,7 @@
     {
       "id": "https://openalex.org/T11723",
       "display_name": "Optical Coatings and Gratings",
-      "value": 1.29e-05,
+      "value": 1.28e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2508",
         "display_name": "Surfaces, Coatings and Films"
@@ -782,7 +799,7 @@
     {
       "id": "https://openalex.org/T11301",
       "display_name": "Advanced Surface Polishing Techniques",
-      "value": 1.26e-05,
+      "value": 1.24e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2209",
         "display_name": "Industrial and Manufacturing Engineering"
@@ -799,7 +816,7 @@
     {
       "id": "https://openalex.org/T10478",
       "display_name": "Diamond and Carbon-based Materials Research",
-      "value": 1.1e-05,
+      "value": 1.09e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2505",
         "display_name": "Materials Chemistry"
@@ -816,7 +833,7 @@
     {
       "id": "https://openalex.org/T13772",
       "display_name": "Geomechanics and Mining Engineering",
-      "value": 9.8e-06,
+      "value": 9.7e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2211",
         "display_name": "Mechanics of Materials"
@@ -833,7 +850,7 @@
     {
       "id": "https://openalex.org/T10210",
       "display_name": "Advanced oxidation water treatment",
-      "value": 9.1e-06,
+      "value": 9e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2312",
         "display_name": "Water Science and Technology"
@@ -850,7 +867,7 @@
     {
       "id": "https://openalex.org/T13470",
       "display_name": "Surface Treatment and Coatings",
-      "value": 9.1e-06,
+      "value": 9e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2210",
         "display_name": "Mechanical Engineering"
@@ -867,7 +884,7 @@
     {
       "id": "https://openalex.org/T11200",
       "display_name": "Electrodeposition and Electroless Coatings",
-      "value": 9e-06,
+      "value": 8.9e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2508",
         "display_name": "Surfaces, Coatings and Films"
@@ -884,7 +901,7 @@
     {
       "id": "https://openalex.org/T10344",
       "display_name": "Management and Organizational Studies",
-      "value": 8.9e-06,
+      "value": 8.8e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1407",
         "display_name": "Organizational Behavior and Human Resource Management"
@@ -899,26 +916,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12751",
-      "display_name": "Leadership and Management in Organizations",
-      "value": 8.7e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1408",
-        "display_name": "Strategy and Management"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11664",
       "display_name": "Fiber-reinforced polymer composites",
-      "value": 8.5e-06,
+      "value": 8.4e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2210",
         "display_name": "Mechanical Engineering"
@@ -933,9 +933,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12751",
+      "display_name": "Leadership and Management in Organizations",
+      "value": 8.4e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1408",
+        "display_name": "Strategy and Management"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10642",
       "display_name": "Atmospheric-Pressure Plasma Applications",
-      "value": 7.9e-06,
+      "value": 7.8e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/3107",
         "display_name": "Atomic and Molecular Physics, and Optics"
@@ -952,7 +969,7 @@
     {
       "id": "https://openalex.org/T11062",
       "display_name": "Gear and Bearing Dynamics Analysis",
-      "value": 7.8e-06,
+      "value": 7.7e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2210",
         "display_name": "Mechanical Engineering"
@@ -986,7 +1003,7 @@
     {
       "id": "https://openalex.org/T10800",
       "display_name": "Forensic Toxicology and Drug Analysis",
-      "value": 6.5e-06,
+      "value": 6.4e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/3005",
         "display_name": "Toxicology"
@@ -999,23 +1016,6 @@
         "id": "https://openalex.org/domains/1",
         "display_name": "Life Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T11091",
-      "display_name": "Extraction and Separation Processes",
-      "value": 6.2e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2506",
-        "display_name": "Metals and Alloys"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/25",
-        "display_name": "Materials Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
     }
   ],
   "is_super_system": false,
@@ -1023,6 +1023,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210151716",
   "awards_count": 9,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210151716",
-  "updated_date": "2026-11-18T18:22:36",
+  "updated_date": "2026-11-25T18:21:36",
   "created_date": "2022-02-02T04:48:36"
 }

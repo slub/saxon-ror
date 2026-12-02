@@ -19,7 +19,7 @@
   "works_count": 34,
   "works_count_with_children": 34,
   "works_count_with_children_and_predecessors": 34,
-  "cited_by_count": 1015,
+  "cited_by_count": 982,
   "summary_stats": {
     "2yr_mean_citedness": 0.0,
     "h_index": 18,
@@ -48,13 +48,13 @@
       "year": 2026,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 21
+      "cited_by_count": 20
     },
     {
       "year": 2025,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 29
+      "cited_by_count": 30
     },
     {
       "year": 2024,
@@ -84,7 +84,7 @@
       "year": 2020,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 34
+      "cited_by_count": 31
     },
     {
       "year": 2019,
@@ -96,7 +96,7 @@
       "year": 2018,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 29
+      "cited_by_count": 28
     },
     {
       "year": 2017,
@@ -108,13 +108,13 @@
       "year": 2016,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 26
+      "cited_by_count": 28
     },
     {
       "year": 2015,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 23
+      "cited_by_count": 20
     },
     {
       "year": 2014,
@@ -132,7 +132,7 @@
       "year": 2012,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 35
+      "cited_by_count": 32
     }
   ],
   "roles": [
@@ -288,6 +288,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T12120",
+      "display_name": "Air Quality Monitoring and Forecasting",
+      "count": 2,
+      "score": 0.003800000064074993,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2305",
+        "display_name": "Environmental Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10029",
       "display_name": "Climate variability and models",
       "count": 1,
@@ -317,24 +335,6 @@
       "field": {
         "id": "https://openalex.org/fields/15",
         "display_name": "Chemical Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10190",
-      "display_name": "Air Quality and Health Impacts",
-      "count": 1,
-      "score": 0.005900000222027302,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2307",
-        "display_name": "Health, Toxicology and Mutagenesis"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -435,7 +435,7 @@
       "id": "https://openalex.org/T11488",
       "display_name": "Climate Change Communication and Perception",
       "count": 1,
-      "score": 0.7782999873161316,
+      "score": 0.6807000041007996,
       "subfield": {
         "id": "https://openalex.org/subfields/3312",
         "display_name": "Sociology and Political Science"
@@ -486,24 +486,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T12120",
-      "display_name": "Air Quality Monitoring and Forecasting",
-      "count": 1,
-      "score": 0.0035000001080334187,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2305",
-        "display_name": "Environmental Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T12125",
       "display_name": "Aerospace and Aviation Technology",
       "count": 1,
@@ -543,7 +525,7 @@
       "id": "https://openalex.org/T13495",
       "display_name": "Biographical and Historical Analysis",
       "count": 1,
-      "score": 0.019500000402331352,
+      "score": 0.033900000154972076,
       "subfield": {
         "id": "https://openalex.org/subfields/1202",
         "display_name": "History"
@@ -592,13 +574,31 @@
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T14296",
+      "display_name": "Climate Change and Sustainable Development",
+      "count": 1,
+      "score": 0.11309999972581863,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2306",
+        "display_name": "Global and Planetary Change"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T11320",
       "display_name": "Atmospheric Ozone and Climate",
-      "value": 0.0002317,
+      "value": 0.0002285,
       "subfield": {
         "id": "https://openalex.org/subfields/1902",
         "display_name": "Atmospheric Science"
@@ -615,7 +615,7 @@
     {
       "id": "https://openalex.org/T11588",
       "display_name": "Atmospheric and Environmental Gas Dynamics",
-      "value": 0.0001142,
+      "value": 0.0001116,
       "subfield": {
         "id": "https://openalex.org/subfields/2306",
         "display_name": "Global and Planetary Change"
@@ -632,7 +632,7 @@
     {
       "id": "https://openalex.org/T10075",
       "display_name": "Atmospheric chemistry and aerosols",
-      "value": 7.14e-05,
+      "value": 7.02e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1902",
         "display_name": "Atmospheric Science"
@@ -649,7 +649,7 @@
     {
       "id": "https://openalex.org/T12019",
       "display_name": "Calibration and Measurement Techniques",
-      "value": 6.43e-05,
+      "value": 6.36e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -666,7 +666,7 @@
     {
       "id": "https://openalex.org/T10347",
       "display_name": "Atmospheric aerosols and clouds",
-      "value": 4.96e-05,
+      "value": 4.88e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2306",
         "display_name": "Global and Planetary Change"
@@ -683,7 +683,7 @@
     {
       "id": "https://openalex.org/T12615",
       "display_name": "Climate Change and Geoengineering",
-      "value": 4.95e-05,
+      "value": 4.85e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2306",
         "display_name": "Global and Planetary Change"
@@ -700,7 +700,7 @@
     {
       "id": "https://openalex.org/T11276",
       "display_name": "Solar Radiation and Photovoltaics",
-      "value": 2.62e-05,
+      "value": 2.58e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2105",
         "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -715,9 +715,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12120",
+      "display_name": "Air Quality Monitoring and Forecasting",
+      "value": 2.26e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2305",
+        "display_name": "Environmental Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11234",
       "display_name": "Precipitation Measurement and Analysis",
-      "value": 2.04e-05,
+      "value": 2e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1902",
         "display_name": "Atmospheric Science"
@@ -732,26 +749,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T14296",
-      "display_name": "Climate Change and Sustainable Development",
-      "value": 2.01e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2306",
-        "display_name": "Global and Planetary Change"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11225",
       "display_name": "Geothermal Energy Systems and Applications",
-      "value": 2e-05,
+      "value": 1.95e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2105",
         "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -766,9 +766,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T14296",
+      "display_name": "Climate Change and Sustainable Development",
+      "value": 1.95e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2306",
+        "display_name": "Global and Planetary Change"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11488",
       "display_name": "Climate Change Communication and Perception",
-      "value": 1.89e-05,
+      "value": 1.84e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3312",
         "display_name": "Sociology and Political Science"
@@ -785,7 +802,7 @@
     {
       "id": "https://openalex.org/T11992",
       "display_name": "CCD and CMOS Imaging Sensors",
-      "value": 1.33e-05,
+      "value": 1.32e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -802,7 +819,7 @@
     {
       "id": "https://openalex.org/T13641",
       "display_name": "Historical Studies and Socio-cultural Analysis",
-      "value": 1.31e-05,
+      "value": 1.29e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1207",
         "display_name": "History and Philosophy of Science"
@@ -819,44 +836,10 @@
     {
       "id": "https://openalex.org/T11302",
       "display_name": "CO2 Sequestration and Geologic Interactions",
-      "value": 1.18e-05,
+      "value": 1.16e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2305",
         "display_name": "Environmental Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12120",
-      "display_name": "Air Quality Monitoring and Forecasting",
-      "value": 1.15e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2305",
-        "display_name": "Environmental Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T14427",
-      "display_name": "Environmental Monitoring and Data Management",
-      "value": 1.1e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2308",
-        "display_name": "Management, Monitoring, Policy and Law"
       },
       "field": {
         "id": "https://openalex.org/fields/23",
@@ -870,7 +853,7 @@
     {
       "id": "https://openalex.org/T10466",
       "display_name": "Meteorological Phenomena and Simulations",
-      "value": 1.09e-05,
+      "value": 1.08e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1902",
         "display_name": "Atmospheric Science"
@@ -885,9 +868,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T14427",
+      "display_name": "Environmental Monitoring and Data Management",
+      "value": 1.07e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2308",
+        "display_name": "Management, Monitoring, Policy and Law"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11890",
       "display_name": "Scientific Measurement and Uncertainty Evaluation",
-      "value": 9.8e-06,
+      "value": 9.7e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/3105",
         "display_name": "Instrumentation"
@@ -904,7 +904,7 @@
     {
       "id": "https://openalex.org/T11312",
       "display_name": "Soil Moisture and Remote Sensing",
-      "value": 8.6e-06,
+      "value": 8.4e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2305",
         "display_name": "Environmental Engineering"
@@ -921,7 +921,7 @@
     {
       "id": "https://openalex.org/T12125",
       "display_name": "Aerospace and Aviation Technology",
-      "value": 8.3e-06,
+      "value": 8.2e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -950,23 +950,6 @@
       "domain": {
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10190",
-      "display_name": "Air Quality and Health Impacts",
-      "value": 5.5e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2307",
-        "display_name": "Health, Toxicology and Mutagenesis"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
       }
     },
     {
@@ -1019,6 +1002,23 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T13495",
+      "display_name": "Biographical and Historical Analysis",
+      "value": 3.4e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1202",
+        "display_name": "History"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
     }
   ],
   "is_super_system": false,
@@ -1026,6 +1026,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210121493",
   "awards_count": 1,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210121493",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-11-30T18:21:25",
   "created_date": "2022-02-02T04:48:36"
 }

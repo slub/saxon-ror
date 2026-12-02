@@ -19,12 +19,12 @@
     "Center for Interdisciplinary Digital Sciences"
   ],
   "repositories": [],
-  "works_count": 118,
-  "works_count_with_children": 888,
-  "works_count_with_children_and_predecessors": 888,
-  "cited_by_count": 363,
+  "works_count": 120,
+  "works_count_with_children": 893,
+  "works_count_with_children_and_predecessors": 893,
+  "cited_by_count": 369,
   "summary_stats": {
-    "2yr_mean_citedness": 2.225,
+    "2yr_mean_citedness": 2.2,
     "h_index": 10,
     "i10_index": 11
   },
@@ -66,21 +66,21 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 39,
-      "oa_works_count": 35,
-      "cited_by_count": 223
+      "works_count": 41,
+      "oa_works_count": 37,
+      "cited_by_count": 230
     },
     {
       "year": 2025,
       "works_count": 39,
       "oa_works_count": 36,
-      "cited_by_count": 123
+      "cited_by_count": 121
     },
     {
       "year": 2024,
       "works_count": 39,
       "oa_works_count": 33,
-      "cited_by_count": 15
+      "cited_by_count": 16
     },
     {
       "year": 2023,
@@ -93,7 +93,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4405272610",
-      "works_count": 118
+      "works_count": 120
     }
   ],
   "topics": [
@@ -136,7 +136,7 @@
     {
       "id": "https://openalex.org/T11986",
       "display_name": "Scientific Computing and Data Management",
-      "count": 15,
+      "count": 16,
       "score": 0.8291000127792358,
       "subfield": {
         "id": "https://openalex.org/subfields/1802",
@@ -154,11 +154,29 @@
     {
       "id": "https://openalex.org/T10101",
       "display_name": "Cloud Computing and Resource Management",
-      "count": 12,
+      "count": 11,
       "score": 0.9951000213623047,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10715",
+      "display_name": "Distributed and Parallel Computing Systems",
+      "count": 9,
+      "score": 0.8047000169754028,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
       },
       "field": {
         "id": "https://openalex.org/fields/17",
@@ -188,13 +206,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T10715",
-      "display_name": "Distributed and Parallel Computing Systems",
-      "count": 8,
-      "score": 0.8047000169754028,
+      "id": "https://openalex.org/T14098",
+      "display_name": "Energy Efficiency in Computing",
+      "count": 9,
+      "score": 0.9092000126838684,
       "subfield": {
-        "id": "https://openalex.org/subfields/1705",
-        "display_name": "Computer Networks and Communications"
+        "id": "https://openalex.org/subfields/1708",
+        "display_name": "Hardware and Architecture"
       },
       "field": {
         "id": "https://openalex.org/fields/17",
@@ -221,24 +239,6 @@
       "domain": {
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T14098",
-      "display_name": "Energy Efficiency in Computing",
-      "count": 8,
-      "score": 0.9092000126838684,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1708",
-        "display_name": "Hardware and Architecture"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
       }
     },
     {
@@ -458,6 +458,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T10456",
+      "display_name": "Multi-Agent Systems and Negotiation",
+      "count": 3,
+      "score": 0.15860000252723694,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10621",
       "display_name": "Gene Regulatory Network Analysis",
       "count": 3,
@@ -473,24 +491,6 @@
       "domain": {
         "id": "https://openalex.org/domains/1",
         "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10904",
-      "display_name": "Embedded Systems Design Techniques",
-      "count": 3,
-      "score": 0.0005000000237487257,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1708",
-        "display_name": "Hardware and Architecture"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
       }
     },
     {
@@ -552,7 +552,7 @@
     {
       "id": "https://openalex.org/T14320",
       "display_name": "Optics and Image Analysis",
-      "value": 0.0002146,
+      "value": 0.0002102,
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
@@ -569,7 +569,7 @@
     {
       "id": "https://openalex.org/T14201",
       "display_name": "Data Analysis and Archiving",
-      "value": 0.0002003,
+      "value": 0.0001976,
       "subfield": {
         "id": "https://openalex.org/subfields/3312",
         "display_name": "Sociology and Political Science"
@@ -586,7 +586,7 @@
     {
       "id": "https://openalex.org/T13696",
       "display_name": "Technology's Impact on Media",
-      "value": 0.0001751,
+      "value": 0.0001666,
       "subfield": {
         "id": "https://openalex.org/subfields/3315",
         "display_name": "Communication"
@@ -601,26 +601,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11829",
-      "display_name": "Mathematical Biology Tumor Growth",
-      "value": 0.0001329,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2611",
-        "display_name": "Modeling and Simulation"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/26",
-        "display_name": "Mathematics"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T14098",
       "display_name": "Energy Efficiency in Computing",
-      "value": 0.0001314,
+      "value": 0.0001461,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -635,9 +618,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11829",
+      "display_name": "Mathematical Biology Tumor Growth",
+      "value": 0.0001309,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2611",
+        "display_name": "Modeling and Simulation"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/26",
+        "display_name": "Mathematics"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11986",
       "display_name": "Scientific Computing and Data Management",
-      "value": 0.0001129,
+      "value": 0.0001201,
       "subfield": {
         "id": "https://openalex.org/subfields/1802",
         "display_name": "Information Systems and Management"
@@ -654,7 +654,7 @@
     {
       "id": "https://openalex.org/T11839",
       "display_name": "Hormonal Regulation and Hypertension",
-      "value": 0.0001101,
+      "value": 0.0001092,
       "subfield": {
         "id": "https://openalex.org/subfields/2712",
         "display_name": "Endocrinology, Diabetes and Metabolism"
@@ -671,7 +671,7 @@
     {
       "id": "https://openalex.org/T12127",
       "display_name": "Software System Performance and Reliability",
-      "value": 9.69e-05,
+      "value": 9.5e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
         "display_name": "Computer Networks and Communications"
@@ -688,7 +688,7 @@
     {
       "id": "https://openalex.org/T13181",
       "display_name": "Economic and Technological Systems Analysis",
-      "value": 7.23e-05,
+      "value": 6.94e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1405",
         "display_name": "Management of Technology and Innovation"
@@ -705,7 +705,7 @@
     {
       "id": "https://openalex.org/T10054",
       "display_name": "Parallel Computing and Optimization Techniques",
-      "value": 6.4e-05,
+      "value": 6.34e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -722,7 +722,7 @@
     {
       "id": "https://openalex.org/T14067",
       "display_name": "Cloud Computing and Remote Desktop Technologies",
-      "value": 5.68e-05,
+      "value": 5.57e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -737,26 +737,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10101",
-      "display_name": "Cloud Computing and Resource Management",
-      "value": 5.57e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1710",
-        "display_name": "Information Systems"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T13081",
       "display_name": "Digital Education and Society",
-      "value": 5.45e-05,
+      "value": 5.28e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3304",
         "display_name": "Education"
@@ -773,7 +756,7 @@
     {
       "id": "https://openalex.org/T11054",
       "display_name": "Adrenal and Paraganglionic Tumors",
-      "value": 5.31e-05,
+      "value": 5.26e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -788,9 +771,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T10101",
+      "display_name": "Cloud Computing and Resource Management",
+      "value": 5.03e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12592",
       "display_name": "Opinion Dynamics and Social Influence",
-      "value": 4.95e-05,
+      "value": 4.9e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3109",
         "display_name": "Statistical and Nonlinear Physics"
@@ -805,9 +805,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T10715",
+      "display_name": "Distributed and Parallel Computing Systems",
+      "value": 4.6e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11963",
       "display_name": "Impact of Light on Environment and Health",
-      "value": 4.38e-05,
+      "value": 4.31e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2306",
         "display_name": "Global and Planetary Change"
@@ -824,7 +841,7 @@
     {
       "id": "https://openalex.org/T11697",
       "display_name": "Numerical Methods and Algorithms",
-      "value": 4.23e-05,
+      "value": 4.18e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
         "display_name": "Computational Theory and Mathematics"
@@ -841,7 +858,7 @@
     {
       "id": "https://openalex.org/T12761",
       "display_name": "Data Stream Mining Techniques",
-      "value": 4.13e-05,
+      "value": 4.06e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -856,26 +873,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10715",
-      "display_name": "Distributed and Parallel Computing Systems",
-      "value": 4.12e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1705",
-        "display_name": "Computer Networks and Communications"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T12421",
       "display_name": "Adrenal Hormones and Disorders",
-      "value": 4.04e-05,
+      "value": 4e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2712",
         "display_name": "Endocrinology, Diabetes and Metabolism"
@@ -892,7 +892,7 @@
     {
       "id": "https://openalex.org/T14389",
       "display_name": "Innovation, Technology, and Society",
-      "value": 3.89e-05,
+      "value": 3.8e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3312",
         "display_name": "Sociology and Political Science"
@@ -909,7 +909,7 @@
     {
       "id": "https://openalex.org/T11937",
       "display_name": "Research Data Management Practices",
-      "value": 3.26e-05,
+      "value": 3.25e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -926,7 +926,7 @@
     {
       "id": "https://openalex.org/T10621",
       "display_name": "Gene Regulatory Network Analysis",
-      "value": 2.98e-05,
+      "value": 2.97e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1312",
         "display_name": "Molecular Biology"
@@ -941,26 +941,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12690",
-      "display_name": "Cross-Border Cooperation and Integration",
-      "value": 2.98e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3320",
-        "display_name": "Political Science and International Relations"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T12238",
       "display_name": "Green IT and Sustainability",
-      "value": 2.97e-05,
+      "value": 2.91e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -973,6 +956,23 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T12690",
+      "display_name": "Cross-Border Cooperation and Integration",
+      "value": 2.86e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3320",
+        "display_name": "Political Science and International Relations"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
     }
   ],
   "is_super_system": false,
@@ -980,6 +980,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405272610",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405272610",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2026-07-22T03:30:22"
 }

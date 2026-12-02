@@ -18,14 +18,14 @@
     "DBI - Gastechnologisches Institut"
   ],
   "repositories": [],
-  "works_count": 18,
-  "works_count_with_children": 18,
-  "works_count_with_children_and_predecessors": 18,
-  "cited_by_count": 249,
+  "works_count": 19,
+  "works_count_with_children": 19,
+  "works_count_with_children_and_predecessors": 19,
+  "cited_by_count": 251,
   "summary_stats": {
     "2yr_mean_citedness": 9.5,
     "h_index": 8,
-    "i10_index": 7
+    "i10_index": 8
   },
   "ids": {
     "openalex": "https://openalex.org/I4210153763",
@@ -56,7 +56,7 @@
       "year": 2025,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 50
+      "cited_by_count": 51
     },
     {
       "year": 2024,
@@ -78,8 +78,8 @@
     },
     {
       "year": 2021,
-      "works_count": 1,
-      "oa_works_count": 0,
+      "works_count": 2,
+      "oa_works_count": 1,
       "cited_by_count": 14
     },
     {
@@ -98,7 +98,7 @@
       "year": 2018,
       "works_count": 2,
       "oa_works_count": 0,
-      "cited_by_count": 6
+      "cited_by_count": 8
     },
     {
       "year": 2017,
@@ -110,7 +110,7 @@
       "year": 2016,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 8
+      "cited_by_count": 7
     },
     {
       "year": 2015,
@@ -147,7 +147,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210153763",
-      "works_count": 18
+      "works_count": 19
     }
   ],
   "topics": [
@@ -159,6 +159,24 @@
       "subfield": {
         "id": "https://openalex.org/subfields/1503",
         "display_name": "Catalysis"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/15",
+        "display_name": "Chemical Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10967",
+      "display_name": "Carbon Dioxide Capture Technologies",
+      "count": 3,
+      "score": 0.030300000682473183,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1506",
+        "display_name": "Filtration and Separation"
       },
       "field": {
         "id": "https://openalex.org/fields/15",
@@ -188,10 +206,28 @@
       }
     },
     {
+      "id": "https://openalex.org/T12425",
+      "display_name": "Industrial Gas Emission Control",
+      "count": 3,
+      "score": 0.9937000274658203,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2305",
+        "display_name": "Environmental Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10088",
       "display_name": "Thermochemical Biomass Conversion Processes",
       "count": 2,
-      "score": 0.9496999979019165,
+      "score": 0.9750999808311462,
       "subfield": {
         "id": "https://openalex.org/subfields/2103",
         "display_name": "Fuel Technology"
@@ -235,24 +271,6 @@
       "field": {
         "id": "https://openalex.org/fields/21",
         "display_name": "Energy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10967",
-      "display_name": "Carbon Dioxide Capture Technologies",
-      "count": 2,
-      "score": 0.004600000102072954,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1506",
-        "display_name": "Filtration and Separation"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/15",
-        "display_name": "Chemical Engineering"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -307,24 +325,6 @@
       "field": {
         "id": "https://openalex.org/fields/15",
         "display_name": "Chemical Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12425",
-      "display_name": "Industrial Gas Emission Control",
-      "count": 2,
-      "score": 0.9937000274658203,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2305",
-        "display_name": "Environmental Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -443,7 +443,7 @@
       "id": "https://openalex.org/T10360",
       "display_name": "Fluid Dynamics and Turbulent Flows",
       "count": 1,
-      "score": 0.008100000210106373,
+      "score": 0.010200000368058681,
       "subfield": {
         "id": "https://openalex.org/subfields/2206",
         "display_name": "Computational Mechanics"
@@ -479,14 +479,14 @@
       "id": "https://openalex.org/T10553",
       "display_name": "Combustion and flame dynamics",
       "count": 1,
-      "score": 0.9750999808311462,
+      "score": 0.9672999978065491,
       "subfield": {
-        "id": "https://openalex.org/subfields/2206",
-        "display_name": "Computational Mechanics"
+        "id": "https://openalex.org/subfields/1507",
+        "display_name": "Fluid Flow and Transfer Processes"
       },
       "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
+        "id": "https://openalex.org/fields/15",
+        "display_name": "Chemical Engineering"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -606,7 +606,7 @@
     {
       "id": "https://openalex.org/T11302",
       "display_name": "CO2 Sequestration and Geologic Interactions",
-      "value": 3.55e-05,
+      "value": 3.49e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2305",
         "display_name": "Environmental Engineering"
@@ -623,7 +623,7 @@
     {
       "id": "https://openalex.org/T14481",
       "display_name": "Renewable Energy and Sustainability",
-      "value": 3.51e-05,
+      "value": 3.36e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2105",
         "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -640,7 +640,7 @@
     {
       "id": "https://openalex.org/T13758",
       "display_name": "Energy Law and Policy",
-      "value": 3.31e-05,
+      "value": 3.16e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3308",
         "display_name": "Law"
@@ -655,9 +655,43 @@
       }
     },
     {
+      "id": "https://openalex.org/T12425",
+      "display_name": "Industrial Gas Emission Control",
+      "value": 2.92e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2305",
+        "display_name": "Environmental Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10967",
+      "display_name": "Carbon Dioxide Capture Technologies",
+      "value": 2.77e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1506",
+        "display_name": "Filtration and Separation"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/15",
+        "display_name": "Chemical Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10495",
       "display_name": "Catalysts for Methane Reforming",
-      "value": 2.62e-05,
+      "value": 2.61e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1503",
         "display_name": "Catalysis"
@@ -674,7 +708,7 @@
     {
       "id": "https://openalex.org/T11821",
       "display_name": "Odor and Emission Control Technologies",
-      "value": 2.55e-05,
+      "value": 2.5e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1508",
         "display_name": "Process Chemistry and Technology"
@@ -691,7 +725,7 @@
     {
       "id": "https://openalex.org/T11225",
       "display_name": "Geothermal Energy Systems and Applications",
-      "value": 2e-05,
+      "value": 1.95e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2105",
         "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -706,26 +740,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12425",
-      "display_name": "Industrial Gas Emission Control",
-      "value": 1.97e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2305",
-        "display_name": "Environmental Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10892",
       "display_name": "Drilling and Well Engineering",
-      "value": 1.94e-05,
+      "value": 1.92e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2103",
         "display_name": "Fuel Technology"
@@ -742,7 +759,7 @@
     {
       "id": "https://openalex.org/T13584",
       "display_name": "Coal Combustion and Slurry Processing",
-      "value": 1.89e-05,
+      "value": 1.87e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2210",
         "display_name": "Mechanical Engineering"
@@ -757,26 +774,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10967",
-      "display_name": "Carbon Dioxide Capture Technologies",
-      "value": 1.86e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1506",
-        "display_name": "Filtration and Separation"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/15",
-        "display_name": "Chemical Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11362",
       "display_name": "Membrane Separation and Gas Transport",
-      "value": 1.66e-05,
+      "value": 1.65e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1506",
         "display_name": "Filtration and Separation"
@@ -793,7 +793,7 @@
     {
       "id": "https://openalex.org/T12304",
       "display_name": "Radiative Heat Transfer Studies",
-      "value": 1.65e-05,
+      "value": 1.64e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2206",
         "display_name": "Computational Mechanics"
@@ -808,9 +808,43 @@
       }
     },
     {
+      "id": "https://openalex.org/T11802",
+      "display_name": "Chemical Looping and Thermochemical Processes",
+      "value": 1.58e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2103",
+        "display_name": "Fuel Technology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/21",
+        "display_name": "Energy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11825",
+      "display_name": "Catalysis and Oxidation Reactions",
+      "value": 1.54e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1503",
+        "display_name": "Catalysis"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/15",
+        "display_name": "Chemical Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12218",
       "display_name": "Coal and Its By-products",
-      "value": 1.56e-05,
+      "value": 1.53e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1906",
         "display_name": "Geochemistry and Petrology"
@@ -825,43 +859,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11825",
-      "display_name": "Catalysis and Oxidation Reactions",
-      "value": 1.51e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1503",
-        "display_name": "Catalysis"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/15",
-        "display_name": "Chemical Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12129",
-      "display_name": "Global Energy Security and Policy",
-      "value": 1.4e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2100",
-        "display_name": "General Energy"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/21",
-        "display_name": "Energy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T13923",
       "display_name": "Nuclear and radioactivity studies",
-      "value": 1.36e-05,
+      "value": 1.34e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2213",
         "display_name": "Safety, Risk, Reliability and Quality"
@@ -876,9 +876,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12129",
+      "display_name": "Global Energy Security and Policy",
+      "value": 1.32e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2100",
+        "display_name": "General Energy"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/21",
+        "display_name": "Energy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11351",
       "display_name": "Catalysis and Hydrodesulfurization Studies",
-      "value": 1.29e-05,
+      "value": 1.28e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1503",
         "display_name": "Catalysis"
@@ -893,26 +910,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11588",
-      "display_name": "Atmospheric and Environmental Gas Dynamics",
-      "value": 1.27e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2306",
-        "display_name": "Global and Planetary Change"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/23",
-        "display_name": "Environmental Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10353",
       "display_name": "Zeolite Catalysis and Synthesis",
-      "value": 1.22e-05,
+      "value": 1.25e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1604",
         "display_name": "Inorganic Chemistry"
@@ -927,9 +927,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11588",
+      "display_name": "Atmospheric and Environmental Gas Dynamics",
+      "value": 1.24e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2306",
+        "display_name": "Global and Planetary Change"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T14158",
       "display_name": "Optical Systems and Laser Technology",
-      "value": 1.22e-05,
+      "value": 1.2e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -946,7 +963,7 @@
     {
       "id": "https://openalex.org/T11185",
       "display_name": "Integrated Energy Systems Optimization",
-      "value": 1.05e-05,
+      "value": 1.03e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -963,7 +980,7 @@
     {
       "id": "https://openalex.org/T10088",
       "display_name": "Thermochemical Biomass Conversion Processes",
-      "value": 1.01e-05,
+      "value": 1e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2103",
         "display_name": "Fuel Technology"
@@ -980,7 +997,7 @@
     {
       "id": "https://openalex.org/T11774",
       "display_name": "Adsorption and Cooling Systems",
-      "value": 9.9e-06,
+      "value": 9.8e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2210",
         "display_name": "Mechanical Engineering"
@@ -997,7 +1014,7 @@
     {
       "id": "https://openalex.org/T10864",
       "display_name": "Fluid Dynamics and Mixing",
-      "value": 8.9e-06,
+      "value": 8.8e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1507",
         "display_name": "Fluid Flow and Transfer Processes"
@@ -1010,23 +1027,6 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T11007",
-      "display_name": "Hybrid Renewable Energy Systems",
-      "value": 8.8e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2102",
-        "display_name": "Energy Engineering and Power Technology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/21",
-        "display_name": "Energy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
     }
   ],
   "is_super_system": false,
@@ -1034,6 +1034,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210153763",
   "awards_count": 34,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210153763",
-  "updated_date": "2026-11-20T18:22:16",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2022-02-02T04:48:36"
 }

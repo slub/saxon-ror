@@ -19,11 +19,11 @@
   "works_count": 177,
   "works_count_with_children": 177,
   "works_count_with_children_and_predecessors": 177,
-  "cited_by_count": 1857,
+  "cited_by_count": 1873,
   "summary_stats": {
-    "2yr_mean_citedness": 1.4482758620689655,
+    "2yr_mean_citedness": 1.4137931034482758,
     "h_index": 22,
-    "i10_index": 35
+    "i10_index": 36
   },
   "ids": {
     "openalex": "https://openalex.org/I4210097254",
@@ -48,31 +48,31 @@
       "year": 2026,
       "works_count": 8,
       "oa_works_count": 7,
-      "cited_by_count": 181
+      "cited_by_count": 184
     },
     {
       "year": 2025,
       "works_count": 20,
       "oa_works_count": 9,
-      "cited_by_count": 192
+      "cited_by_count": 191
     },
     {
       "year": 2024,
       "works_count": 17,
       "oa_works_count": 7,
-      "cited_by_count": 180
+      "cited_by_count": 181
     },
     {
       "year": 2023,
       "works_count": 12,
       "oa_works_count": 6,
-      "cited_by_count": 146
+      "cited_by_count": 145
     },
     {
       "year": 2022,
       "works_count": 13,
       "oa_works_count": 8,
-      "cited_by_count": 148
+      "cited_by_count": 154
     },
     {
       "year": 2021,
@@ -84,19 +84,19 @@
       "year": 2020,
       "works_count": 6,
       "oa_works_count": 0,
-      "cited_by_count": 112
+      "cited_by_count": 114
     },
     {
       "year": 2019,
       "works_count": 6,
       "oa_works_count": 3,
-      "cited_by_count": 98
+      "cited_by_count": 100
     },
     {
       "year": 2018,
       "works_count": 7,
       "oa_works_count": 1,
-      "cited_by_count": 70
+      "cited_by_count": 71
     },
     {
       "year": 2017,
@@ -114,13 +114,13 @@
       "year": 2015,
       "works_count": 4,
       "oa_works_count": 2,
-      "cited_by_count": 75
+      "cited_by_count": 67
     },
     {
       "year": 2014,
       "works_count": 8,
       "oa_works_count": 3,
-      "cited_by_count": 46
+      "cited_by_count": 49
     },
     {
       "year": 2013,
@@ -132,7 +132,7 @@
       "year": 2012,
       "works_count": 5,
       "oa_works_count": 2,
-      "cited_by_count": 43
+      "cited_by_count": 44
     },
     {
       "year": 2011,
@@ -357,28 +357,10 @@
       "id": "https://openalex.org/T10442",
       "display_name": "Knee injuries and reconstruction techniques",
       "count": 6,
-      "score": 0.9984999895095825,
+      "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10455",
-      "display_name": "Foot and Ankle Surgery",
-      "count": 6,
-      "score": 0.9951000213623047,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2732",
-        "display_name": "Orthopedics and Sports Medicine"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -480,10 +462,28 @@
       }
     },
     {
+      "id": "https://openalex.org/T10455",
+      "display_name": "Foot and Ankle Surgery",
+      "count": 5,
+      "score": 0.9951000213623047,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2732",
+        "display_name": "Orthopedics and Sports Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10528",
       "display_name": "Adipokines, Inflammation, and Metabolic Diseases",
       "count": 5,
-      "score": 0.5278000235557556,
+      "score": 0.4343000054359436,
       "subfield": {
         "id": "https://openalex.org/subfields/2712",
         "display_name": "Endocrinology, Diabetes and Metabolism"
@@ -610,7 +610,7 @@
     {
       "id": "https://openalex.org/T12829",
       "display_name": "Advanced Breast Cancer Therapies",
-      "value": 0.0002184,
+      "value": 0.0002158,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -627,7 +627,7 @@
     {
       "id": "https://openalex.org/T10961",
       "display_name": "Hernia repair and management",
-      "value": 0.0001683,
+      "value": 0.0001659,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -644,7 +644,7 @@
     {
       "id": "https://openalex.org/T13097",
       "display_name": "Male Breast Health Studies",
-      "value": 0.0001588,
+      "value": 0.0001577,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -661,7 +661,7 @@
     {
       "id": "https://openalex.org/T13381",
       "display_name": "Heart rate and cardiovascular health",
-      "value": 0.0001186,
+      "value": 0.0001173,
       "subfield": {
         "id": "https://openalex.org/subfields/2705",
         "display_name": "Cardiology and Cardiovascular Medicine"
@@ -676,26 +676,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T14199",
-      "display_name": "Historical and Scientific Studies",
-      "value": 0.0001148,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2734",
-        "display_name": "Pathology and Forensic Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T12716",
       "display_name": "Congenital Anomalies and Fetal Surgery",
-      "value": 0.0001141,
+      "value": 0.0001128,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -710,9 +693,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T14199",
+      "display_name": "Historical and Scientific Studies",
+      "value": 0.0001115,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2734",
+        "display_name": "Pathology and Forensic Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12333",
       "display_name": "Abdominal Surgery and Complications",
-      "value": 0.0001061,
+      "value": 0.0001045,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -729,7 +729,7 @@
     {
       "id": "https://openalex.org/T13962",
       "display_name": "Omental and Epiploic Conditions",
-      "value": 0.0001047,
+      "value": 0.0001033,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -746,7 +746,7 @@
     {
       "id": "https://openalex.org/T13354",
       "display_name": "Genetics and Physical Performance",
-      "value": 0.0001015,
+      "value": 0.0001005,
       "subfield": {
         "id": "https://openalex.org/subfields/1311",
         "display_name": "Genetics"
@@ -763,7 +763,7 @@
     {
       "id": "https://openalex.org/T12689",
       "display_name": "Silymarin and Mushroom Poisoning",
-      "value": 8.86e-05,
+      "value": 8.78e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2721",
         "display_name": "Hepatology"
@@ -778,26 +778,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10978",
-      "display_name": "Prenatal Screening and Diagnostics",
-      "value": 8.82e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2735",
-        "display_name": "Pediatrics, Perinatology and Child Health"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11258",
       "display_name": "Breast Implant and Reconstruction",
-      "value": 8.79e-05,
+      "value": 8.73e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -812,9 +795,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T10978",
+      "display_name": "Prenatal Screening and Diagnostics",
+      "value": 8.71e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2735",
+        "display_name": "Pediatrics, Perinatology and Child Health"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11134",
       "display_name": "Breast Lesions and Carcinomas",
-      "value": 8.5e-05,
+      "value": 8.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2734",
         "display_name": "Pathology and Forensic Medicine"
@@ -831,7 +831,7 @@
     {
       "id": "https://openalex.org/T10418",
       "display_name": "Pelvic floor disorders treatments",
-      "value": 7.01e-05,
+      "value": 6.94e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2748",
         "display_name": "Urology"
@@ -848,7 +848,7 @@
     {
       "id": "https://openalex.org/T11586",
       "display_name": "Congenital Diaphragmatic Hernia Studies",
-      "value": 6.48e-05,
+      "value": 6.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -865,7 +865,7 @@
     {
       "id": "https://openalex.org/T10183",
       "display_name": "Breast Cancer Treatment Studies",
-      "value": 6.29e-05,
+      "value": 6.25e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1306",
         "display_name": "Cancer Research"
@@ -882,7 +882,7 @@
     {
       "id": "https://openalex.org/T10417",
       "display_name": "Lung Cancer Treatments and Mutations",
-      "value": 6.25e-05,
+      "value": 6.2e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -899,7 +899,7 @@
     {
       "id": "https://openalex.org/T10989",
       "display_name": "Uterine Myomas and Treatments",
-      "value": 5.89e-05,
+      "value": 5.81e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2729",
         "display_name": "Obstetrics and Gynecology"
@@ -916,7 +916,7 @@
     {
       "id": "https://openalex.org/T12587",
       "display_name": "Gestational Trophoblastic Disease Studies",
-      "value": 5.61e-05,
+      "value": 5.55e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2729",
         "display_name": "Obstetrics and Gynecology"
@@ -933,7 +933,7 @@
     {
       "id": "https://openalex.org/T12845",
       "display_name": "Methemoglobinemia and Tumor Lysis Syndrome",
-      "value": 5.51e-05,
+      "value": 5.46e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
         "display_name": "Hematology"
@@ -950,7 +950,7 @@
     {
       "id": "https://openalex.org/T11865",
       "display_name": "Anorectal Disease Treatments and Outcomes",
-      "value": 5.49e-05,
+      "value": 5.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -967,7 +967,7 @@
     {
       "id": "https://openalex.org/T11600",
       "display_name": "Brain Metastases and Treatment",
-      "value": 5.22e-05,
+      "value": 5.18e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -984,7 +984,7 @@
     {
       "id": "https://openalex.org/T12150",
       "display_name": "Intestinal Malrotation and Obstruction Disorders",
-      "value": 4.97e-05,
+      "value": 4.91e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -1001,7 +1001,7 @@
     {
       "id": "https://openalex.org/T12552",
       "display_name": "Fetal and Pediatric Neurological Disorders",
-      "value": 4.93e-05,
+      "value": 4.87e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2735",
         "display_name": "Pediatrics, Perinatology and Child Health"
@@ -1018,7 +1018,7 @@
     {
       "id": "https://openalex.org/T13107",
       "display_name": "Congenital limb and hand anomalies",
-      "value": 4.88e-05,
+      "value": 4.83e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1309",
         "display_name": "Developmental Biology"
@@ -1038,6 +1038,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210097254",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210097254",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2022-02-02T04:48:36"
 }

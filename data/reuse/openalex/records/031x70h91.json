@@ -22,14 +22,14 @@
     "Else Kröner Fresenius Zentrum für Digitale Gesundheit"
   ],
   "repositories": [],
-  "works_count": 789,
-  "works_count_with_children": 789,
-  "works_count_with_children_and_predecessors": 789,
-  "cited_by_count": 19817,
+  "works_count": 808,
+  "works_count_with_children": 808,
+  "works_count_with_children_and_predecessors": 808,
+  "cited_by_count": 20396,
   "summary_stats": {
-    "2yr_mean_citedness": 18.842307692307692,
-    "h_index": 71,
-    "i10_index": 282
+    "2yr_mean_citedness": 18.641509433962263,
+    "h_index": 72,
+    "i10_index": 285
   },
   "ids": {
     "openalex": "https://openalex.org/I4405269091",
@@ -69,33 +69,33 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 231,
-      "oa_works_count": 196,
-      "cited_by_count": 9456
+      "works_count": 247,
+      "oa_works_count": 212,
+      "cited_by_count": 9981
     },
     {
       "year": 2025,
-      "works_count": 237,
+      "works_count": 235,
       "oa_works_count": 185,
-      "cited_by_count": 6519
+      "cited_by_count": 6572
     },
     {
       "year": 2024,
-      "works_count": 161,
-      "oa_works_count": 127,
-      "cited_by_count": 2885
+      "works_count": 166,
+      "oa_works_count": 128,
+      "cited_by_count": 2889
     },
     {
       "year": 2023,
       "works_count": 99,
       "oa_works_count": 75,
-      "cited_by_count": 818
+      "cited_by_count": 812
     },
     {
       "year": 2022,
       "works_count": 49,
       "oa_works_count": 41,
-      "cited_by_count": 130
+      "cited_by_count": 132
     },
     {
       "year": 2021,
@@ -107,21 +107,26 @@
       "year": 2020,
       "works_count": 2,
       "oa_works_count": 1,
-      "cited_by_count": 2
+      "cited_by_count": 4
     }
   ],
   "roles": [
     {
+      "role": "funder",
+      "id": "https://openalex.org/F1853040090",
+      "works_count": 9
+    },
+    {
       "role": "institution",
       "id": "https://openalex.org/I4405269091",
-      "works_count": 789
+      "works_count": 808
     }
   ],
   "topics": [
     {
       "id": "https://openalex.org/T11636",
       "display_name": "Artificial Intelligence in Healthcare and Education",
-      "count": 305,
+      "count": 317,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2718",
@@ -139,7 +144,7 @@
     {
       "id": "https://openalex.org/T10862",
       "display_name": "AI in cancer detection",
-      "count": 194,
+      "count": 196,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
@@ -157,7 +162,7 @@
     {
       "id": "https://openalex.org/T12422",
       "display_name": "Radiomics and Machine Learning in Medical Imaging",
-      "count": 143,
+      "count": 146,
       "score": 0.9965999722480774,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
@@ -175,7 +180,7 @@
     {
       "id": "https://openalex.org/T13702",
       "display_name": "Machine Learning in Healthcare",
-      "count": 82,
+      "count": 85,
       "score": 0.9955999851226807,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
@@ -193,7 +198,7 @@
     {
       "id": "https://openalex.org/T10350",
       "display_name": "Electronic Health Records Systems",
-      "count": 45,
+      "count": 47,
       "score": 0.9976000189781189,
       "subfield": {
         "id": "https://openalex.org/subfields/3605",
@@ -211,7 +216,7 @@
     {
       "id": "https://openalex.org/T11396",
       "display_name": "Artificial Intelligence in Healthcare",
-      "count": 40,
+      "count": 45,
       "score": 0.6553000211715698,
       "subfield": {
         "id": "https://openalex.org/subfields/3605",
@@ -245,6 +250,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "count": 31,
+      "score": 0.8012999892234802,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10916",
       "display_name": "Surgical Simulation and Training",
       "count": 30,
@@ -263,31 +286,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T11714",
-      "display_name": "Multimodal Machine Learning Applications",
-      "count": 30,
-      "score": 0.8012999892234802,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1707",
-        "display_name": "Computer Vision and Pattern Recognition"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10309",
-      "display_name": "Acute Myeloid Leukemia Research",
+      "id": "https://openalex.org/T10158",
+      "display_name": "Cancer Immunotherapy and Biomarkers",
       "count": 29,
       "score": 1.0,
       "subfield": {
-        "id": "https://openalex.org/subfields/2720",
-        "display_name": "Hematology"
+        "id": "https://openalex.org/subfields/2730",
+        "display_name": "Oncology"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -299,13 +304,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T10158",
-      "display_name": "Cancer Immunotherapy and Biomarkers",
-      "count": 28,
+      "id": "https://openalex.org/T10309",
+      "display_name": "Acute Myeloid Leukemia Research",
+      "count": 29,
       "score": 1.0,
       "subfield": {
-        "id": "https://openalex.org/subfields/2730",
-        "display_name": "Oncology"
+        "id": "https://openalex.org/subfields/2720",
+        "display_name": "Hematology"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -355,7 +360,7 @@
     {
       "id": "https://openalex.org/T10052",
       "display_name": "Medical Image Segmentation Techniques",
-      "count": 22,
+      "count": 23,
       "score": 0.9916999936103821,
       "subfield": {
         "id": "https://openalex.org/subfields/1707",
@@ -371,27 +376,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10351",
-      "display_name": "Liver Disease Diagnosis and Treatment",
-      "count": 22,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2721",
-        "display_name": "Hepatology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11446",
       "display_name": "Mobile Health and mHealth Applications",
-      "count": 21,
+      "count": 22,
       "score": 0.9980000257492065,
       "subfield": {
         "id": "https://openalex.org/subfields/3600",
@@ -407,6 +394,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T10351",
+      "display_name": "Liver Disease Diagnosis and Treatment",
+      "count": 21,
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2721",
+        "display_name": "Hepatology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11710",
       "display_name": "Biomedical Text Mining and Ontologies",
       "count": 21,
@@ -414,6 +419,42 @@
       "subfield": {
         "id": "https://openalex.org/subfields/2718",
         "display_name": "Health Informatics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12026",
+      "display_name": "Explainable Artificial Intelligence (XAI)",
+      "count": 21,
+      "score": 0.9990000128746033,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11369",
+      "display_name": "Genetic factors in colorectal cancer",
+      "count": 20,
+      "score": 0.9765999913215637,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2734",
+        "display_name": "Pathology and Forensic Medicine"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -443,46 +484,10 @@
       }
     },
     {
-      "id": "https://openalex.org/T11369",
-      "display_name": "Genetic factors in colorectal cancer",
-      "count": 19,
-      "score": 0.9765999913215637,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2734",
-        "display_name": "Pathology and Forensic Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12026",
-      "display_name": "Explainable Artificial Intelligence (XAI)",
-      "count": 19,
-      "score": 0.9990000128746033,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1702",
-        "display_name": "Artificial Intelligence"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11287",
       "display_name": "Cancer Genomics and Diagnostics",
-      "count": 17,
-      "score": 0.9911999702453613,
+      "count": 18,
+      "score": 0.9779999852180481,
       "subfield": {
         "id": "https://openalex.org/subfields/1306",
         "display_name": "Cancer Research"
@@ -515,13 +520,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T12874",
-      "display_name": "Digital Imaging for Blood Diseases",
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
       "count": 16,
-      "score": 0.9990000128746033,
+      "score": 0.5917999744415283,
       "subfield": {
-        "id": "https://openalex.org/subfields/1707",
-        "display_name": "Computer Vision and Pattern Recognition"
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
       },
       "field": {
         "id": "https://openalex.org/fields/17",
@@ -533,13 +538,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T10028",
-      "display_name": "Topic Modeling",
-      "count": 15,
-      "score": 0.5917999744415283,
+      "id": "https://openalex.org/T12874",
+      "display_name": "Digital Imaging for Blood Diseases",
+      "count": 16,
+      "score": 0.9990000128746033,
       "subfield": {
-        "id": "https://openalex.org/subfields/1702",
-        "display_name": "Artificial Intelligence"
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
       },
       "field": {
         "id": "https://openalex.org/fields/17",
@@ -573,7 +578,7 @@
     {
       "id": "https://openalex.org/T11636",
       "display_name": "Artificial Intelligence in Healthcare and Education",
-      "value": 0.0013154,
+      "value": 0.0013342,
       "subfield": {
         "id": "https://openalex.org/subfields/2718",
         "display_name": "Health Informatics"
@@ -590,7 +595,7 @@
     {
       "id": "https://openalex.org/T10862",
       "display_name": "AI in cancer detection",
-      "value": 0.0010933,
+      "value": 0.001089,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -607,7 +612,7 @@
     {
       "id": "https://openalex.org/T13702",
       "display_name": "Machine Learning in Healthcare",
-      "value": 0.0009943,
+      "value": 0.0010121,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -624,7 +629,7 @@
     {
       "id": "https://openalex.org/T12422",
       "display_name": "Radiomics and Machine Learning in Medical Imaging",
-      "value": 0.0008764,
+      "value": 0.0008847,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -641,7 +646,7 @@
     {
       "id": "https://openalex.org/T12874",
       "display_name": "Digital Imaging for Blood Diseases",
-      "value": 0.0005501,
+      "value": 0.0005397,
       "subfield": {
         "id": "https://openalex.org/subfields/1707",
         "display_name": "Computer Vision and Pattern Recognition"
@@ -658,7 +663,7 @@
     {
       "id": "https://openalex.org/T14396",
       "display_name": "Healthcare Regulation",
-      "value": 0.0005093,
+      "value": 0.0004986,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -675,7 +680,7 @@
     {
       "id": "https://openalex.org/T14029",
       "display_name": "Thoreau and American Literature",
-      "value": 0.0004064,
+      "value": 0.0003926,
       "subfield": {
         "id": "https://openalex.org/subfields/3605",
         "display_name": "Health Information Management"
@@ -692,7 +697,7 @@
     {
       "id": "https://openalex.org/T13953",
       "display_name": "Digital Imaging in Medicine",
-      "value": 0.0003576,
+      "value": 0.0003512,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -709,7 +714,7 @@
     {
       "id": "https://openalex.org/T11710",
       "display_name": "Biomedical Text Mining and Ontologies",
-      "value": 0.0002686,
+      "value": 0.0002633,
       "subfield": {
         "id": "https://openalex.org/subfields/2718",
         "display_name": "Health Informatics"
@@ -724,60 +729,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T13585",
-      "display_name": "Technostress in Professional Settings",
-      "value": 0.000265,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3207",
-        "display_name": "Social Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10916",
-      "display_name": "Surgical Simulation and Training",
-      "value": 0.00026,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2746",
-        "display_name": "Surgery"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11714",
-      "display_name": "Multimodal Machine Learning Applications",
-      "value": 0.0002481,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1707",
-        "display_name": "Computer Vision and Pattern Recognition"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T12026",
       "display_name": "Explainable Artificial Intelligence (XAI)",
-      "value": 0.000241,
+      "value": 0.0002582,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -792,9 +746,60 @@
       }
     },
     {
+      "id": "https://openalex.org/T10916",
+      "display_name": "Surgical Simulation and Training",
+      "value": 0.0002568,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2746",
+        "display_name": "Surgery"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13585",
+      "display_name": "Technostress in Professional Settings",
+      "value": 0.0002544,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3207",
+        "display_name": "Social Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "value": 0.0002505,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10350",
       "display_name": "Electronic Health Records Systems",
-      "value": 0.0002322,
+      "value": 0.0002385,
       "subfield": {
         "id": "https://openalex.org/subfields/3605",
         "display_name": "Health Information Management"
@@ -809,9 +814,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10727",
-      "display_name": "Ultrasound Imaging and Elastography",
-      "value": 0.0002322,
+      "id": "https://openalex.org/T11775",
+      "display_name": "COVID-19 diagnosis using AI",
+      "value": 0.0002363,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -826,9 +831,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11775",
-      "display_name": "COVID-19 diagnosis using AI",
-      "value": 0.0002129,
+      "id": "https://openalex.org/T10727",
+      "display_name": "Ultrasound Imaging and Elastography",
+      "value": 0.0002303,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -845,7 +850,7 @@
     {
       "id": "https://openalex.org/T11834",
       "display_name": "Liver Diseases and Immunity",
-      "value": 0.0001916,
+      "value": 0.0001897,
       "subfield": {
         "id": "https://openalex.org/subfields/2721",
         "display_name": "Hepatology"
@@ -862,7 +867,7 @@
     {
       "id": "https://openalex.org/T13364",
       "display_name": "Digitalization, Law, and Regulation",
-      "value": 0.0001895,
+      "value": 0.0001803,
       "subfield": {
         "id": "https://openalex.org/subfields/3308",
         "display_name": "Law"
@@ -877,26 +882,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T13417",
-      "display_name": "Biomedical Ethics and Regulation",
-      "value": 0.0001651,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2910",
-        "display_name": "Issues, ethics and legal aspects"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/29",
-        "display_name": "Nursing"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11396",
       "display_name": "Artificial Intelligence in Healthcare",
-      "value": 0.0001534,
+      "value": 0.0001697,
       "subfield": {
         "id": "https://openalex.org/subfields/3605",
         "display_name": "Health Information Management"
@@ -911,26 +899,26 @@
       }
     },
     {
-      "id": "https://openalex.org/T12580",
-      "display_name": "Vagus Nerve Stimulation Research",
-      "value": 0.0001503,
+      "id": "https://openalex.org/T13417",
+      "display_name": "Biomedical Ethics and Regulation",
+      "value": 0.0001629,
       "subfield": {
-        "id": "https://openalex.org/subfields/2808",
-        "display_name": "Neurology"
+        "id": "https://openalex.org/subfields/2910",
+        "display_name": "Issues, ethics and legal aspects"
       },
       "field": {
-        "id": "https://openalex.org/fields/28",
-        "display_name": "Neuroscience"
+        "id": "https://openalex.org/fields/29",
+        "display_name": "Nursing"
       },
       "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
       }
     },
     {
       "id": "https://openalex.org/T11446",
       "display_name": "Mobile Health and mHealth Applications",
-      "value": 0.0001496,
+      "value": 0.0001536,
       "subfield": {
         "id": "https://openalex.org/subfields/3600",
         "display_name": "General Health Professions"
@@ -945,46 +933,63 @@
       }
     },
     {
-      "id": "https://openalex.org/T14512",
-      "display_name": "Technology and Human Factors in Education and Health",
-      "value": 0.0001476,
+      "id": "https://openalex.org/T13295",
+      "display_name": "Safety Systems Engineering in Autonomy",
+      "value": 0.0001515,
       "subfield": {
-        "id": "https://openalex.org/subfields/2739",
-        "display_name": "Public Health, Environmental and Occupational Health"
+        "id": "https://openalex.org/subfields/2213",
+        "display_name": "Safety, Risk, Reliability and Quality"
       },
       "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
       },
       "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11738",
-      "display_name": "Ultrasound in Clinical Applications",
-      "value": 0.0001457,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2706",
-        "display_name": "Critical Care and Intensive Care Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
       }
     },
     {
       "id": "https://openalex.org/T11369",
       "display_name": "Genetic factors in colorectal cancer",
-      "value": 0.0001441,
+      "value": 0.0001507,
       "subfield": {
         "id": "https://openalex.org/subfields/2734",
         "display_name": "Pathology and Forensic Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12580",
+      "display_name": "Vagus Nerve Stimulation Research",
+      "value": 0.0001487,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2808",
+        "display_name": "Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/28",
+        "display_name": "Neuroscience"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T14512",
+      "display_name": "Technology and Human Factors in Education and Health",
+      "value": 0.0001448,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2739",
+        "display_name": "Public Health, Environmental and Occupational Health"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -1001,6 +1006,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405269091",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405269091",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2026-06-25T03:30:22"
 }

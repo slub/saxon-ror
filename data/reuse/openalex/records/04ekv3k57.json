@@ -22,7 +22,7 @@
   "works_count": 1,
   "works_count_with_children": 1,
   "works_count_with_children_and_predecessors": 1,
-  "cited_by_count": 25,
+  "cited_by_count": 24,
   "summary_stats": {
     "2yr_mean_citedness": 0.0,
     "h_index": 1,
@@ -99,14 +99,14 @@
       "year": 2012,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 4
+      "cited_by_count": 3
     }
   ],
   "roles": [
     {
       "role": "funder",
       "id": "https://openalex.org/F4320323752",
-      "works_count": 1064
+      "works_count": 1309
     },
     {
       "role": "institution",
@@ -172,23 +172,6 @@
   ],
   "topic_share": [
     {
-      "id": "https://openalex.org/T10458",
-      "display_name": "Bladder and Urothelial Cancer Treatments",
-      "value": 6.9e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2746",
-        "display_name": "Surgery"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10760",
       "display_name": "Pancreatitis Pathology and Treatment",
       "value": 6.9e-06,
@@ -206,9 +189,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T10458",
+      "display_name": "Bladder and Urothelial Cancer Treatments",
+      "value": 6.8e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2746",
+        "display_name": "Surgery"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10231",
       "display_name": "Pancreatic and Hepatic Oncology Research",
-      "value": 4.7e-06,
+      "value": 4.6e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -228,6 +228,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210136162",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210136162",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2022-02-02T04:48:36"
 }

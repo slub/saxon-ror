@@ -26,7 +26,7 @@
   "cited_by_count": 110,
   "summary_stats": {
     "2yr_mean_citedness": 1.6666666666666667,
-    "h_index": 6,
+    "h_index": 5,
     "i10_index": 2
   },
   "ids": {
@@ -52,7 +52,7 @@
       "year": 2026,
       "works_count": 2,
       "oa_works_count": 1,
-      "cited_by_count": 7
+      "cited_by_count": 8
     },
     {
       "year": 2025,
@@ -70,7 +70,7 @@
       "year": 2023,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 21
+      "cited_by_count": 22
     },
     {
       "year": 2022,
@@ -82,25 +82,25 @@
       "year": 2021,
       "works_count": 2,
       "oa_works_count": 1,
-      "cited_by_count": 17
+      "cited_by_count": 16
     },
     {
       "year": 2020,
       "works_count": 3,
       "oa_works_count": 1,
-      "cited_by_count": 6
+      "cited_by_count": 5
     },
     {
       "year": 2019,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 6
+      "cited_by_count": 5
     },
     {
       "year": 2018,
       "works_count": 4,
       "oa_works_count": 0,
-      "cited_by_count": 0
+      "cited_by_count": 1
     }
   ],
   "roles": [
@@ -169,7 +169,7 @@
       "id": "https://openalex.org/T10003",
       "display_name": "Innovation and Knowledge Management",
       "count": 2,
-      "score": 0.47119998931884766,
+      "score": 0.48190000653266907,
       "subfield": {
         "id": "https://openalex.org/subfields/1408",
         "display_name": "Strategy and Management"
@@ -259,7 +259,7 @@
       "id": "https://openalex.org/T10763",
       "display_name": "Digital Transformation in Industry",
       "count": 2,
-      "score": 0.04780000075697899,
+      "score": 0.017100000753998756,
       "subfield": {
         "id": "https://openalex.org/subfields/2209",
         "display_name": "Industrial and Manufacturing Engineering"
@@ -418,24 +418,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T11024",
-      "display_name": "Information Systems Theories and Implementation",
-      "count": 1,
-      "score": 0.03280000016093254,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1404",
-        "display_name": "Management Information Systems"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11398",
       "display_name": "Hand Gesture Recognition Systems",
       "count": 1,
@@ -529,7 +511,7 @@
       "id": "https://openalex.org/T12445",
       "display_name": "Twentieth Century Scientific Developments",
       "count": 1,
-      "score": 0.26100000739097595,
+      "score": 0.2619999945163727,
       "subfield": {
         "id": "https://openalex.org/subfields/1207",
         "display_name": "History and Philosophy of Science"
@@ -560,13 +542,31 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T12797",
+      "display_name": "History of Computing Technologies",
+      "count": 1,
+      "score": 0.33640000224113464,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1706",
+        "display_name": "Computer Science Applications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T14147",
       "display_name": "Innovative Approaches in Technology and Social Development",
-      "value": 8.6e-05,
+      "value": 8.37e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1405",
         "display_name": "Management of Technology and Innovation"
@@ -583,7 +583,7 @@
     {
       "id": "https://openalex.org/T11114",
       "display_name": "Service and Product Innovation",
-      "value": 8.1e-05,
+      "value": 7.85e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1406",
         "display_name": "Marketing"
@@ -600,7 +600,7 @@
     {
       "id": "https://openalex.org/T10679",
       "display_name": "Service-Oriented Architecture and Web Services",
-      "value": 3.86e-05,
+      "value": 3.79e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -617,7 +617,7 @@
     {
       "id": "https://openalex.org/T12445",
       "display_name": "Twentieth Century Scientific Developments",
-      "value": 3.4e-05,
+      "value": 3.35e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1207",
         "display_name": "History and Philosophy of Science"
@@ -634,7 +634,7 @@
     {
       "id": "https://openalex.org/T12797",
       "display_name": "History of Computing Technologies",
-      "value": 3.06e-05,
+      "value": 3.01e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1706",
         "display_name": "Computer Science Applications"
@@ -649,9 +649,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T13722",
+      "display_name": "Ergonomics and Human Factors",
+      "value": 2.91e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3307",
+        "display_name": "Human Factors and Ergonomics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T14512",
       "display_name": "Technology and Human Factors in Education and Health",
-      "value": 2.46e-05,
+      "value": 2.41e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -668,7 +685,7 @@
     {
       "id": "https://openalex.org/T12863",
       "display_name": "Web and Library Services",
-      "value": 2.22e-05,
+      "value": 2.15e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
@@ -685,7 +702,7 @@
     {
       "id": "https://openalex.org/T13276",
       "display_name": "University-Industry-Government Innovation Models",
-      "value": 1.94e-05,
+      "value": 1.89e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1405",
         "display_name": "Management of Technology and Innovation"
@@ -700,26 +717,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11024",
-      "display_name": "Information Systems Theories and Implementation",
-      "value": 1.49e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1404",
-        "display_name": "Management Information Systems"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10763",
       "display_name": "Digital Transformation in Industry",
-      "value": 1.46e-05,
+      "value": 1.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2209",
         "display_name": "Industrial and Manufacturing Engineering"
@@ -736,7 +736,7 @@
     {
       "id": "https://openalex.org/T12000",
       "display_name": "Systems Engineering Methodologies and Applications",
-      "value": 1.39e-05,
+      "value": 1.36e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2207",
         "display_name": "Control and Systems Engineering"
@@ -753,7 +753,7 @@
     {
       "id": "https://openalex.org/T13641",
       "display_name": "Historical Studies and Socio-cultural Analysis",
-      "value": 1.31e-05,
+      "value": 1.29e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1207",
         "display_name": "History and Philosophy of Science"
@@ -770,7 +770,7 @@
     {
       "id": "https://openalex.org/T11711",
       "display_name": "COVID-19 Pandemic Impacts",
-      "value": 1.3e-05,
+      "value": 1.27e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2002",
         "display_name": "Economics and Econometrics"
@@ -787,7 +787,7 @@
     {
       "id": "https://openalex.org/T12601",
       "display_name": "Web Applications and Data Management",
-      "value": 1.25e-05,
+      "value": 1.21e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -804,7 +804,7 @@
     {
       "id": "https://openalex.org/T11550",
       "display_name": "Text and Document Classification Technologies",
-      "value": 1.16e-05,
+      "value": 1.13e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -821,7 +821,7 @@
     {
       "id": "https://openalex.org/T11398",
       "display_name": "Hand Gesture Recognition Systems",
-      "value": 1.15e-05,
+      "value": 1.12e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1709",
         "display_name": "Human-Computer Interaction"
@@ -838,7 +838,7 @@
     {
       "id": "https://openalex.org/T10350",
       "display_name": "Electronic Health Records Systems",
-      "value": 1.03e-05,
+      "value": 1.01e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3605",
         "display_name": "Health Information Management"
@@ -855,7 +855,7 @@
     {
       "id": "https://openalex.org/T10286",
       "display_name": "Information Retrieval and Search Behavior",
-      "value": 1.02e-05,
+      "value": 1e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -872,7 +872,7 @@
     {
       "id": "https://openalex.org/T10003",
       "display_name": "Innovation and Knowledge Management",
-      "value": 9.1e-06,
+      "value": 8.9e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1408",
         "display_name": "Strategy and Management"
@@ -889,7 +889,7 @@
     {
       "id": "https://openalex.org/T10789",
       "display_name": "Interactive and Immersive Displays",
-      "value": 8.6e-06,
+      "value": 8.4e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1709",
         "display_name": "Human-Computer Interaction"
@@ -906,7 +906,7 @@
     {
       "id": "https://openalex.org/T11636",
       "display_name": "Artificial Intelligence in Healthcare and Education",
-      "value": 8.6e-06,
+      "value": 8.4e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2718",
         "display_name": "Health Informatics"
@@ -923,7 +923,7 @@
     {
       "id": "https://openalex.org/T11536",
       "display_name": "Consumer Retail Behavior Studies",
-      "value": 8.2e-06,
+      "value": 7.8e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1406",
         "display_name": "Marketing"
@@ -940,7 +940,7 @@
     {
       "id": "https://openalex.org/T10912",
       "display_name": "Telemedicine and Telehealth Implementation",
-      "value": 7.7e-06,
+      "value": 7.6e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -957,7 +957,7 @@
     {
       "id": "https://openalex.org/T10609",
       "display_name": "Digital Marketing and Social Media",
-      "value": 7.4e-06,
+      "value": 7.1e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1406",
         "display_name": "Marketing"
@@ -974,7 +974,7 @@
     {
       "id": "https://openalex.org/T10648",
       "display_name": "Virtual Reality Applications and Impacts",
-      "value": 7.2e-06,
+      "value": 7e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1709",
         "display_name": "Human-Computer Interaction"
@@ -994,6 +994,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405260981",
   "awards_count": 4,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405260981",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2026-01-21T21:21:40"
 }
