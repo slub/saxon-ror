@@ -19,12 +19,12 @@
     "German Centre for Astrophysics"
   ],
   "repositories": [],
-  "works_count": 102,
-  "works_count_with_children": 102,
-  "works_count_with_children_and_predecessors": 102,
-  "cited_by_count": 547,
+  "works_count": 110,
+  "works_count_with_children": 110,
+  "works_count_with_children_and_predecessors": 110,
+  "cited_by_count": 581,
   "summary_stats": {
-    "2yr_mean_citedness": 4.142857142857143,
+    "2yr_mean_citedness": 3.875,
     "h_index": 12,
     "i10_index": 15
   },
@@ -49,27 +49,27 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 65,
-      "oa_works_count": 61,
-      "cited_by_count": 441
+      "works_count": 71,
+      "oa_works_count": 67,
+      "cited_by_count": 472
     },
     {
       "year": 2025,
-      "works_count": 28,
-      "oa_works_count": 27,
-      "cited_by_count": 97
+      "works_count": 29,
+      "oa_works_count": 28,
+      "cited_by_count": 101
     },
     {
       "year": 2024,
-      "works_count": 6,
-      "oa_works_count": 6,
+      "works_count": 7,
+      "oa_works_count": 7,
       "cited_by_count": 7
     },
     {
       "year": 2023,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 1
+      "cited_by_count": 0
     },
     {
       "year": 2022,
@@ -82,10 +82,28 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4405266855",
-      "works_count": 102
+      "works_count": 110
     }
   ],
   "topics": [
+    {
+      "id": "https://openalex.org/T10026",
+      "display_name": "Galaxies: Formation, Evolution, Phenomena",
+      "count": 32,
+      "score": 0.9994999766349792,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3103",
+        "display_name": "Astronomy and Astrophysics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
     {
       "id": "https://openalex.org/T10039",
       "display_name": "Stellar, planetary, and galactic studies",
@@ -105,27 +123,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10026",
-      "display_name": "Galaxies: Formation, Evolution, Phenomena",
-      "count": 28,
-      "score": 0.9994999766349792,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3103",
-        "display_name": "Astronomy and Astrophysics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10744",
       "display_name": "Astrophysical Phenomena and Observations",
-      "count": 20,
+      "count": 22,
       "score": 0.9980000257492065,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
@@ -143,7 +143,7 @@
     {
       "id": "https://openalex.org/T10463",
       "display_name": "Pulsars and Gravitational Waves Research",
-      "count": 18,
+      "count": 20,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
@@ -161,7 +161,7 @@
     {
       "id": "https://openalex.org/T10477",
       "display_name": "Astrophysics and Star Formation Studies",
-      "count": 17,
+      "count": 19,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
@@ -179,7 +179,7 @@
     {
       "id": "https://openalex.org/T12450",
       "display_name": "Radio Astronomy Observations and Technology",
-      "count": 15,
+      "count": 16,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
@@ -197,8 +197,8 @@
     {
       "id": "https://openalex.org/T12917",
       "display_name": "Astronomy and Astrophysical Research",
-      "count": 14,
-      "score": 0.9595000147819519,
+      "count": 16,
+      "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/3105",
         "display_name": "Instrumentation"
@@ -215,7 +215,7 @@
     {
       "id": "https://openalex.org/T10818",
       "display_name": "Astrophysics and Cosmic Phenomena",
-      "count": 12,
+      "count": 13,
       "score": 0.9932000041007996,
       "subfield": {
         "id": "https://openalex.org/subfields/3106",
@@ -231,9 +231,27 @@
       }
     },
     {
+      "id": "https://openalex.org/T11323",
+      "display_name": "Gamma-ray bursts and supernovae",
+      "count": 12,
+      "score": 0.9965999722480774,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3103",
+        "display_name": "Astronomy and Astrophysics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10095",
       "display_name": "Cosmology and Gravitation Theories",
-      "count": 10,
+      "count": 11,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
@@ -251,29 +269,11 @@
     {
       "id": "https://openalex.org/T11090",
       "display_name": "Dark Matter and Cosmic Phenomena",
-      "count": 10,
+      "count": 11,
       "score": 0.9775000214576721,
       "subfield": {
         "id": "https://openalex.org/subfields/3106",
         "display_name": "Nuclear and High Energy Physics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11323",
-      "display_name": "Gamma-ray bursts and supernovae",
-      "count": 10,
-      "score": 0.9965999722480774,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3103",
-        "display_name": "Astronomy and Astrophysics"
       },
       "field": {
         "id": "https://openalex.org/fields/31",
@@ -357,6 +357,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T11484",
+      "display_name": "Adaptive optics and wavefront sensing",
+      "count": 6,
+      "score": 0.8935999870300293,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3107",
+        "display_name": "Atomic and Molecular Physics, and Optics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11701",
       "display_name": "Space Satellite Systems and Control",
       "count": 6,
@@ -368,24 +386,6 @@
       "field": {
         "id": "https://openalex.org/fields/22",
         "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11484",
-      "display_name": "Adaptive optics and wavefront sensing",
-      "count": 5,
-      "score": 0.8935999870300293,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3107",
-        "display_name": "Atomic and Molecular Physics, and Optics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -429,6 +429,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T10688",
+      "display_name": "Image and Signal Denoising Methods",
+      "count": 4,
+      "score": 0.1648000031709671,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10921",
       "display_name": "Neutrino Physics Research",
       "count": 4,
@@ -440,6 +458,24 @@
       "field": {
         "id": "https://openalex.org/fields/31",
         "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11992",
+      "display_name": "CCD and CMOS Imaging Sensors",
+      "count": 4,
+      "score": 0.8794000148773193,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -488,48 +524,12 @@
       "count": 3,
       "score": 0.9682999849319458,
       "subfield": {
-        "id": "https://openalex.org/subfields/1702",
-        "display_name": "Artificial Intelligence"
+        "id": "https://openalex.org/subfields/3107",
+        "display_name": "Atomic and Molecular Physics, and Optics"
       },
       "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10688",
-      "display_name": "Image and Signal Denoising Methods",
-      "count": 3,
-      "score": 0.1648000031709671,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1707",
-        "display_name": "Computer Vision and Pattern Recognition"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11757",
-      "display_name": "Seismic Waves and Analysis",
-      "count": 3,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1908",
-        "display_name": "Geophysics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/19",
-        "display_name": "Earth and Planetary Sciences"
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -541,7 +541,7 @@
     {
       "id": "https://openalex.org/T12450",
       "display_name": "Radio Astronomy Observations and Technology",
-      "value": 0.0003002,
+      "value": 0.0003192,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -558,7 +558,7 @@
     {
       "id": "https://openalex.org/T14163",
       "display_name": "Astronomical Observations and Instrumentation",
-      "value": 0.0001979,
+      "value": 0.0001957,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -575,7 +575,7 @@
     {
       "id": "https://openalex.org/T10463",
       "display_name": "Pulsars and Gravitational Waves Research",
-      "value": 0.0001527,
+      "value": 0.000169,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -592,7 +592,7 @@
     {
       "id": "https://openalex.org/T13898",
       "display_name": "Diverse Interdisciplinary Research Studies",
-      "value": 0.0001356,
+      "value": 0.0001324,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -609,7 +609,7 @@
     {
       "id": "https://openalex.org/T11090",
       "display_name": "Dark Matter and Cosmic Phenomena",
-      "value": 0.0001004,
+      "value": 0.0001102,
       "subfield": {
         "id": "https://openalex.org/subfields/3106",
         "display_name": "Nuclear and High Energy Physics"
@@ -624,9 +624,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10026",
-      "display_name": "Galaxies: Formation, Evolution, Phenomena",
-      "value": 8.63e-05,
+      "id": "https://openalex.org/T11323",
+      "display_name": "Gamma-ray bursts and supernovae",
+      "value": 0.0001004,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -641,9 +641,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11323",
-      "display_name": "Gamma-ray bursts and supernovae",
-      "value": 8.37e-05,
+      "id": "https://openalex.org/T10026",
+      "display_name": "Galaxies: Formation, Evolution, Phenomena",
+      "value": 9.91e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -660,7 +660,7 @@
     {
       "id": "https://openalex.org/T10744",
       "display_name": "Astrophysical Phenomena and Observations",
-      "value": 8.3e-05,
+      "value": 9.16e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -677,7 +677,7 @@
     {
       "id": "https://openalex.org/T10477",
       "display_name": "Astrophysics and Star Formation Studies",
-      "value": 7.86e-05,
+      "value": 8.85e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -694,7 +694,7 @@
     {
       "id": "https://openalex.org/T10818",
       "display_name": "Astrophysics and Cosmic Phenomena",
-      "value": 7.04e-05,
+      "value": 7.64e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3106",
         "display_name": "Nuclear and High Energy Physics"
@@ -711,7 +711,7 @@
     {
       "id": "https://openalex.org/T13885",
       "display_name": "Geophysics and Sensor Technology",
-      "value": 6.58e-05,
+      "value": 6.5e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1908",
         "display_name": "Geophysics"
@@ -728,7 +728,7 @@
     {
       "id": "https://openalex.org/T10039",
       "display_name": "Stellar, planetary, and galactic studies",
-      "value": 6.41e-05,
+      "value": 6.43e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -743,9 +743,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11992",
+      "display_name": "CCD and CMOS Imaging Sensors",
+      "value": 5.29e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11701",
       "display_name": "Space Satellite Systems and Control",
-      "value": 5.11e-05,
+      "value": 5.05e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -762,7 +779,7 @@
     {
       "id": "https://openalex.org/T10095",
       "display_name": "Cosmology and Gravitation Theories",
-      "value": 4.47e-05,
+      "value": 4.93e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3103",
         "display_name": "Astronomy and Astrophysics"
@@ -779,7 +796,7 @@
     {
       "id": "https://openalex.org/T10611",
       "display_name": "Organic Light-Emitting Diodes Research",
-      "value": 4.44e-05,
+      "value": 4.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -796,7 +813,7 @@
     {
       "id": "https://openalex.org/T11963",
       "display_name": "Impact of Light on Environment and Health",
-      "value": 4.38e-05,
+      "value": 4.31e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2306",
         "display_name": "Global and Planetary Change"
@@ -813,7 +830,7 @@
     {
       "id": "https://openalex.org/T13650",
       "display_name": "Computational Physics and Python Applications",
-      "value": 4.08e-05,
+      "value": 4.02e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1712",
         "display_name": "Software"
@@ -828,16 +845,16 @@
       }
     },
     {
-      "id": "https://openalex.org/T11992",
-      "display_name": "CCD and CMOS Imaging Sensors",
-      "value": 3.99e-05,
+      "id": "https://openalex.org/T12917",
+      "display_name": "Astronomy and Astrophysical Research",
+      "value": 3.95e-05,
       "subfield": {
-        "id": "https://openalex.org/subfields/2208",
-        "display_name": "Electrical and Electronic Engineering"
+        "id": "https://openalex.org/subfields/3105",
+        "display_name": "Instrumentation"
       },
       "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -847,7 +864,7 @@
     {
       "id": "https://openalex.org/T13062",
       "display_name": "Cognitive Computing and Networks",
-      "value": 3.97e-05,
+      "value": 3.91e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -855,23 +872,6 @@
       "field": {
         "id": "https://openalex.org/fields/17",
         "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12917",
-      "display_name": "Astronomy and Astrophysical Research",
-      "value": 3.45e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3105",
-        "display_name": "Instrumentation"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -898,7 +898,7 @@
     {
       "id": "https://openalex.org/T13021",
       "display_name": "Geology and Environmental Impact Studies",
-      "value": 3.08e-05,
+      "value": 2.99e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2305",
         "display_name": "Environmental Engineering"
@@ -915,7 +915,7 @@
     {
       "id": "https://openalex.org/T14214",
       "display_name": "Space Exploration and Technology",
-      "value": 3.02e-05,
+      "value": 2.98e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -932,7 +932,7 @@
     {
       "id": "https://openalex.org/T10921",
       "display_name": "Neutrino Physics Research",
-      "value": 2.97e-05,
+      "value": 2.96e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3106",
         "display_name": "Nuclear and High Energy Physics"
@@ -949,7 +949,7 @@
     {
       "id": "https://openalex.org/T12238",
       "display_name": "Green IT and Sustainability",
-      "value": 2.97e-05,
+      "value": 2.91e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -969,6 +969,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405266855",
   "awards_count": 2,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405266855",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2026-06-04T03:30:29"
 }

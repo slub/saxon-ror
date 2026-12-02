@@ -19,9 +19,9 @@
   "works_count": 88,
   "works_count_with_children": 88,
   "works_count_with_children_and_predecessors": 88,
-  "cited_by_count": 1184,
+  "cited_by_count": 1174,
   "summary_stats": {
-    "2yr_mean_citedness": 4.0,
+    "2yr_mean_citedness": 4.25,
     "h_index": 15,
     "i10_index": 18
   },
@@ -48,67 +48,67 @@
       "year": 2026,
       "works_count": 2,
       "oa_works_count": 1,
-      "cited_by_count": 149
+      "cited_by_count": 157
     },
     {
       "year": 2025,
       "works_count": 5,
       "oa_works_count": 5,
-      "cited_by_count": 142
+      "cited_by_count": 143
     },
     {
       "year": 2024,
       "works_count": 3,
       "oa_works_count": 3,
-      "cited_by_count": 154
+      "cited_by_count": 146
     },
     {
       "year": 2023,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 112
+      "cited_by_count": 114
     },
     {
       "year": 2022,
       "works_count": 4,
       "oa_works_count": 0,
-      "cited_by_count": 79
+      "cited_by_count": 74
     },
     {
       "year": 2021,
       "works_count": 2,
       "oa_works_count": 0,
-      "cited_by_count": 83
+      "cited_by_count": 80
     },
     {
       "year": 2020,
       "works_count": 7,
       "oa_works_count": 2,
-      "cited_by_count": 78
+      "cited_by_count": 77
     },
     {
       "year": 2019,
       "works_count": 7,
       "oa_works_count": 0,
-      "cited_by_count": 46
+      "cited_by_count": 47
     },
     {
       "year": 2018,
       "works_count": 6,
       "oa_works_count": 1,
-      "cited_by_count": 49
+      "cited_by_count": 48
     },
     {
       "year": 2017,
       "works_count": 2,
       "oa_works_count": 0,
-      "cited_by_count": 45
+      "cited_by_count": 47
     },
     {
       "year": 2016,
       "works_count": 5,
       "oa_works_count": 0,
-      "cited_by_count": 39
+      "cited_by_count": 43
     },
     {
       "year": 2015,
@@ -120,19 +120,19 @@
       "year": 2014,
       "works_count": 9,
       "oa_works_count": 1,
-      "cited_by_count": 15
+      "cited_by_count": 13
     },
     {
       "year": 2013,
       "works_count": 4,
       "oa_works_count": 1,
-      "cited_by_count": 23
+      "cited_by_count": 22
     },
     {
       "year": 2012,
       "works_count": 7,
       "oa_works_count": 0,
-      "cited_by_count": 19
+      "cited_by_count": 20
     },
     {
       "year": 2011,
@@ -207,7 +207,25 @@
       "id": "https://openalex.org/T10292",
       "display_name": "Acute Myocardial Infarction Research",
       "count": 6,
-      "score": 0.3991999924182892,
+      "score": 0.3495999872684479,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2705",
+        "display_name": "Cardiology and Cardiovascular Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11021",
+      "display_name": "ECG Monitoring and Analysis",
+      "count": 6,
+      "score": 0.8812999725341797,
       "subfield": {
         "id": "https://openalex.org/subfields/2705",
         "display_name": "Cardiology and Cardiovascular Medicine"
@@ -330,24 +348,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T11021",
-      "display_name": "ECG Monitoring and Analysis",
-      "count": 5,
-      "score": 0.5468999743461609,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2705",
-        "display_name": "Cardiology and Cardiovascular Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11381",
       "display_name": "Infectious Diseases and Tuberculosis",
       "count": 5,
@@ -391,24 +391,6 @@
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11638",
-      "display_name": "Cardiac tumors and thrombi",
-      "count": 4,
-      "score": 0.11129999905824661,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2705",
-        "display_name": "Cardiology and Cardiovascular Medicine"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -598,13 +580,31 @@
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T11638",
+      "display_name": "Cardiac tumors and thrombi",
+      "count": 3,
+      "score": 0.11129999905824661,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2705",
+        "display_name": "Cardiology and Cardiovascular Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T13759",
       "display_name": "Medical Imaging and Pathology Studies",
-      "value": 0.0001527,
+      "value": 0.0001517,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -621,7 +621,7 @@
     {
       "id": "https://openalex.org/T12655",
       "display_name": "Female Genital Mutilation/Cutting Issues",
-      "value": 0.0001222,
+      "value": 0.0001204,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -638,7 +638,7 @@
     {
       "id": "https://openalex.org/T11571",
       "display_name": "Sarcoidosis and Beryllium Toxicity Research",
-      "value": 9.15e-05,
+      "value": 9.07e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -655,7 +655,7 @@
     {
       "id": "https://openalex.org/T11356",
       "display_name": "Pleural and Pulmonary Diseases",
-      "value": 7.68e-05,
+      "value": 7.58e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -672,7 +672,7 @@
     {
       "id": "https://openalex.org/T13314",
       "display_name": "Lymphadenopathy Diagnosis and Analysis",
-      "value": 6.93e-05,
+      "value": 6.83e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2734",
         "display_name": "Pathology and Forensic Medicine"
@@ -689,7 +689,7 @@
     {
       "id": "https://openalex.org/T11260",
       "display_name": "Tracheal and airway disorders",
-      "value": 5.3e-05,
+      "value": 5.23e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -706,7 +706,7 @@
     {
       "id": "https://openalex.org/T12818",
       "display_name": "Pneumothorax, Barotrauma, Emphysema",
-      "value": 5.14e-05,
+      "value": 5.09e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -723,7 +723,7 @@
     {
       "id": "https://openalex.org/T10727",
       "display_name": "Ultrasound Imaging and Elastography",
-      "value": 4.84e-05,
+      "value": 4.8e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -740,7 +740,7 @@
     {
       "id": "https://openalex.org/T12317",
       "display_name": "Actinomycetales infections and treatment",
-      "value": 4.72e-05,
+      "value": 4.69e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2726",
         "display_name": "Microbiology (medical)"
@@ -755,9 +755,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11021",
+      "display_name": "ECG Monitoring and Analysis",
+      "value": 4.63e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2705",
+        "display_name": "Cardiology and Cardiovascular Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11271",
       "display_name": "Myasthenia Gravis and Thymoma",
-      "value": 4.61e-05,
+      "value": 4.57e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -774,7 +791,7 @@
     {
       "id": "https://openalex.org/T12578",
       "display_name": "Diagnosis and treatment of tuberculosis",
-      "value": 4.31e-05,
+      "value": 4.24e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2725",
         "display_name": "Infectious Diseases"
@@ -791,7 +808,7 @@
     {
       "id": "https://openalex.org/T12355",
       "display_name": "Genetic and rare skin diseases.",
-      "value": 4.2e-05,
+      "value": 4.16e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -808,7 +825,7 @@
     {
       "id": "https://openalex.org/T11447",
       "display_name": "Blind Source Separation Techniques",
-      "value": 4.11e-05,
+      "value": 4.07e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1711",
         "display_name": "Signal Processing"
@@ -823,26 +840,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11021",
-      "display_name": "ECG Monitoring and Analysis",
-      "value": 3.92e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2705",
-        "display_name": "Cardiology and Cardiovascular Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11316",
       "display_name": "Mycobacterium research and diagnosis",
-      "value": 3.76e-05,
+      "value": 3.73e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2713",
         "display_name": "Epidemiology"
@@ -859,7 +859,7 @@
     {
       "id": "https://openalex.org/T11991",
       "display_name": "Soft tissue tumor case studies",
-      "value": 3.45e-05,
+      "value": 3.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -876,7 +876,7 @@
     {
       "id": "https://openalex.org/T12992",
       "display_name": "Metastasis and carcinoma case studies",
-      "value": 3.33e-05,
+      "value": 3.3e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -893,7 +893,7 @@
     {
       "id": "https://openalex.org/T11730",
       "display_name": "Autoimmune Bullous Skin Diseases",
-      "value": 3.28e-05,
+      "value": 3.25e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -908,26 +908,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11638",
-      "display_name": "Cardiac tumors and thrombi",
-      "value": 3.15e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2705",
-        "display_name": "Cardiology and Cardiovascular Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T12291",
       "display_name": "Pericarditis and Cardiac Tamponade",
-      "value": 3.1e-05,
+      "value": 3.07e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2705",
         "display_name": "Cardiology and Cardiovascular Medicine"
@@ -944,7 +927,7 @@
     {
       "id": "https://openalex.org/T10870",
       "display_name": "Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis",
-      "value": 2.99e-05,
+      "value": 2.97e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -961,7 +944,7 @@
     {
       "id": "https://openalex.org/T11909",
       "display_name": "Histiocytic Disorders and Treatments",
-      "value": 2.99e-05,
+      "value": 2.97e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
         "display_name": "Hematology"
@@ -978,7 +961,7 @@
     {
       "id": "https://openalex.org/T10392",
       "display_name": "Cutaneous Melanoma Detection and Management",
-      "value": 2.91e-05,
+      "value": 2.87e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -995,7 +978,7 @@
     {
       "id": "https://openalex.org/T11827",
       "display_name": "Polyomavirus and related diseases",
-      "value": 2.71e-05,
+      "value": 2.69e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -1012,7 +995,7 @@
     {
       "id": "https://openalex.org/T10351",
       "display_name": "Liver Disease Diagnosis and Treatment",
-      "value": 2.61e-05,
+      "value": 2.59e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2721",
         "display_name": "Hepatology"
@@ -1025,6 +1008,23 @@
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T14299",
+      "display_name": "Complex Systems and Dynamics",
+      "value": 2.5e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3109",
+        "display_name": "Statistical and Nonlinear Physics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
     }
   ],
   "is_super_system": false,
@@ -1032,6 +1032,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210136653",
   "awards_count": 1,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210136653",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-12-01T18:21:22",
   "created_date": "2022-02-02T04:48:36"
 }

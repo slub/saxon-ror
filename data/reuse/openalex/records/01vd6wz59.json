@@ -21,9 +21,9 @@
   "works_count_with_children_and_predecessors": 63,
   "cited_by_count": 500,
   "summary_stats": {
-    "2yr_mean_citedness": 2.1818181818181817,
+    "2yr_mean_citedness": 2.090909090909091,
     "h_index": 12,
-    "i10_index": 12
+    "i10_index": 13
   },
   "ids": {
     "openalex": "https://openalex.org/I4210109096",
@@ -48,7 +48,7 @@
       "year": 2026,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 40
+      "cited_by_count": 43
     },
     {
       "year": 2025,
@@ -72,7 +72,7 @@
       "year": 2022,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 30
+      "cited_by_count": 31
     },
     {
       "year": 2021,
@@ -84,7 +84,7 @@
       "year": 2020,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 39
+      "cited_by_count": 37
     },
     {
       "year": 2019,
@@ -96,7 +96,7 @@
       "year": 2018,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 19
+      "cited_by_count": 20
     },
     {
       "year": 2017,
@@ -108,7 +108,7 @@
       "year": 2016,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 18
+      "cited_by_count": 17
     },
     {
       "year": 2015,
@@ -169,7 +169,7 @@
     },
     {
       "id": "https://openalex.org/T10018",
-      "display_name": "Advancements in Battery Materials",
+      "display_name": "Lithium- and Sodium-Ion Battery Electrodes",
       "count": 49,
       "score": 0.989300012588501,
       "subfield": {
@@ -206,7 +206,7 @@
     {
       "id": "https://openalex.org/T14444",
       "display_name": "Power Systems and Renewable Energy",
-      "count": 14,
+      "count": 13,
       "score": 0.9458000063896179,
       "subfield": {
         "id": "https://openalex.org/subfields/2102",
@@ -241,7 +241,7 @@
     },
     {
       "id": "https://openalex.org/T10281",
-      "display_name": "Advanced Battery Materials and Technologies",
+      "display_name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
       "count": 5,
       "score": 0.015599999576807022,
       "subfield": {
@@ -373,6 +373,24 @@
       "subfield": {
         "id": "https://openalex.org/subfields/2500",
         "display_name": "General Materials Science"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/25",
+        "display_name": "Materials Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10179",
+      "display_name": "Supercapacitor Materials and Fabrication",
+      "count": 1,
+      "score": 0.018400000408291817,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2504",
+        "display_name": "Electronic, Optical and Magnetic Materials"
       },
       "field": {
         "id": "https://openalex.org/fields/25",
@@ -567,7 +585,7 @@
       "id": "https://openalex.org/T11421",
       "display_name": "Labor Movements and Unions",
       "count": 1,
-      "score": 0.9994999766349792,
+      "score": 0.9990000128746033,
       "subfield": {
         "id": "https://openalex.org/subfields/1410",
         "display_name": "Industrial relations"
@@ -580,31 +598,13 @@
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T11499",
-      "display_name": "ICT Impact and Policies",
-      "count": 1,
-      "score": 0.0649000033736229,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2002",
-        "display_name": "Economics and Econometrics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/20",
-        "display_name": "Economics, Econometrics and Finance"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T10663",
       "display_name": "Battery Modeling and Management",
-      "value": 0.0002539,
+      "value": 0.0002504,
       "subfield": {
         "id": "https://openalex.org/subfields/2203",
         "display_name": "Automotive Engineering"
@@ -621,7 +621,7 @@
     {
       "id": "https://openalex.org/T11690",
       "display_name": "Aqueous and Flow Batteries",
-      "value": 0.0001647,
+      "value": 0.0001643,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -637,8 +637,8 @@
     },
     {
       "id": "https://openalex.org/T10018",
-      "display_name": "Advancements in Battery Materials",
-      "value": 0.0001448,
+      "display_name": "Lithium- and Sodium-Ion Battery Electrodes",
+      "value": 0.0001441,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -655,7 +655,7 @@
     {
       "id": "https://openalex.org/T14444",
       "display_name": "Power Systems and Renewable Energy",
-      "value": 9.22e-05,
+      "value": 8.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2102",
         "display_name": "Energy Engineering and Power Technology"
@@ -672,7 +672,7 @@
     {
       "id": "https://openalex.org/T10808",
       "display_name": "Electric and Hybrid Vehicle Technologies",
-      "value": 7.5e-05,
+      "value": 7.38e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2203",
         "display_name": "Automotive Engineering"
@@ -689,7 +689,7 @@
     {
       "id": "https://openalex.org/T10811",
       "display_name": "Hydrogen Storage and Materials",
-      "value": 3.57e-05,
+      "value": 3.58e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2505",
         "display_name": "Materials Chemistry"
@@ -705,7 +705,7 @@
     },
     {
       "id": "https://openalex.org/T10281",
-      "display_name": "Advanced Battery Materials and Technologies",
+      "display_name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
       "value": 2.17e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
@@ -721,26 +721,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12958",
-      "display_name": "Digital Economy and Transformation",
-      "value": 1.98e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1408",
-        "display_name": "Strategy and Management"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10480",
       "display_name": "Ionic liquids properties and applications",
-      "value": 1.96e-05,
+      "value": 1.99e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1606",
         "display_name": "Physical and Theoretical Chemistry"
@@ -755,9 +738,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12958",
+      "display_name": "Digital Economy and Transformation",
+      "value": 1.9e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1408",
+        "display_name": "Strategy and Management"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11091",
       "display_name": "Extraction and Separation Processes",
-      "value": 1.86e-05,
+      "value": 1.84e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2506",
         "display_name": "Metals and Alloys"
@@ -774,7 +774,7 @@
     {
       "id": "https://openalex.org/T13290",
       "display_name": "Diverse Industrial Engineering Technologies",
-      "value": 1.6e-05,
+      "value": 1.56e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2209",
         "display_name": "Industrial and Manufacturing Engineering"
@@ -791,7 +791,7 @@
     {
       "id": "https://openalex.org/T14128",
       "display_name": "Metallurgical and Alloy Processes",
-      "value": 1.38e-05,
+      "value": 1.37e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2500",
         "display_name": "General Materials Science"
@@ -806,9 +806,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11499",
-      "display_name": "ICT Impact and Policies",
-      "value": 1.34e-05,
+      "id": "https://openalex.org/T10393",
+      "display_name": "Economic Growth and Productivity",
+      "value": 1.3e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2002",
         "display_name": "Economics and Econometrics"
@@ -823,9 +823,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10393",
-      "display_name": "Economic Growth and Productivity",
-      "value": 1.33e-05,
+      "id": "https://openalex.org/T11499",
+      "display_name": "ICT Impact and Policies",
+      "value": 1.3e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2002",
         "display_name": "Economics and Econometrics"
@@ -842,7 +842,7 @@
     {
       "id": "https://openalex.org/T11798",
       "display_name": "Optimal Experimental Design Methods",
-      "value": 1.28e-05,
+      "value": 1.27e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1803",
         "display_name": "Management Science and Operations Research"
@@ -854,23 +854,6 @@
       "domain": {
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11814",
-      "display_name": "Advanced Manufacturing and Logistics Optimization",
-      "value": 1.22e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2209",
-        "display_name": "Industrial and Manufacturing Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
       }
     },
     {
@@ -891,9 +874,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11814",
+      "display_name": "Advanced Manufacturing and Logistics Optimization",
+      "value": 1.2e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2209",
+        "display_name": "Industrial and Manufacturing Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10409",
       "display_name": "Fuel Cells and Related Materials",
-      "value": 1.1e-05,
+      "value": 1.09e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -925,23 +925,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T12851",
-      "display_name": "Firm Innovation and Growth",
-      "value": 9.8e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2002",
-        "display_name": "Economics and Econometrics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/20",
-        "display_name": "Economics, Econometrics and Finance"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10440",
       "display_name": "Advanced Thermoelectric Materials and Devices",
       "value": 9.6e-06,
@@ -959,16 +942,16 @@
       }
     },
     {
-      "id": "https://openalex.org/T11421",
-      "display_name": "Labor Movements and Unions",
-      "value": 9.4e-06,
+      "id": "https://openalex.org/T12851",
+      "display_name": "Firm Innovation and Growth",
+      "value": 9.5e-06,
       "subfield": {
-        "id": "https://openalex.org/subfields/1410",
-        "display_name": "Industrial relations"
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
       },
       "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
       },
       "domain": {
         "id": "https://openalex.org/domains/2",
@@ -993,9 +976,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T13088",
-      "display_name": "Legal and Labor Studies",
-      "value": 9.2e-06,
+      "id": "https://openalex.org/T11421",
+      "display_name": "Labor Movements and Unions",
+      "value": 9.1e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1410",
         "display_name": "Industrial relations"
@@ -1012,7 +995,7 @@
     {
       "id": "https://openalex.org/T11200",
       "display_name": "Electrodeposition and Electroless Coatings",
-      "value": 9e-06,
+      "value": 8.9e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2508",
         "display_name": "Surfaces, Coatings and Films"
@@ -1025,6 +1008,23 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T13088",
+      "display_name": "Legal and Labor Studies",
+      "value": 8.8e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1410",
+        "display_name": "Industrial relations"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
     }
   ],
   "is_super_system": false,
@@ -1032,6 +1032,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210109096",
   "awards_count": 24,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210109096",
-  "updated_date": "2026-11-21T18:21:58",
+  "updated_date": "2026-11-30T18:21:25",
   "created_date": "2022-02-02T04:48:36"
 }
