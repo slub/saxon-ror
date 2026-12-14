@@ -1,7 +1,54 @@
 {
+  "admin": {
+    "created": {
+      "date": "2018-11-14",
+      "schema_version": "1.0"
+    },
+    "last_modified": {
+      "date": "2026-12-14",
+      "schema_version": "2.1"
+    }
+  },
+  "domains": [
+    "klinik-bavaria.de"
+  ],
+  "established": null,
+  "external_ids": [
+    {
+      "all": [
+        "grid.491865.7"
+      ],
+      "preferred": "grid.491865.7",
+      "type": "grid"
+    },
+    {
+      "all": [
+        "0000 0001 0338 671X"
+      ],
+      "preferred": null,
+      "type": "isni"
+    },
+    {
+      "all": [
+        "Q1378154"
+      ],
+      "preferred": "Q1378154",
+      "type": "wikidata"
+    }
+  ],
+  "id": "https://ror.org/026rvyt77",
+  "links": [
+    {
+      "type": "website",
+      "value": "https://www.klinik-bavaria.de"
+    },
+    {
+      "type": "wikipedia",
+      "value": "https://de.wikipedia.org/wiki/Klinik_Bavaria_Kreischa"
+    }
+  ],
   "locations": [
     {
-      "geonames_id": 2884451,
       "geonames_details": {
         "continent_code": "EU",
         "continent_name": "Europe",
@@ -12,57 +59,36 @@
         "lat": 50.94534,
         "lng": 13.75514,
         "name": "Kreischa"
-      }
-    }
-  ],
-  "established": null,
-  "external_ids": [
-    {
-      "type": "grid",
-      "all": [
-        "grid.491865.7"
-      ],
-      "preferred": "grid.491865.7"
-    },
-    {
-      "type": "isni",
-      "all": [
-        "0000 0001 0338 671X"
-      ],
-      "preferred": null
-    }
-  ],
-  "id": "https://ror.org/026rvyt77",
-  "domains": [],
-  "links": [
-    {
-      "type": "website",
-      "value": "http://www.bavaria-schulen.de/"
+      },
+      "geonames_id": 2884451
     }
   ],
   "names": [
     {
-      "value": "Klinik Bavaria",
+      "lang": "de",
       "types": [
         "ror_display",
         "label"
       ],
-      "lang": "de"
+      "value": "Klinik Bavaria"
+    },
+    {
+      "lang": "de",
+      "types": [
+        "alias"
+      ],
+      "value": "Klinik Bavaria Kreischa"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "label": "Technische Universität Dresden",
+      "type": "related",
+      "id": "https://ror.org/042aqky30"
+    }
+  ],
   "status": "active",
   "types": [
     "healthcare"
-  ],
-  "admin": {
-    "created": {
-      "date": "2018-11-14",
-      "schema_version": "1.0"
-    },
-    "last_modified": {
-      "date": "2024-12-11",
-      "schema_version": "2.1"
-    }
-  }
+  ]
 }

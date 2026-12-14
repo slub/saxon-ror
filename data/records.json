@@ -912,7 +912,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -995,6 +995,11 @@
         "label": "Technische Universität Dresden",
         "type": "related",
         "id": "https://ror.org/042aqky30"
+      },
+      {
+        "label": "Krankenhaus Dresden-Friedrichstadt",
+        "type": "predecessor",
+        "id": "https://ror.org/035xba693"
       }
     ],
     "status": "active",
@@ -6215,9 +6220,49 @@
     ]
   },
   {
+    "admin": {
+      "created": {
+        "date": "2018-11-14",
+        "schema_version": "1.0"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [
+      "staatsarchiv.sachsen.de"
+    ],
+    "established": 2005,
+    "external_ids": [
+      {
+        "all": [
+          "grid.461806.d"
+        ],
+        "preferred": "grid.461806.d",
+        "type": "grid"
+      },
+      {
+        "all": [
+          "Q2378803"
+        ],
+        "preferred": "Q2378803",
+        "type": "wikidata"
+      }
+    ],
+    "id": "https://ror.org/01jdjjh55",
+    "links": [
+      {
+        "type": "website",
+        "value": "https://www.staatsarchiv.sachsen.de/"
+      },
+      {
+        "type": "wikipedia",
+        "value": "https://de.wikipedia.org/wiki/S%C3%A4chsisches_Staatsarchiv"
+      }
+    ],
     "locations": [
       {
-        "geonames_id": 2940132,
         "geonames_details": {
           "continent_code": "EU",
           "continent_name": "Europe",
@@ -6225,55 +6270,42 @@
           "country_name": "Germany",
           "country_subdivision_code": "SN",
           "country_subdivision_name": "Saxony",
-          "lat": 50.8357,
-          "lng": 12.92922,
-          "name": "Chemnitz"
-        }
-      }
-    ],
-    "established": 2005,
-    "external_ids": [
-      {
-        "type": "grid",
-        "all": [
-          "grid.461806.d"
-        ],
-        "preferred": "grid.461806.d"
-      }
-    ],
-    "id": "https://ror.org/01jdjjh55",
-    "domains": [],
-    "links": [
-      {
-        "type": "website",
-        "value": "http://www.staatsarchiv.sachsen.de/"
+          "lat": 51.05089,
+          "lng": 13.73832,
+          "name": "Dresden"
+        },
+        "geonames_id": 2935022
       }
     ],
     "names": [
       {
-        "value": "Sächsisches Staatsarchiv",
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "Saxon State Archive"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "label"
+        ],
+        "value": "Saxon State Archives"
+      },
+      {
+        "lang": "de",
         "types": [
           "ror_display",
           "label"
         ],
-        "lang": "de"
+        "value": "Sächsisches Staatsarchiv"
       }
     ],
     "relationships": [],
     "status": "active",
     "types": [
       "archive"
-    ],
-    "admin": {
-      "created": {
-        "date": "2018-11-14",
-        "schema_version": "1.0"
-      },
-      "last_modified": {
-        "date": "2024-12-11",
-        "schema_version": "2.1"
-      }
-    }
+    ]
   },
   {
     "admin": {
@@ -7984,7 +8016,7 @@
         "schema_version": "2.0"
       },
       "last_modified": {
-        "date": "2025-04-28",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -7992,7 +8024,15 @@
       "scads.ai"
     ],
     "established": 2014,
-    "external_ids": [],
+    "external_ids": [
+      {
+        "all": [
+          "Q129571902"
+        ],
+        "preferred": "Q129571902",
+        "type": "wikidata"
+      }
+    ],
     "id": "https://ror.org/01t4ttr56",
     "links": [
       {
@@ -8014,6 +8054,20 @@
           "name": "Dresden"
         },
         "geonames_id": 2935022
+      },
+      {
+        "geonames_details": {
+          "continent_code": "EU",
+          "continent_name": "Europe",
+          "country_code": "DE",
+          "country_name": "Germany",
+          "country_subdivision_code": "SN",
+          "country_subdivision_name": "Saxony",
+          "lat": 51.33962,
+          "lng": 12.37129,
+          "name": "Leipzig"
+        },
+        "geonames_id": 2879139
       }
     ],
     "names": [
@@ -8030,7 +8084,35 @@
         "types": [
           "alias"
         ],
+        "value": "Competence Center for Scalable Data Services and Solutions Dresden/Leipzig"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "ScaDS Dresden/Leipzig"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
         "value": "ScaDS.AI"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "ScaDS.AI Dresden/Leipzig"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "label"
+        ],
+        "value": "Zentrum für skalierbare Datenanalyse und Künstliche Intelligenz"
       }
     ],
     "relationships": [
@@ -8047,7 +8129,7 @@
     ],
     "status": "active",
     "types": [
-      "education"
+      "facility"
     ]
   },
   {
@@ -8480,6 +8562,115 @@
   {
     "admin": {
       "created": {
+        "date": "2026-12-11",
+        "schema_version": "2.1"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [
+      "rab.drk-khs.de"
+    ],
+    "established": 1913,
+    "external_ids": [
+      {
+        "all": [
+          "0000 0005 1435 9783"
+        ],
+        "preferred": "0000 0005 1435 9783",
+        "type": "isni"
+      },
+      {
+        "all": [
+          "Q141488357"
+        ],
+        "preferred": "Q141488357",
+        "type": "wikidata"
+      }
+    ],
+    "id": "https://ror.org/01wd0mz35",
+    "links": [
+      {
+        "type": "website",
+        "value": "https://rab.drk-khs.de"
+      }
+    ],
+    "locations": [
+      {
+        "geonames_details": {
+          "continent_code": "EU",
+          "continent_name": "Europe",
+          "country_code": "DE",
+          "country_name": "Germany",
+          "country_subdivision_code": "SN",
+          "country_subdivision_name": "Saxony",
+          "lat": 50.8357,
+          "lng": 12.92922,
+          "name": "Chemnitz"
+        },
+        "geonames_id": 2940132
+      }
+    ],
+    "names": [
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "DRK Hospital Chemnitz-Rabenstein"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "label",
+          "ror_display"
+        ],
+        "value": "DRK Krankenhaus Chemnitz-Rabenstein"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "DRK Krankenhaus Rabenstein"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "DRK-Krankenhaus Chemnitz-Rabenstein"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "label"
+        ],
+        "value": "German Red Cross Hospital Chemnitz-Rabenstein"
+      }
+    ],
+    "relationships": [
+      {
+        "label": "German Red Cross",
+        "type": "parent",
+        "id": "https://ror.org/02y3dtg29"
+      },
+      {
+        "label": "Technische Universität Dresden",
+        "type": "related",
+        "id": "https://ror.org/042aqky30"
+      }
+    ],
+    "status": "active",
+    "types": [
+      "healthcare"
+    ]
+  },
+  {
+    "admin": {
+      "created": {
         "date": "2026-08-24",
         "schema_version": "2.1"
       },
@@ -8567,7 +8758,7 @@
         "schema_version": "2.1"
       },
       "last_modified": {
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -8576,7 +8767,8 @@
     "external_ids": [
       {
         "all": [
-          "0000 0001 2191 4416"
+          "0000 0001 2191 4416",
+          "0000 0001 0941 8831"
         ],
         "preferred": "0000 0001 2191 4416",
         "type": "isni"
@@ -9415,12 +9607,14 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2025-04-28",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
-    "domains": [],
-    "established": null,
+    "domains": [
+      "nct-dresden.de"
+    ],
+    "established": 2015,
     "external_ids": [
       {
         "all": [
@@ -9428,6 +9622,13 @@
         ],
         "preferred": "0000 0004 8003 5480",
         "type": "isni"
+      },
+      {
+        "all": [
+          "Q118175452"
+        ],
+        "preferred": "Q118175452",
+        "type": "wikidata"
       }
     ],
     "id": "https://ror.org/01zy07c70",
@@ -9462,9 +9663,23 @@
         "value": "NCT Dresden"
       },
       {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "NCT/UCC Dresden"
+      },
+      {
         "lang": "en",
         "types": [
           "label"
+        ],
+        "value": "National Center for Tumor Diseases Dresden"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
         ],
         "value": "National Center for Tumor Diseases Partner Site Dresden"
       },
@@ -11132,9 +11347,56 @@
     }
   },
   {
+    "admin": {
+      "created": {
+        "date": "2018-11-14",
+        "schema_version": "1.0"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [
+      "klinik-bavaria.de"
+    ],
+    "established": null,
+    "external_ids": [
+      {
+        "all": [
+          "grid.491865.7"
+        ],
+        "preferred": "grid.491865.7",
+        "type": "grid"
+      },
+      {
+        "all": [
+          "0000 0001 0338 671X"
+        ],
+        "preferred": null,
+        "type": "isni"
+      },
+      {
+        "all": [
+          "Q1378154"
+        ],
+        "preferred": "Q1378154",
+        "type": "wikidata"
+      }
+    ],
+    "id": "https://ror.org/026rvyt77",
+    "links": [
+      {
+        "type": "website",
+        "value": "https://www.klinik-bavaria.de"
+      },
+      {
+        "type": "wikipedia",
+        "value": "https://de.wikipedia.org/wiki/Klinik_Bavaria_Kreischa"
+      }
+    ],
     "locations": [
       {
-        "geonames_id": 2884451,
         "geonames_details": {
           "continent_code": "EU",
           "continent_name": "Europe",
@@ -11145,59 +11407,38 @@
           "lat": 50.94534,
           "lng": 13.75514,
           "name": "Kreischa"
-        }
-      }
-    ],
-    "established": null,
-    "external_ids": [
-      {
-        "type": "grid",
-        "all": [
-          "grid.491865.7"
-        ],
-        "preferred": "grid.491865.7"
-      },
-      {
-        "type": "isni",
-        "all": [
-          "0000 0001 0338 671X"
-        ],
-        "preferred": null
-      }
-    ],
-    "id": "https://ror.org/026rvyt77",
-    "domains": [],
-    "links": [
-      {
-        "type": "website",
-        "value": "http://www.bavaria-schulen.de/"
+        },
+        "geonames_id": 2884451
       }
     ],
     "names": [
       {
-        "value": "Klinik Bavaria",
+        "lang": "de",
         "types": [
           "ror_display",
           "label"
         ],
-        "lang": "de"
+        "value": "Klinik Bavaria"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Klinik Bavaria Kreischa"
       }
     ],
-    "relationships": [],
+    "relationships": [
+      {
+        "label": "Technische Universität Dresden",
+        "type": "related",
+        "id": "https://ror.org/042aqky30"
+      }
+    ],
     "status": "active",
     "types": [
       "healthcare"
-    ],
-    "admin": {
-      "created": {
-        "date": "2018-11-14",
-        "schema_version": "1.0"
-      },
-      "last_modified": {
-        "date": "2024-12-11",
-        "schema_version": "2.1"
-      }
-    }
+    ]
   },
   {
     "admin": {
@@ -15606,7 +15847,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2025-04-28",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -15666,9 +15907,14 @@
         "label": "Technische Universität Dresden",
         "type": "related",
         "id": "https://ror.org/042aqky30"
+      },
+      {
+        "label": "Städtisches Klinikum Dresden",
+        "type": "successor",
+        "id": "https://ror.org/007gt1a87"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "types": [
       "healthcare"
     ]
@@ -16568,9 +16814,52 @@
     }
   },
   {
+    "admin": {
+      "created": {
+        "date": "2018-11-14",
+        "schema_version": "1.0"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [],
+    "established": 1999,
+    "external_ids": [
+      {
+        "all": [
+          "grid.474522.2",
+          "grid.425912.9"
+        ],
+        "preferred": "grid.474522.2",
+        "type": "grid"
+      },
+      {
+        "all": [
+          "Q2168566"
+        ],
+        "preferred": "Q2168566",
+        "type": "wikidata"
+      }
+    ],
+    "id": "https://ror.org/03ajfdb10",
+    "links": [
+      {
+        "type": "website",
+        "value": "http://www.meyerburger.com/"
+      },
+      {
+        "type": "wikipedia",
+        "value": "https://de.wikipedia.org/wiki/Meyer_Burger_%28Germany%29"
+      },
+      {
+        "type": "wikipedia",
+        "value": "https://en.wikipedia.org/wiki/Roth_%26_Rau"
+      }
+    ],
     "locations": [
       {
-        "geonames_id": 2901420,
         "geonames_details": {
           "continent_code": "EU",
           "continent_name": "Europe",
@@ -16581,62 +16870,64 @@
           "lat": 50.80064,
           "lng": 12.71287,
           "name": "Hohenstein-Ernstthal"
-        }
-      }
-    ],
-    "established": 1999,
-    "external_ids": [
-      {
-        "type": "grid",
-        "all": [
-          "grid.474522.2"
-        ],
-        "preferred": "grid.474522.2"
-      }
-    ],
-    "id": "https://ror.org/03ajfdb10",
-    "domains": [],
-    "links": [
-      {
-        "type": "website",
-        "value": "http://www.meyerburger.com/"
-      },
-      {
-        "type": "wikipedia",
-        "value": "https://en.wikipedia.org/wiki/Meyer_Burger"
+        },
+        "geonames_id": 2901420
       }
     ],
     "names": [
       {
-        "value": "Meyer Burger Technology (Germany)",
+        "lang": "en",
         "types": [
-          "ror_display",
+          "label",
+          "ror_display"
+        ],
+        "value": "Meyer Burger (Germany)"
+      },
+      {
+        "lang": "de",
+        "types": [
           "label"
         ],
-        "lang": null
+        "value": "Meyer Burger (Germany) AG"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "Meyer Burger Technology (Germany)"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Roth & Rau AG"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "Roth and Rau (Germany)"
       }
     ],
     "relationships": [
       {
-        "type": "parent",
         "label": "Meyer Burger Technology (Switzerland)",
+        "type": "parent",
         "id": "https://ror.org/04j539t95"
+      },
+      {
+        "label": "Roth and Rau (Germany)",
+        "type": "predecessor",
+        "id": "https://ror.org/05sa17k06"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "types": [
       "company"
-    ],
-    "admin": {
-      "created": {
-        "date": "2018-11-14",
-        "schema_version": "1.0"
-      },
-      "last_modified": {
-        "date": "2024-12-11",
-        "schema_version": "2.1"
-      }
-    }
+    ]
   },
   {
     "admin": {
@@ -17471,7 +17762,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -17527,6 +17818,13 @@
       {
         "lang": "en",
         "types": [
+          "alias"
+        ],
+        "value": "Fraunhofer Center for Central and Eastern Europe"
+      },
+      {
+        "lang": "en",
+        "types": [
           "ror_display",
           "label"
         ],
@@ -17542,9 +17840,23 @@
       {
         "lang": "de",
         "types": [
+          "alias"
+        ],
+        "value": "Fraunhofer MOEZ"
+      },
+      {
+        "lang": "de",
+        "types": [
           "label"
         ],
         "value": "Fraunhofer-Zentrum für Internationales Management und Wissensökonomie"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Fraunhofer-Zentrum für Mittel- und Osteuropa"
       },
       {
         "lang": null,
@@ -17552,6 +17864,13 @@
           "acronym"
         ],
         "value": "IMW"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "acronym"
+        ],
+        "value": "MOEZ"
       }
     ],
     "relationships": [
@@ -18338,9 +18657,43 @@
     }
   },
   {
+    "admin": {
+      "created": {
+        "date": "2019-12-18",
+        "schema_version": "1.0"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [],
+    "established": 1898,
+    "external_ids": [
+      {
+        "all": [
+          "grid.507539.d"
+        ],
+        "preferred": "grid.507539.d",
+        "type": "grid"
+      },
+      {
+        "all": [
+          "Q81654821"
+        ],
+        "preferred": null,
+        "type": "wikidata"
+      }
+    ],
+    "id": "https://ror.org/03p8xz723",
+    "links": [
+      {
+        "type": "website",
+        "value": "https://www.sana.de/seenlandklinikum"
+      }
+    ],
     "locations": [
       {
-        "geonames_id": 2898304,
         "geonames_details": {
           "continent_code": "EU",
           "continent_name": "Europe",
@@ -18351,59 +18704,64 @@
           "lat": 51.43787,
           "lng": 14.23549,
           "name": "Hoyerswerda"
-        }
-      }
-    ],
-    "established": 1898,
-    "external_ids": [
-      {
-        "type": "grid",
-        "all": [
-          "grid.507539.d"
-        ],
-        "preferred": "grid.507539.d"
-      },
-      {
-        "type": "wikidata",
-        "all": [
-          "Q81654821"
-        ],
-        "preferred": null
-      }
-    ],
-    "id": "https://ror.org/03p8xz723",
-    "domains": [],
-    "links": [
-      {
-        "type": "website",
-        "value": "https://www.seenlandklinikum.de/"
+        },
+        "geonames_id": 2898304
       }
     ],
     "names": [
       {
-        "value": "Lausitzer Seenland Klinikum",
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "Hoyerswerda Hospital"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Klinikum Hoyerswerda"
+      },
+      {
+        "lang": "de",
         "types": [
           "ror_display",
           "label"
         ],
-        "lang": "de"
+        "value": "Lausitzer Seenland Klinikum"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Lausitzer Seenland Klinikum GmbH"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Seenlandklinikum Hoyerswerda"
       }
     ],
-    "relationships": [],
+    "relationships": [
+      {
+        "label": "Technische Universität Dresden",
+        "type": "related",
+        "id": "https://ror.org/042aqky30"
+      },
+      {
+        "label": "Sana Kliniken AG",
+        "type": "parent",
+        "id": "https://ror.org/01b4gqk18"
+      }
+    ],
     "status": "active",
     "types": [
       "healthcare"
-    ],
-    "admin": {
-      "created": {
-        "date": "2019-12-18",
-        "schema_version": "1.0"
-      },
-      "last_modified": {
-        "date": "2024-12-11",
-        "schema_version": "2.1"
-      }
-    }
+    ]
   },
   {
     "admin": {
@@ -18840,7 +19198,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -18939,11 +19297,6 @@
       }
     ],
     "relationships": [
-      {
-        "label": "Bach Archiv Leipzig",
-        "type": "child",
-        "id": "https://ror.org/05s928n76"
-      },
       {
         "label": "Center for Scalable Data Analytics and Artificial Intelligence",
         "type": "child",
@@ -19303,7 +19656,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2024-12-11",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -19385,7 +19738,13 @@
         "value": "Leipzig University of Applied Sciences"
       }
     ],
-    "relationships": [],
+    "relationships": [
+      {
+        "label": "Hochschule für Telekommunikation Leipzig",
+        "type": "predecessor",
+        "id": "https://ror.org/05k9vmz93"
+      }
+    ],
     "status": "active",
     "types": [
       "education"
@@ -20023,7 +20382,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -20274,6 +20633,11 @@
         "id": "https://ror.org/01t4pzq33"
       },
       {
+        "label": "Barkhausen Institut",
+        "type": "child",
+        "id": "https://ror.org/0260qqv98"
+      },
+      {
         "label": "Medizinische Universität Lausitz - Carl Thiem",
         "type": "related",
         "id": "https://ror.org/044fhy270"
@@ -20282,11 +20646,6 @@
         "label": "Klinikum Görlitz",
         "type": "related",
         "id": "https://ror.org/00qcpjs09"
-      },
-      {
-        "label": "Krankenhaus Dresden-Friedrichstadt",
-        "type": "related",
-        "id": "https://ror.org/035xba693"
       },
       {
         "label": "University Hospital Carl Gustav Carus",
@@ -20379,11 +20738,6 @@
         "id": "https://ror.org/049ag6g97"
       },
       {
-        "label": "Barkhausen Institut",
-        "type": "child",
-        "id": "https://ror.org/0260qqv98"
-      },
-      {
         "label": "Institut für Holztechnologie Dresden",
         "type": "related",
         "id": "https://ror.org/00me29179"
@@ -20427,6 +20781,26 @@
         "label": "Institut für Dopinganalytik und Sportbiochemie Dresden",
         "type": "related",
         "id": "https://ror.org/04e4p4y25"
+      },
+      {
+        "label": "Lausitzer Seenland Klinikum",
+        "type": "related",
+        "id": "https://ror.org/03p8xz723"
+      },
+      {
+        "label": "Klinik Bavaria",
+        "type": "related",
+        "id": "https://ror.org/026rvyt77"
+      },
+      {
+        "label": "Epilepsiezentrum Kleinwachau",
+        "type": "related",
+        "id": "https://ror.org/0515r0e39"
+      },
+      {
+        "label": "DRK Krankenhaus Chemnitz-Rabenstein",
+        "type": "related",
+        "id": "https://ror.org/01wd0mz35"
       }
     ],
     "status": "active",
@@ -26110,9 +26484,56 @@
     }
   },
   {
+    "admin": {
+      "created": {
+        "date": "2021-09-23",
+        "schema_version": "1.0"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [
+      "kleinwachau.de"
+    ],
+    "established": 1889,
+    "external_ids": [
+      {
+        "all": [
+          "grid.512386.b"
+        ],
+        "preferred": "grid.512386.b",
+        "type": "grid"
+      },
+      {
+        "all": [
+          "0000 0005 0710 9057"
+        ],
+        "preferred": "0000 0005 0710 9057",
+        "type": "isni"
+      },
+      {
+        "all": [
+          "Q1773940"
+        ],
+        "preferred": "Q1773940",
+        "type": "wikidata"
+      }
+    ],
+    "id": "https://ror.org/0515r0e39",
+    "links": [
+      {
+        "type": "website",
+        "value": "https://www.kleinwachau.de/"
+      },
+      {
+        "type": "wikipedia",
+        "value": "https://de.wikipedia.org/wiki/Epilepsiezentrum_Kleinwachau"
+      }
+    ],
     "locations": [
       {
-        "geonames_id": 2851079,
         "geonames_details": {
           "continent_code": "EU",
           "continent_name": "Europe",
@@ -26123,52 +26544,73 @@
           "lat": 51.11112,
           "lng": 13.91199,
           "name": "Radeberg"
-        }
-      }
-    ],
-    "established": null,
-    "external_ids": [
-      {
-        "type": "grid",
-        "all": [
-          "grid.512386.b"
-        ],
-        "preferred": "grid.512386.b"
-      }
-    ],
-    "id": "https://ror.org/0515r0e39",
-    "domains": [],
-    "links": [
-      {
-        "type": "website",
-        "value": "https://www.kleinwachau.de/"
+        },
+        "geonames_id": 2851079
       }
     ],
     "names": [
       {
-        "value": "Epilepsiezentrum Kleinwachau Gemeinnützige",
+        "lang": "de",
         "types": [
-          "ror_display",
-          "label"
+          "label",
+          "ror_display"
         ],
-        "lang": "de"
+        "value": "Epilepsiezentrum Kleinwachau"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Epilepsiezentrum Kleinwachau gGmbH"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Epilepsiezentrum Kleinwachau gemeinnützige GmbH"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "Epilepsy Center Kleinwachau"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Kleinwachau – Sächsisches Epilepsiezentrum Radeberg"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Sächsisches Epilepsiezentrum Radeberg"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "The Saxon Epilepsy Center Kleinwachau"
       }
     ],
-    "relationships": [],
+    "relationships": [
+      {
+        "label": "Technische Universität Dresden",
+        "type": "related",
+        "id": "https://ror.org/042aqky30"
+      }
+    ],
     "status": "active",
     "types": [
       "healthcare"
-    ],
-    "admin": {
-      "created": {
-        "date": "2021-09-23",
-        "schema_version": "1.0"
-      },
-      "last_modified": {
-        "date": "2024-12-11",
-        "schema_version": "2.1"
-      }
-    }
+    ]
   },
   {
     "locations": [
@@ -26381,6 +26823,96 @@
         "schema_version": "2.1"
       }
     }
+  },
+  {
+    "admin": {
+      "created": {
+        "date": "2026-12-11",
+        "schema_version": "2.1"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [
+      "kid-dresden.de"
+    ],
+    "established": 1993,
+    "external_ids": [],
+    "id": "https://ror.org/052g9ra74",
+    "links": [
+      {
+        "type": "website",
+        "value": "https://www.kid-dresden.de"
+      }
+    ],
+    "locations": [
+      {
+        "geonames_details": {
+          "continent_code": "EU",
+          "continent_name": "Europe",
+          "country_code": "DE",
+          "country_name": "Germany",
+          "country_subdivision_code": "SN",
+          "country_subdivision_name": "Saxony",
+          "lat": 51.05089,
+          "lng": 13.73832,
+          "name": "Dresden"
+        },
+        "geonames_id": 2935022
+      }
+    ],
+    "names": [
+      {
+        "lang": "en",
+        "types": [
+          "label"
+        ],
+        "value": "Dresden-Friedrichstadt Children's Center"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "acronym"
+        ],
+        "value": "KID"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Kinderzentrum Dresden"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "label",
+          "ror_display"
+        ],
+        "value": "Kinderzentrum Dresden-Friedrichstadt"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Kinderzentrum Dresden-Friedrichstadt GbR"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "Pediatric Center Dresden-Friedrichstadt"
+      }
+    ],
+    "relationships": [],
+    "status": "active",
+    "types": [
+      "healthcare"
+    ]
   },
   {
     "locations": [
@@ -28736,9 +29268,50 @@
     ]
   },
   {
+    "admin": {
+      "created": {
+        "date": "2018-11-14",
+        "schema_version": "1.0"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
+      }
+    },
+    "domains": [],
+    "established": 1953,
+    "external_ids": [
+      {
+        "all": [
+          "grid.466397.9"
+        ],
+        "preferred": "grid.466397.9",
+        "type": "grid"
+      },
+      {
+        "all": [
+          "0000 0001 2044 7721"
+        ],
+        "preferred": null,
+        "type": "isni"
+      },
+      {
+        "all": [
+          "Q1622226"
+        ],
+        "preferred": "Q1622226",
+        "type": "wikidata"
+      }
+    ],
+    "id": "https://ror.org/05k9vmz93",
+    "links": [
+      {
+        "type": "website",
+        "value": "https://www.hft-leipzig.de/en.html"
+      }
+    ],
     "locations": [
       {
-        "geonames_id": 2879139,
         "geonames_details": {
           "continent_code": "EU",
           "continent_name": "Europe",
@@ -28749,66 +29322,80 @@
           "lat": 51.33962,
           "lng": 12.37129,
           "name": "Leipzig"
-        }
-      }
-    ],
-    "established": 1953,
-    "external_ids": [
-      {
-        "type": "grid",
-        "all": [
-          "grid.466397.9"
-        ],
-        "preferred": "grid.466397.9"
-      },
-      {
-        "type": "isni",
-        "all": [
-          "0000 0001 2044 7721"
-        ],
-        "preferred": null
-      }
-    ],
-    "id": "https://ror.org/05k9vmz93",
-    "domains": [],
-    "links": [
-      {
-        "type": "website",
-        "value": "https://www.hft-leipzig.de/en.html"
+        },
+        "geonames_id": 2879139
       }
     ],
     "names": [
       {
-        "value": "HFTL",
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Deutsche Telekom AG Fachhochschule Leipzig"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Deutsche Telekom Fachhochschule Leipzig"
+      },
+      {
+        "lang": "de",
         "types": [
           "acronym"
         ],
-        "lang": null
+        "value": "HFTL"
       },
       {
-        "value": "Hochschule für Telekommunikation Leipzig",
+        "lang": "de",
+        "types": [
+          "acronym"
+        ],
+        "value": "HfTL"
+      },
+      {
+        "lang": "de",
         "types": [
           "ror_display",
           "label"
         ],
-        "lang": "de"
+        "value": "Hochschule für Telekommunikation Leipzig"
+      },
+      {
+        "lang": "de",
+        "types": [
+          "alias"
+        ],
+        "value": "Ingenieurschule der Deutschen Post „Rosa Luxemburg“"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "Leipzig University of Telecommunications"
+      },
+      {
+        "lang": "en",
+        "types": [
+          "alias"
+        ],
+        "value": "University of Applied Sciences for Telecommunications Leipzig"
       }
     ],
-    "relationships": [],
-    "status": "active",
+    "relationships": [
+      {
+        "label": "Leipzig University of Applied Sciences",
+        "type": "successor",
+        "id": "https://ror.org/03xgcq477"
+      }
+    ],
+    "status": "inactive",
     "types": [
       "education"
-    ],
-    "admin": {
-      "created": {
-        "date": "2018-11-14",
-        "schema_version": "1.0"
-      },
-      "last_modified": {
-        "date": "2024-12-11",
-        "schema_version": "2.1"
-      }
-    }
+    ]
   },
   {
     "admin": {
@@ -28817,7 +29404,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -28915,6 +29502,11 @@
         "label": "Center for Regenerative Therapies Dresden",
         "type": "related",
         "id": "https://ror.org/00490nx58"
+      },
+      {
+        "label": "German Center for Diabetes Research",
+        "type": "related",
+        "id": "https://ror.org/04qq88z54"
       }
     ],
     "status": "active",
@@ -29404,7 +29996,7 @@
         "schema_version": "1.0"
       },
       "last_modified": {
-        "date": "2026-10-06",
+        "date": "2026-12-14",
         "schema_version": "2.1"
       }
     },
@@ -29480,11 +30072,6 @@
     "relationships": [
       {
         "label": "Leipzig University",
-        "type": "parent",
-        "id": "https://ror.org/03s7gtk40"
-      },
-      {
-        "label": "Leipzig University",
         "type": "related",
         "id": "https://ror.org/03s7gtk40"
       }
@@ -29495,41 +30082,35 @@
     ]
   },
   {
-    "locations": [
-      {
-        "geonames_id": 2901420,
-        "geonames_details": {
-          "continent_code": "EU",
-          "continent_name": "Europe",
-          "country_code": "DE",
-          "country_name": "Germany",
-          "country_subdivision_code": "SN",
-          "country_subdivision_name": "Saxony",
-          "lat": 50.80064,
-          "lng": 12.71287,
-          "name": "Hohenstein-Ernstthal"
-        }
+    "admin": {
+      "created": {
+        "date": "2018-11-14",
+        "schema_version": "1.0"
+      },
+      "last_modified": {
+        "date": "2026-12-14",
+        "schema_version": "2.1"
       }
-    ],
+    },
+    "domains": [],
     "established": 1991,
     "external_ids": [
       {
-        "type": "grid",
         "all": [
           "grid.425912.9"
         ],
-        "preferred": "grid.425912.9"
+        "preferred": "grid.425912.9",
+        "type": "grid"
       },
       {
-        "type": "wikidata",
         "all": [
           "Q2168566"
         ],
-        "preferred": null
+        "preferred": null,
+        "type": "wikidata"
       }
     ],
     "id": "https://ror.org/05sa17k06",
-    "domains": [],
     "links": [
       {
         "type": "website",
@@ -29540,31 +30121,43 @@
         "value": "https://en.wikipedia.org/wiki/Roth_%26_Rau"
       }
     ],
+    "locations": [
+      {
+        "geonames_details": {
+          "continent_code": "EU",
+          "continent_name": "Europe",
+          "country_code": "DE",
+          "country_name": "Germany",
+          "country_subdivision_code": "SN",
+          "country_subdivision_name": "Saxony",
+          "lat": 50.80064,
+          "lng": 12.71287,
+          "name": "Hohenstein-Ernstthal"
+        },
+        "geonames_id": 2901420
+      }
+    ],
     "names": [
       {
-        "value": "Roth and Rau (Germany)",
+        "lang": null,
         "types": [
           "ror_display",
           "label"
         ],
-        "lang": null
+        "value": "Roth and Rau (Germany)"
       }
     ],
-    "relationships": [],
-    "status": "active",
+    "relationships": [
+      {
+        "label": "Meyer Burger (Germany)",
+        "type": "successor",
+        "id": "https://ror.org/03ajfdb10"
+      }
+    ],
+    "status": "withdrawn",
     "types": [
       "company"
-    ],
-    "admin": {
-      "created": {
-        "date": "2018-11-14",
-        "schema_version": "1.0"
-      },
-      "last_modified": {
-        "date": "2024-12-11",
-        "schema_version": "2.1"
-      }
-    }
+    ]
   },
   {
     "locations": [

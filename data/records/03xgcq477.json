@@ -5,7 +5,7 @@
       "schema_version": "1.0"
     },
     "last_modified": {
-      "date": "2024-12-11",
+      "date": "2026-12-14",
       "schema_version": "2.1"
     }
   },
@@ -87,7 +87,13 @@
       "value": "Leipzig University of Applied Sciences"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "label": "Hochschule für Telekommunikation Leipzig",
+      "type": "predecessor",
+      "id": "https://ror.org/05k9vmz93"
+    }
+  ],
   "status": "active",
   "types": [
     "education"

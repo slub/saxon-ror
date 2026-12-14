@@ -5,12 +5,14 @@
       "schema_version": "1.0"
     },
     "last_modified": {
-      "date": "2025-04-28",
+      "date": "2026-12-14",
       "schema_version": "2.1"
     }
   },
-  "domains": [],
-  "established": null,
+  "domains": [
+    "nct-dresden.de"
+  ],
+  "established": 2015,
   "external_ids": [
     {
       "all": [
@@ -18,6 +20,13 @@
       ],
       "preferred": "0000 0004 8003 5480",
       "type": "isni"
+    },
+    {
+      "all": [
+        "Q118175452"
+      ],
+      "preferred": "Q118175452",
+      "type": "wikidata"
     }
   ],
   "id": "https://ror.org/01zy07c70",
@@ -52,9 +61,23 @@
       "value": "NCT Dresden"
     },
     {
+      "lang": "de",
+      "types": [
+        "alias"
+      ],
+      "value": "NCT/UCC Dresden"
+    },
+    {
       "lang": "en",
       "types": [
         "label"
+      ],
+      "value": "National Center for Tumor Diseases Dresden"
+    },
+    {
+      "lang": "en",
+      "types": [
+        "alias"
       ],
       "value": "National Center for Tumor Diseases Partner Site Dresden"
     },
