@@ -1,7 +1,41 @@
 {
+  "admin": {
+    "created": {
+      "date": "2019-12-18",
+      "schema_version": "1.0"
+    },
+    "last_modified": {
+      "date": "2026-12-14",
+      "schema_version": "2.1"
+    }
+  },
+  "domains": [],
+  "established": 1898,
+  "external_ids": [
+    {
+      "all": [
+        "grid.507539.d"
+      ],
+      "preferred": "grid.507539.d",
+      "type": "grid"
+    },
+    {
+      "all": [
+        "Q81654821"
+      ],
+      "preferred": null,
+      "type": "wikidata"
+    }
+  ],
+  "id": "https://ror.org/03p8xz723",
+  "links": [
+    {
+      "type": "website",
+      "value": "https://www.sana.de/seenlandklinikum"
+    }
+  ],
   "locations": [
     {
-      "geonames_id": 2898304,
       "geonames_details": {
         "continent_code": "EU",
         "continent_name": "Europe",
@@ -12,57 +46,62 @@
         "lat": 51.43787,
         "lng": 14.23549,
         "name": "Hoyerswerda"
-      }
-    }
-  ],
-  "established": 1898,
-  "external_ids": [
-    {
-      "type": "grid",
-      "all": [
-        "grid.507539.d"
-      ],
-      "preferred": "grid.507539.d"
-    },
-    {
-      "type": "wikidata",
-      "all": [
-        "Q81654821"
-      ],
-      "preferred": null
-    }
-  ],
-  "id": "https://ror.org/03p8xz723",
-  "domains": [],
-  "links": [
-    {
-      "type": "website",
-      "value": "https://www.seenlandklinikum.de/"
+      },
+      "geonames_id": 2898304
     }
   ],
   "names": [
     {
-      "value": "Lausitzer Seenland Klinikum",
+      "lang": "en",
+      "types": [
+        "alias"
+      ],
+      "value": "Hoyerswerda Hospital"
+    },
+    {
+      "lang": "de",
+      "types": [
+        "alias"
+      ],
+      "value": "Klinikum Hoyerswerda"
+    },
+    {
+      "lang": "de",
       "types": [
         "ror_display",
         "label"
       ],
-      "lang": "de"
+      "value": "Lausitzer Seenland Klinikum"
+    },
+    {
+      "lang": "de",
+      "types": [
+        "alias"
+      ],
+      "value": "Lausitzer Seenland Klinikum GmbH"
+    },
+    {
+      "lang": "de",
+      "types": [
+        "alias"
+      ],
+      "value": "Seenlandklinikum Hoyerswerda"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "label": "Technische Universität Dresden",
+      "type": "related",
+      "id": "https://ror.org/042aqky30"
+    },
+    {
+      "label": "Sana Kliniken AG",
+      "type": "parent",
+      "id": "https://ror.org/01b4gqk18"
+    }
+  ],
   "status": "active",
   "types": [
     "healthcare"
-  ],
-  "admin": {
-    "created": {
-      "date": "2019-12-18",
-      "schema_version": "1.0"
-    },
-    "last_modified": {
-      "date": "2024-12-11",
-      "schema_version": "2.1"
-    }
-  }
+  ]
 }
