@@ -67,7 +67,7 @@
     {
       "year": 2020,
       "works_count": 1,
-      "oa_works_count": 1,
+      "oa_works_count": 0,
       "cited_by_count": 0
     },
     {
@@ -238,26 +238,9 @@
   ],
   "topic_share": [
     {
-      "id": "https://openalex.org/T14091",
-      "display_name": "Industrial and Mining Safety",
-      "value": 4.71e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2213",
-        "display_name": "Safety, Risk, Reliability and Quality"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11619",
       "display_name": "Combustion and Detonation Processes",
-      "value": 4.44e-05,
+      "value": 4.33e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -272,9 +255,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T14091",
+      "display_name": "Industrial and Mining Safety",
+      "value": 4.32e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2213",
+        "display_name": "Safety, Risk, Reliability and Quality"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13840",
       "display_name": "Chemical Safety and Risk Management",
-      "value": 2.49e-05,
+      "value": 2.32e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1504",
         "display_name": "Chemical Health and Safety"
@@ -291,7 +291,7 @@
     {
       "id": "https://openalex.org/T11357",
       "display_name": "Risk and Safety Analysis",
-      "value": 1.77e-05,
+      "value": 1.67e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2213",
         "display_name": "Safety, Risk, Reliability and Quality"
@@ -308,7 +308,7 @@
     {
       "id": "https://openalex.org/T10806",
       "display_name": "Energetic Materials and Combustion",
-      "value": 1.21e-05,
+      "value": 1.19e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2505",
         "display_name": "Materials Chemistry"
@@ -325,7 +325,7 @@
     {
       "id": "https://openalex.org/T11317",
       "display_name": "Fire dynamics and safety research",
-      "value": 1.02e-05,
+      "value": 9.6e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2213",
         "display_name": "Safety, Risk, Reliability and Quality"
@@ -342,7 +342,7 @@
     {
       "id": "https://openalex.org/T13315",
       "display_name": "Occupational Health and Safety in Workplaces",
-      "value": 3.9e-06,
+      "value": 3.5e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -362,6 +362,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210157566",
   "awards_count": 8,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210157566",
-  "updated_date": "2026-11-25T18:21:36",
+  "updated_date": "2026-12-02T18:21:37",
   "created_date": "2022-02-02T04:48:36"
 }

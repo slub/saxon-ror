@@ -19,10 +19,10 @@
     "datafutures"
   ],
   "repositories": [],
-  "works_count": 20,
-  "works_count_with_children": 20,
-  "works_count_with_children_and_predecessors": 20,
-  "cited_by_count": 4,
+  "works_count": 23,
+  "works_count_with_children": 23,
+  "works_count_with_children_and_predecessors": 23,
+  "cited_by_count": 6,
   "summary_stats": {
     "2yr_mean_citedness": 0.25,
     "h_index": 1,
@@ -49,8 +49,8 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 5,
-      "oa_works_count": 5,
+      "works_count": 6,
+      "oa_works_count": 6,
       "cited_by_count": 1
     },
     {
@@ -63,22 +63,28 @@
       "year": 2024,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "year": 2023,
       "works_count": 3,
       "oa_works_count": 3,
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "year": 2022,
-      "works_count": 3,
-      "oa_works_count": 3,
+      "works_count": 4,
+      "oa_works_count": 4,
       "cited_by_count": 0
     },
     {
       "year": 2021,
+      "works_count": 1,
+      "oa_works_count": 1,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2020,
       "works_count": 1,
       "oa_works_count": 1,
       "cited_by_count": 0
@@ -94,32 +100,14 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4391768251",
-      "works_count": 20
+      "works_count": 23
     }
   ],
   "topics": [
     {
-      "id": "https://openalex.org/T12377",
-      "display_name": "Digital Humanities and Scholarship",
-      "count": 12,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1208",
-        "display_name": "Literature and Literary Theory"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/12",
-        "display_name": "Arts and Humanities"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11937",
       "display_name": "Research Data Management Practices",
-      "count": 11,
+      "count": 13,
       "score": 0.989300012588501,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
@@ -135,9 +123,27 @@
       }
     },
     {
+      "id": "https://openalex.org/T12377",
+      "display_name": "Digital Humanities and Scholarship",
+      "count": 13,
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1208",
+        "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11657",
       "display_name": "Digital and Traditional Archives Management",
-      "count": 7,
+      "count": 9,
       "score": 0.9976000189781189,
       "subfield": {
         "id": "https://openalex.org/subfields/1206",
@@ -196,6 +202,24 @@
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T14201",
+      "display_name": "Data Analysis and Archiving",
+      "count": 3,
+      "score": 0.012199999764561653,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3312",
+        "display_name": "Sociology and Political Science"
       },
       "field": {
         "id": "https://openalex.org/fields/33",
@@ -369,10 +393,28 @@
       }
     },
     {
+      "id": "https://openalex.org/T13231",
+      "display_name": "History, Culture, and Diplomacy",
+      "count": 1,
+      "score": 0.0019000000320374966,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1202",
+        "display_name": "History"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13364",
       "display_name": "Digitalization, Law, and Regulation",
       "count": 1,
-      "score": 0.06620000302791595,
+      "score": 0.05339999869465828,
       "subfield": {
         "id": "https://openalex.org/subfields/3308",
         "display_name": "Law"
@@ -394,6 +436,24 @@
       "subfield": {
         "id": "https://openalex.org/subfields/3300",
         "display_name": "General Social Sciences"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T14141",
+      "display_name": "Colonial History and Postcolonial Studies",
+      "count": 1,
+      "score": 0.003000000026077032,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3312",
+        "display_name": "Sociology and Political Science"
       },
       "field": {
         "id": "https://openalex.org/fields/33",
@@ -421,31 +481,13 @@
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T14201",
-      "display_name": "Data Analysis and Archiving",
-      "count": 1,
-      "score": 0.012199999764561653,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3312",
-        "display_name": "Sociology and Political Science"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T12478",
       "display_name": "Wikis in Education and Collaboration",
-      "value": 0.000166,
+      "value": 0.0001586,
       "subfield": {
         "id": "https://openalex.org/subfields/3315",
         "display_name": "Communication"
@@ -462,7 +504,7 @@
     {
       "id": "https://openalex.org/T12377",
       "display_name": "Digital Humanities and Scholarship",
-      "value": 0.0001141,
+      "value": 0.0001171,
       "subfield": {
         "id": "https://openalex.org/subfields/1208",
         "display_name": "Literature and Literary Theory"
@@ -477,9 +519,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T14201",
+      "display_name": "Data Analysis and Archiving",
+      "value": 8.26e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3312",
+        "display_name": "Sociology and Political Science"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T14320",
       "display_name": "Optics and Image Analysis",
-      "value": 8.41e-05,
+      "value": 7.9e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
@@ -496,7 +555,7 @@
     {
       "id": "https://openalex.org/T14330",
       "display_name": "Library Science and Information Systems",
-      "value": 8.19e-05,
+      "value": 7.78e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -513,7 +572,7 @@
     {
       "id": "https://openalex.org/T11657",
       "display_name": "Digital and Traditional Archives Management",
-      "value": 6.3e-05,
+      "value": 7.32e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1206",
         "display_name": "Conservation"
@@ -528,50 +587,16 @@
       }
     },
     {
-      "id": "https://openalex.org/T10215",
-      "display_name": "Semantic Web and Ontologies",
-      "value": 2.86e-05,
+      "id": "https://openalex.org/T13231",
+      "display_name": "History, Culture, and Diplomacy",
+      "value": 3.79e-05,
       "subfield": {
-        "id": "https://openalex.org/subfields/1702",
-        "display_name": "Artificial Intelligence"
+        "id": "https://openalex.org/subfields/1202",
+        "display_name": "History"
       },
       "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T14201",
-      "display_name": "Data Analysis and Archiving",
-      "value": 2.82e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3312",
-        "display_name": "Sociology and Political Science"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12734",
-      "display_name": "Information Systems and Technology Applications",
-      "value": 2.45e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1404",
-        "display_name": "Management Information Systems"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
       },
       "domain": {
         "id": "https://openalex.org/domains/2",
@@ -581,7 +606,7 @@
     {
       "id": "https://openalex.org/T11937",
       "display_name": "Research Data Management Practices",
-      "value": 2.23e-05,
+      "value": 2.83e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -596,9 +621,43 @@
       }
     },
     {
+      "id": "https://openalex.org/T10215",
+      "display_name": "Semantic Web and Ontologies",
+      "value": 2.79e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12734",
+      "display_name": "Information Systems and Technology Applications",
+      "value": 2.04e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1404",
+        "display_name": "Management Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11813",
       "display_name": "Library Collection Development and Digital Resources",
-      "value": 1.73e-05,
+      "value": 1.57e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
@@ -613,12 +672,12 @@
       }
     },
     {
-      "id": "https://openalex.org/T13910",
-      "display_name": "Computational and Text Analysis Methods",
-      "value": 1.52e-05,
+      "id": "https://openalex.org/T14141",
+      "display_name": "Colonial History and Postcolonial Studies",
+      "value": 1.55e-05,
       "subfield": {
-        "id": "https://openalex.org/subfields/3300",
-        "display_name": "General Social Sciences"
+        "id": "https://openalex.org/subfields/3312",
+        "display_name": "Sociology and Political Science"
       },
       "field": {
         "id": "https://openalex.org/fields/33",
@@ -632,7 +691,7 @@
     {
       "id": "https://openalex.org/T11986",
       "display_name": "Scientific Computing and Data Management",
-      "value": 1.5e-05,
+      "value": 1.48e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1802",
         "display_name": "Information Systems and Management"
@@ -647,9 +706,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T13910",
+      "display_name": "Computational and Text Analysis Methods",
+      "value": 1.46e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3300",
+        "display_name": "General Social Sciences"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11181",
       "display_name": "Advanced Data Storage Technologies",
-      "value": 1.34e-05,
+      "value": 1.3e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
         "display_name": "Computer Networks and Communications"
@@ -666,7 +742,7 @@
     {
       "id": "https://openalex.org/T11710",
       "display_name": "Biomedical Text Mining and Ontologies",
-      "value": 1.25e-05,
+      "value": 1.24e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2718",
         "display_name": "Health Informatics"
@@ -683,7 +759,7 @@
     {
       "id": "https://openalex.org/T13673",
       "display_name": "Library Services and Librarianship",
-      "value": 1.09e-05,
+      "value": 1.02e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
@@ -700,7 +776,7 @@
     {
       "id": "https://openalex.org/T13166",
       "display_name": "Information Science, Archives and Information Policy",
-      "value": 9.4e-06,
+      "value": 8.5e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
@@ -717,7 +793,7 @@
     {
       "id": "https://openalex.org/T13364",
       "display_name": "Digitalization, Law, and Regulation",
-      "value": 6.9e-06,
+      "value": 6.3e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/3308",
         "display_name": "Law"
@@ -734,7 +810,7 @@
     {
       "id": "https://openalex.org/T10101",
       "display_name": "Cloud Computing and Resource Management",
-      "value": 4.6e-06,
+      "value": 4.4e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -751,7 +827,7 @@
     {
       "id": "https://openalex.org/T14170",
       "display_name": "Classical Studies and Philology",
-      "value": 4.5e-06,
+      "value": 4.2e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/1203",
         "display_name": "Language and Linguistics"
@@ -771,6 +847,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4391768251",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4391768251",
-  "updated_date": "2026-11-26T18:21:33",
+  "updated_date": "2026-12-08T18:21:51",
   "created_date": "2024-02-14T01:14:19"
 }
