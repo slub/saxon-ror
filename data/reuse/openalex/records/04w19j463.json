@@ -18,14 +18,14 @@
     "European Alliance Against Depression"
   ],
   "repositories": [],
-  "works_count": 77,
-  "works_count_with_children": 77,
-  "works_count_with_children_and_predecessors": 77,
-  "cited_by_count": 1606,
+  "works_count": 63,
+  "works_count_with_children": 63,
+  "works_count_with_children_and_predecessors": 63,
+  "cited_by_count": 1583,
   "summary_stats": {
-    "2yr_mean_citedness": 3.9375,
-    "h_index": 21,
-    "i10_index": 25
+    "2yr_mean_citedness": 8.588235294117647,
+    "h_index": 20,
+    "i10_index": 28
   },
   "ids": {
     "openalex": "https://openalex.org/I4210151088",
@@ -48,33 +48,33 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 10,
-      "oa_works_count": 10,
-      "cited_by_count": 468
+      "works_count": 13,
+      "oa_works_count": 12,
+      "cited_by_count": 529
     },
     {
       "year": 2025,
-      "works_count": 4,
-      "oa_works_count": 4,
-      "cited_by_count": 311
+      "works_count": 6,
+      "oa_works_count": 6,
+      "cited_by_count": 337
     },
     {
       "year": 2024,
-      "works_count": 26,
-      "oa_works_count": 25,
-      "cited_by_count": 326
+      "works_count": 10,
+      "oa_works_count": 8,
+      "cited_by_count": 236
     },
     {
       "year": 2023,
-      "works_count": 6,
+      "works_count": 7,
       "oa_works_count": 6,
-      "cited_by_count": 211
+      "cited_by_count": 201
     },
     {
       "year": 2022,
-      "works_count": 9,
-      "oa_works_count": 9,
-      "cited_by_count": 114
+      "works_count": 4,
+      "oa_works_count": 4,
+      "cited_by_count": 106
     },
     {
       "year": 2021,
@@ -84,15 +84,15 @@
     },
     {
       "year": 2020,
-      "works_count": 2,
-      "oa_works_count": 1,
-      "cited_by_count": 33
+      "works_count": 3,
+      "oa_works_count": 2,
+      "cited_by_count": 34
     },
     {
       "year": 2019,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 35
+      "cited_by_count": 31
     },
     {
       "year": 2018,
@@ -104,7 +104,7 @@
       "year": 2017,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 8
+      "cited_by_count": 9
     },
     {
       "year": 2016,
@@ -129,14 +129,32 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210151088",
-      "works_count": 77
+      "works_count": 63
     }
   ],
   "topics": [
     {
+      "id": "https://openalex.org/T10272",
+      "display_name": "Mental Health Treatment and Access",
+      "count": 33,
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2738",
+        "display_name": "Psychiatry and Mental health"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10629",
       "display_name": "Health Policy Implementation Science",
-      "count": 35,
+      "count": 19,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/3600",
@@ -154,7 +172,7 @@
     {
       "id": "https://openalex.org/T11084",
       "display_name": "Workplace Health and Well-being",
-      "count": 35,
+      "count": 18,
       "score": 0.9990000128746033,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
@@ -170,63 +188,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10272",
-      "display_name": "Mental Health Treatment and Access",
-      "count": 29,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2738",
-        "display_name": "Psychiatry and Mental health"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12831",
-      "display_name": "School Health and Nursing Education",
-      "count": 18,
-      "score": 0.026100000366568565,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2739",
-        "display_name": "Public Health, Environmental and Occupational Health"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10376",
-      "display_name": "Suicide and Self-Harm Studies",
-      "count": 15,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3203",
-        "display_name": "Clinical Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11519",
       "display_name": "Digital Mental Health Interventions",
-      "count": 15,
+      "count": 17,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/3202",
@@ -242,9 +206,27 @@
       }
     },
     {
+      "id": "https://openalex.org/T10376",
+      "display_name": "Suicide and Self-Harm Studies",
+      "count": 16,
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3203",
+        "display_name": "Clinical Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12869",
       "display_name": "Occupational Health and Burnout",
-      "count": 9,
+      "count": 8,
       "score": 0.3093000054359436,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
@@ -257,6 +239,42 @@
       "domain": {
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10853",
+      "display_name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+      "count": 7,
+      "score": 0.9994999766349792,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3205",
+        "display_name": "Experimental and Cognitive Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13944",
+      "display_name": "Psychiatric care and mental health services",
+      "count": 6,
+      "score": 0.8744999766349792,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3203",
+        "display_name": "Clinical Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
       }
     },
     {
@@ -296,60 +314,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T13944",
-      "display_name": "Psychiatric care and mental health services",
-      "count": 5,
-      "score": 0.8744999766349792,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3203",
-        "display_name": "Clinical Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12010",
-      "display_name": "Evaluation and Performance Assessment",
-      "count": 4,
-      "score": 0.8481000065803528,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3321",
-        "display_name": "Public Administration"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10853",
-      "display_name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
-      "count": 3,
-      "score": 9.999999747378752e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3205",
-        "display_name": "Experimental and Cognitive Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11071",
       "display_name": "Treatment of Major Depression",
       "count": 3,
@@ -368,6 +332,60 @@
       }
     },
     {
+      "id": "https://openalex.org/T12010",
+      "display_name": "Evaluation and Performance Assessment",
+      "count": 3,
+      "score": 0.41769999265670776,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3321",
+        "display_name": "Public Administration"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12831",
+      "display_name": "School Health and Nursing Education",
+      "count": 3,
+      "score": 0.026100000366568565,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2739",
+        "display_name": "Public Health, Environmental and Occupational Health"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13283",
+      "display_name": "Mental Health Research Topics",
+      "count": 3,
+      "score": 0.0010000000474974513,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3205",
+        "display_name": "Experimental and Cognitive Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13315",
       "display_name": "Occupational Health and Safety in Workplaces",
       "count": 3,
@@ -383,6 +401,60 @@
       "domain": {
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10182",
+      "display_name": "Child and Adolescent Psychosocial and Emotional Development",
+      "count": 2,
+      "score": 0.031700000166893005,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3203",
+        "display_name": "Clinical Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10314",
+      "display_name": "Social and Intergroup Psychology",
+      "count": 2,
+      "score": 0.00019999999494757503,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3312",
+        "display_name": "Sociology and Political Science"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10355",
+      "display_name": "Impact of Technology on Adolescents",
+      "count": 2,
+      "score": 0.9970999956130981,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3312",
+        "display_name": "Sociology and Political Science"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
       }
     },
     {
@@ -476,24 +548,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T13283",
-      "display_name": "Mental Health Research Topics",
-      "count": 2,
-      "score": 0.0010000000474974513,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3205",
-        "display_name": "Experimental and Cognitive Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10009",
       "display_name": "Dementia and Cognitive Impairment Research",
       "count": 1,
@@ -512,28 +566,10 @@
       }
     },
     {
-      "id": "https://openalex.org/T10043",
-      "display_name": "Substance Abuse Treatment and Outcomes",
+      "id": "https://openalex.org/T10168",
+      "display_name": "COVID-19 and Mental Health",
       "count": 1,
-      "score": 0.35420000553131104,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2713",
-        "display_name": "Epidemiology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10182",
-      "display_name": "Child and Adolescent Psychosocial and Emotional Development",
-      "count": 1,
-      "score": 0.031700000166893005,
+      "score": 0.1889999955892563,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -546,83 +582,13 @@
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T10254",
-      "display_name": "Innovations in Medical Education",
-      "count": 1,
-      "score": 0.06769999861717224,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3304",
-        "display_name": "Education"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10314",
-      "display_name": "Social and Intergroup Psychology",
-      "count": 1,
-      "score": 0.00019999999494757503,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3312",
-        "display_name": "Sociology and Political Science"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
     }
   ],
   "topic_share": [
     {
-      "id": "https://openalex.org/T10629",
-      "display_name": "Health Policy Implementation Science",
-      "value": 0.000263,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3600",
-        "display_name": "General Health Professions"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/36",
-        "display_name": "Health Professions"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11084",
-      "display_name": "Workplace Health and Well-being",
-      "value": 0.0002553,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2739",
-        "display_name": "Public Health, Environmental and Occupational Health"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11519",
       "display_name": "Digital Mental Health Interventions",
-      "value": 0.0002142,
+      "value": 0.0002358,
       "subfield": {
         "id": "https://openalex.org/subfields/3202",
         "display_name": "Applied Psychology"
@@ -637,9 +603,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T10629",
+      "display_name": "Health Policy Implementation Science",
+      "value": 0.0001513,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3600",
+        "display_name": "General Health Professions"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/36",
+        "display_name": "Health Professions"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10272",
       "display_name": "Mental Health Treatment and Access",
-      "value": 0.0001345,
+      "value": 0.0001479,
       "subfield": {
         "id": "https://openalex.org/subfields/2738",
         "display_name": "Psychiatry and Mental health"
@@ -654,26 +637,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12831",
-      "display_name": "School Health and Nursing Education",
-      "value": 0.0001341,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2739",
-        "display_name": "Public Health, Environmental and Occupational Health"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10376",
       "display_name": "Suicide and Self-Harm Studies",
-      "value": 0.0001184,
+      "value": 0.0001201,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -688,26 +654,26 @@
       }
     },
     {
-      "id": "https://openalex.org/T13605",
-      "display_name": "Homicide, Infanticide, and Child Abuse",
-      "value": 7.49e-05,
+      "id": "https://openalex.org/T11084",
+      "display_name": "Workplace Health and Well-being",
+      "value": 0.0001167,
       "subfield": {
-        "id": "https://openalex.org/subfields/3312",
-        "display_name": "Sociology and Political Science"
+        "id": "https://openalex.org/subfields/2739",
+        "display_name": "Public Health, Environmental and Occupational Health"
       },
       "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
       },
       "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
       }
     },
     {
-      "id": "https://openalex.org/T12595",
-      "display_name": "Romani and Gypsy Studies",
-      "value": 7.24e-05,
+      "id": "https://openalex.org/T13605",
+      "display_name": "Homicide, Infanticide, and Child Abuse",
+      "value": 7.15e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3312",
         "display_name": "Sociology and Political Science"
@@ -724,7 +690,7 @@
     {
       "id": "https://openalex.org/T13118",
       "display_name": "Psychological Treatments and Disorders",
-      "value": 7.24e-05,
+      "value": 6.81e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -739,9 +705,43 @@
       }
     },
     {
+      "id": "https://openalex.org/T12595",
+      "display_name": "Romani and Gypsy Studies",
+      "value": 6.2e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3312",
+        "display_name": "Sociology and Political Science"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13283",
+      "display_name": "Mental Health Research Topics",
+      "value": 5.59e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3205",
+        "display_name": "Experimental and Cognitive Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12869",
       "display_name": "Occupational Health and Burnout",
-      "value": 7.1e-05,
+      "value": 5.57e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -758,7 +758,7 @@
     {
       "id": "https://openalex.org/T12010",
       "display_name": "Evaluation and Performance Assessment",
-      "value": 5.9e-05,
+      "value": 4.21e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3321",
         "display_name": "Public Administration"
@@ -773,43 +773,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10912",
-      "display_name": "Telemedicine and Telehealth Implementation",
-      "value": 3.79e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2739",
-        "display_name": "Public Health, Environmental and Occupational Health"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T13283",
-      "display_name": "Mental Health Research Topics",
-      "value": 3.76e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3205",
-        "display_name": "Experimental and Cognitive Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T13944",
       "display_name": "Psychiatric care and mental health services",
-      "value": 3.37e-05,
+      "value": 3.82e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -824,9 +790,43 @@
       }
     },
     {
+      "id": "https://openalex.org/T10912",
+      "display_name": "Telemedicine and Telehealth Implementation",
+      "value": 3.7e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2739",
+        "display_name": "Public Health, Environmental and Occupational Health"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10853",
+      "display_name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+      "value": 2.63e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3205",
+        "display_name": "Experimental and Cognitive Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10762",
       "display_name": "Migration, Health and Trauma",
-      "value": 2.56e-05,
+      "value": 2.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -843,7 +843,7 @@
     {
       "id": "https://openalex.org/T11824",
       "display_name": "Injury Epidemiology and Prevention",
-      "value": 2.48e-05,
+      "value": 2.4e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -858,9 +858,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11705",
+      "display_name": "Gambling Behavior and Treatments",
+      "value": 2.3e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3203",
+        "display_name": "Clinical Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11888",
       "display_name": "Gender Roles and Identity Studies",
-      "value": 2.31e-05,
+      "value": 2.08e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3318",
         "display_name": "Gender Studies"
@@ -875,9 +892,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11959",
-      "display_name": "Employment and Welfare Studies",
-      "value": 1.99e-05,
+      "id": "https://openalex.org/T12831",
+      "display_name": "School Health and Nursing Education",
+      "value": 2.05e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -894,7 +911,7 @@
     {
       "id": "https://openalex.org/T11639",
       "display_name": "Mental Health and Patient Involvement",
-      "value": 1.89e-05,
+      "value": 1.86e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3600",
         "display_name": "General Health Professions"
@@ -911,7 +928,7 @@
     {
       "id": "https://openalex.org/T11071",
       "display_name": "Treatment of Major Depression",
-      "value": 1.79e-05,
+      "value": 1.75e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2736",
         "display_name": "Pharmacology (medical)"
@@ -928,7 +945,24 @@
     {
       "id": "https://openalex.org/T11388",
       "display_name": "Grief, Bereavement, and Mental Health",
-      "value": 1.72e-05,
+      "value": 1.54e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3203",
+        "display_name": "Clinical Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12335",
+      "display_name": "Sexuality, Behavior, and Technology",
+      "value": 1.45e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -945,7 +979,7 @@
     {
       "id": "https://openalex.org/T12844",
       "display_name": "Psychology and Mental Health",
-      "value": 1.53e-05,
+      "value": 1.41e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -962,44 +996,10 @@
     {
       "id": "https://openalex.org/T12704",
       "display_name": "Stress and Burnout Research",
-      "value": 1.42e-05,
+      "value": 1.24e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3207",
         "display_name": "Social Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12666",
-      "display_name": "Historical Psychiatry and Medical Practices",
-      "value": 1.27e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3203",
-        "display_name": "Clinical Psychology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/32",
-        "display_name": "Psychology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10853",
-      "display_name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
-      "value": 1.19e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3205",
-        "display_name": "Experimental and Cognitive Psychology"
       },
       "field": {
         "id": "https://openalex.org/fields/32",
@@ -1016,6 +1016,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210151088",
   "awards_count": 3,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210151088",
-  "updated_date": "2026-12-01T18:21:22",
+  "updated_date": "2026-12-15T18:20:52",
   "created_date": "2022-02-02T04:48:36"
 }

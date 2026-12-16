@@ -24,10 +24,10 @@
   "works_count": 76,
   "works_count_with_children": 76,
   "works_count_with_children_and_predecessors": 76,
-  "cited_by_count": 246,
+  "cited_by_count": 286,
   "summary_stats": {
-    "2yr_mean_citedness": 0.8333333333333334,
-    "h_index": 7,
+    "2yr_mean_citedness": 0.8709677419354839,
+    "h_index": 8,
     "i10_index": 7
   },
   "ids": {
@@ -68,33 +68,33 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 23,
+      "works_count": 22,
       "oa_works_count": 14,
-      "cited_by_count": 113
+      "cited_by_count": 145
     },
     {
       "year": 2025,
       "works_count": 8,
-      "oa_works_count": 6,
-      "cited_by_count": 38
+      "oa_works_count": 7,
+      "cited_by_count": 43
     },
     {
       "year": 2024,
-      "works_count": 14,
-      "oa_works_count": 13,
-      "cited_by_count": 45
+      "works_count": 15,
+      "oa_works_count": 14,
+      "cited_by_count": 46
     },
     {
       "year": 2023,
       "works_count": 16,
       "oa_works_count": 12,
-      "cited_by_count": 39
+      "cited_by_count": 40
     },
     {
       "year": 2022,
       "works_count": 5,
       "oa_works_count": 2,
-      "cited_by_count": 8
+      "cited_by_count": 9
     },
     {
       "year": 2021,
@@ -126,7 +126,7 @@
     {
       "id": "https://openalex.org/T10173",
       "display_name": "Computational Fluid Dynamics and Aerodynamics",
-      "count": 41,
+      "count": 42,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/2206",
@@ -216,7 +216,7 @@
     {
       "id": "https://openalex.org/T10682",
       "display_name": "Quantum Computing Algorithms and Architecture",
-      "count": 7,
+      "count": 6,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/3107",
@@ -243,6 +243,24 @@
       "field": {
         "id": "https://openalex.org/fields/22",
         "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11206",
+      "display_name": "Model Reduction and Neural Networks",
+      "count": 6,
+      "score": 0.9160000085830688,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3109",
+        "display_name": "Statistical and Nonlinear Physics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -279,42 +297,6 @@
       "field": {
         "id": "https://openalex.org/fields/22",
         "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11206",
-      "display_name": "Model Reduction and Neural Networks",
-      "count": 5,
-      "score": 0.9160000085830688,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3109",
-        "display_name": "Statistical and Nonlinear Physics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11804",
-      "display_name": "Quantum many-body systems",
-      "count": 5,
-      "score": 0.007899999618530273,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3104",
-        "display_name": "Condensed Matter Physics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -430,6 +412,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T11804",
+      "display_name": "Quantum many-body systems",
+      "count": 4,
+      "score": 0.007899999618530273,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3104",
+        "display_name": "Condensed Matter Physics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11986",
       "display_name": "Scientific Computing and Data Management",
       "count": 4,
@@ -538,13 +538,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T10996",
-      "display_name": "Computational Geometry and Mesh Generation",
+      "id": "https://openalex.org/T10848",
+      "display_name": "Advanced Multi-Objective Optimization Algorithms",
       "count": 2,
-      "score": 0.004399999976158142,
+      "score": 0.15309999883174896,
       "subfield": {
-        "id": "https://openalex.org/subfields/1704",
-        "display_name": "Computer Graphics and Computer-Aided Design"
+        "id": "https://openalex.org/subfields/1703",
+        "display_name": "Computational Theory and Mathematics"
       },
       "field": {
         "id": "https://openalex.org/fields/17",
@@ -578,7 +578,7 @@
     {
       "id": "https://openalex.org/T11751",
       "display_name": "Lattice Boltzmann Simulation Studies",
-      "value": 0.0001909,
+      "value": 0.0001874,
       "subfield": {
         "id": "https://openalex.org/subfields/2206",
         "display_name": "Computational Mechanics"
@@ -595,7 +595,7 @@
     {
       "id": "https://openalex.org/T14347",
       "display_name": "Big Data and Digital Economy",
-      "value": 0.0001743,
+      "value": 0.0001673,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -612,7 +612,7 @@
     {
       "id": "https://openalex.org/T10173",
       "display_name": "Computational Fluid Dynamics and Aerodynamics",
-      "value": 0.0001058,
+      "value": 0.0001051,
       "subfield": {
         "id": "https://openalex.org/subfields/2206",
         "display_name": "Computational Mechanics"
@@ -629,7 +629,7 @@
     {
       "id": "https://openalex.org/T10792",
       "display_name": "Matrix Theory and Algorithms",
-      "value": 8.68e-05,
+      "value": 8.47e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
         "display_name": "Computational Theory and Mathematics"
@@ -646,7 +646,7 @@
     {
       "id": "https://openalex.org/T10339",
       "display_name": "Advanced Numerical Methods in Computational Mathematics",
-      "value": 7.24e-05,
+      "value": 7.08e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2206",
         "display_name": "Computational Mechanics"
@@ -663,7 +663,7 @@
     {
       "id": "https://openalex.org/T10054",
       "display_name": "Parallel Computing and Optimization Techniques",
-      "value": 6.34e-05,
+      "value": 6.15e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -678,26 +678,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10682",
-      "display_name": "Quantum Computing Algorithms and Architecture",
-      "value": 5.28e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3107",
-        "display_name": "Atomic and Molecular Physics, and Optics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11206",
       "display_name": "Model Reduction and Neural Networks",
-      "value": 4.75e-05,
+      "value": 5.55e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3109",
         "display_name": "Statistical and Nonlinear Physics"
@@ -712,9 +695,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11524",
-      "display_name": "Advanced Aircraft Design and Technologies",
-      "value": 4.74e-05,
+      "id": "https://openalex.org/T11008",
+      "display_name": "Aerodynamics and Acoustics in Jet Flows",
+      "value": 4.54e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -729,9 +712,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11008",
-      "display_name": "Aerodynamics and Acoustics in Jet Flows",
-      "value": 4.69e-05,
+      "id": "https://openalex.org/T11524",
+      "display_name": "Advanced Aircraft Design and Technologies",
+      "value": 4.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -739,6 +722,23 @@
       "field": {
         "id": "https://openalex.org/fields/22",
         "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10682",
+      "display_name": "Quantum Computing Algorithms and Architecture",
+      "value": 4.41e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3107",
+        "display_name": "Atomic and Molecular Physics, and Optics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -748,7 +748,7 @@
     {
       "id": "https://openalex.org/T12007",
       "display_name": "Plasma and Flow Control in Aerodynamics",
-      "value": 4.32e-05,
+      "value": 4.19e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -765,7 +765,7 @@
     {
       "id": "https://openalex.org/T11416",
       "display_name": "Numerical Solvers for Ordinary Differential Equations",
-      "value": 3.9e-05,
+      "value": 3.81e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2612",
         "display_name": "Numerical Analysis"
@@ -782,7 +782,7 @@
     {
       "id": "https://openalex.org/T11096",
       "display_name": "Aeroelasticity and Vibration Control",
-      "value": 3.82e-05,
+      "value": 3.71e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -799,7 +799,7 @@
     {
       "id": "https://openalex.org/T10680",
       "display_name": "Wind Energy Research and Development",
-      "value": 3.69e-05,
+      "value": 3.45e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2105",
         "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -814,43 +814,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12303",
-      "display_name": "Tensor decomposition and applications",
-      "value": 3.61e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2605",
-        "display_name": "Computational Mathematics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/26",
-        "display_name": "Mathematics"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11804",
-      "display_name": "Quantum many-body systems",
-      "value": 3.3e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3104",
-        "display_name": "Condensed Matter Physics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11986",
       "display_name": "Scientific Computing and Data Management",
-      "value": 3e-05,
+      "value": 2.95e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1802",
         "display_name": "Information Systems and Management"
@@ -867,7 +833,7 @@
     {
       "id": "https://openalex.org/T10944",
       "display_name": "Turbomachinery Performance and Optimization",
-      "value": 2.92e-05,
+      "value": 2.79e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -882,9 +848,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11804",
+      "display_name": "Quantum many-body systems",
+      "value": 2.62e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3104",
+        "display_name": "Condensed Matter Physics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12000",
       "display_name": "Systems Engineering Methodologies and Applications",
-      "value": 2.72e-05,
+      "value": 2.61e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2207",
         "display_name": "Control and Systems Engineering"
@@ -899,43 +882,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11159",
-      "display_name": "Manufacturing Process and Optimization",
-      "value": 2.64e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2209",
-        "display_name": "Industrial and Manufacturing Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11729",
-      "display_name": "Product Development and Customization",
-      "value": 2.62e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1405",
-        "display_name": "Management of Technology and Innovation"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11245",
       "display_name": "Advanced Numerical Analysis Techniques",
-      "value": 2.58e-05,
+      "value": 2.51e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2206",
         "display_name": "Computational Mechanics"
@@ -950,16 +899,33 @@
       }
     },
     {
-      "id": "https://openalex.org/T10996",
-      "display_name": "Computational Geometry and Mesh Generation",
-      "value": 2.18e-05,
+      "id": "https://openalex.org/T11729",
+      "display_name": "Product Development and Customization",
+      "value": 2.43e-05,
       "subfield": {
-        "id": "https://openalex.org/subfields/1704",
-        "display_name": "Computer Graphics and Computer-Aided Design"
+        "id": "https://openalex.org/subfields/1405",
+        "display_name": "Management of Technology and Innovation"
       },
       "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11159",
+      "display_name": "Manufacturing Process and Optimization",
+      "value": 2.37e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2209",
+        "display_name": "Industrial and Manufacturing Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -969,7 +935,7 @@
     {
       "id": "https://openalex.org/T11697",
       "display_name": "Numerical Methods and Algorithms",
-      "value": 2.09e-05,
+      "value": 2.04e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
         "display_name": "Computational Theory and Mathematics"
@@ -986,7 +952,7 @@
     {
       "id": "https://openalex.org/T10740",
       "display_name": "Wind Turbine Control Systems",
-      "value": 2.08e-05,
+      "value": 2e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -999,6 +965,40 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T10715",
+      "display_name": "Distributed and Parallel Computing Systems",
+      "value": 1.99e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10848",
+      "display_name": "Advanced Multi-Objective Optimization Algorithms",
+      "value": 1.93e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1703",
+        "display_name": "Computational Theory and Mathematics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
     }
   ],
   "is_super_system": false,
@@ -1006,6 +1006,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405269899",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405269899",
-  "updated_date": "2026-12-01T18:21:22",
+  "updated_date": "2026-12-13T18:21:25",
   "created_date": "2026-06-25T03:30:22"
 }

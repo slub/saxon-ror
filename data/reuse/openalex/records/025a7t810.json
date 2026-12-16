@@ -24,14 +24,14 @@
     "DRESDEN-concept Genome Centre"
   ],
   "repositories": [],
-  "works_count": 204,
-  "works_count_with_children": 204,
-  "works_count_with_children_and_predecessors": 204,
-  "cited_by_count": 9443,
+  "works_count": 175,
+  "works_count_with_children": 175,
+  "works_count_with_children_and_predecessors": 175,
+  "cited_by_count": 9384,
   "summary_stats": {
-    "2yr_mean_citedness": 5.707692307692308,
-    "h_index": 38,
-    "i10_index": 95
+    "2yr_mean_citedness": 7.510204081632653,
+    "h_index": 39,
+    "i10_index": 94
   },
   "ids": {
     "openalex": "https://openalex.org/I4405268811",
@@ -79,45 +79,45 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 27,
-      "oa_works_count": 23,
-      "cited_by_count": 2531
+      "works_count": 30,
+      "oa_works_count": 25,
+      "cited_by_count": 2694
     },
     {
       "year": 2025,
-      "works_count": 32,
-      "oa_works_count": 28,
-      "cited_by_count": 2126
+      "works_count": 31,
+      "oa_works_count": 27,
+      "cited_by_count": 2152
     },
     {
       "year": 2024,
-      "works_count": 33,
-      "oa_works_count": 33,
-      "cited_by_count": 1864
+      "works_count": 24,
+      "oa_works_count": 24,
+      "cited_by_count": 1739
     },
     {
       "year": 2023,
-      "works_count": 32,
-      "oa_works_count": 31,
-      "cited_by_count": 1478
+      "works_count": 25,
+      "oa_works_count": 24,
+      "cited_by_count": 1410
     },
     {
       "year": 2022,
-      "works_count": 32,
-      "oa_works_count": 30,
-      "cited_by_count": 859
+      "works_count": 24,
+      "oa_works_count": 22,
+      "cited_by_count": 828
     },
     {
       "year": 2021,
-      "works_count": 21,
-      "oa_works_count": 19,
-      "cited_by_count": 459
+      "works_count": 15,
+      "oa_works_count": 13,
+      "cited_by_count": 426
     },
     {
       "year": 2020,
-      "works_count": 17,
-      "oa_works_count": 14,
-      "cited_by_count": 109
+      "works_count": 16,
+      "oa_works_count": 13,
+      "cited_by_count": 112
     },
     {
       "year": 2019,
@@ -142,7 +142,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4405268811",
-      "works_count": 204
+      "works_count": 175
     }
   ],
   "topics": [
@@ -167,8 +167,26 @@
     {
       "id": "https://openalex.org/T10268",
       "display_name": "Developmental Biology and Gene Regulation",
-      "count": 22,
+      "count": 21,
       "score": 0.8413000106811523,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11289",
+      "display_name": "Single-cell and spatial transcriptomics",
+      "count": 19,
+      "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/1312",
         "display_name": "Molecular Biology"
@@ -185,7 +203,7 @@
     {
       "id": "https://openalex.org/T10608",
       "display_name": "Neurogenesis and neuroplasticity mechanisms",
-      "count": 20,
+      "count": 18,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2806",
@@ -201,45 +219,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11289",
-      "display_name": "Single-cell and spatial transcriptomics",
-      "count": 18,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10222",
-      "display_name": "Genomics and Chromatin Dynamics",
-      "count": 16,
-      "score": 0.9804999828338623,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10345",
       "display_name": "Hematopoietic Stem Cell Transplantation",
-      "count": 15,
+      "count": 16,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
@@ -255,9 +237,27 @@
       }
     },
     {
+      "id": "https://openalex.org/T10222",
+      "display_name": "Genomics and Chromatin Dynamics",
+      "count": 14,
+      "score": 0.9804999828338623,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10269",
       "display_name": "Epigenetics and DNA Methylation",
-      "count": 14,
+      "count": 12,
       "score": 0.9848999977111816,
       "subfield": {
         "id": "https://openalex.org/subfields/1312",
@@ -345,24 +345,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T11685",
-      "display_name": "Zebrafish Biomedical Research Applications",
-      "count": 9,
-      "score": 0.8529999852180481,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1307",
-        "display_name": "Cell Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10505",
       "display_name": "Pluripotent Stem Cells Research",
       "count": 8,
@@ -392,6 +374,24 @@
       "field": {
         "id": "https://openalex.org/fields/24",
         "display_name": "Immunology and Microbiology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11685",
+      "display_name": "Zebrafish Biomedical Research Applications",
+      "count": 8,
+      "score": 0.8481000065803528,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1307",
+        "display_name": "Cell Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
       },
       "domain": {
         "id": "https://openalex.org/domains/1",
@@ -435,13 +435,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T10937",
-      "display_name": "Telomeres, Telomerase, and Senescence",
+      "id": "https://openalex.org/T10885",
+      "display_name": "Gene expression and cancer classification",
       "count": 6,
-      "score": 0.8119999766349792,
+      "score": 0.001500000013038516,
       "subfield": {
-        "id": "https://openalex.org/subfields/1307",
-        "display_name": "Cell Biology"
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
       },
       "field": {
         "id": "https://openalex.org/fields/13",
@@ -450,42 +450,6 @@
       "domain": {
         "id": "https://openalex.org/domains/1",
         "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11668",
-      "display_name": "interferon and immune responses",
-      "count": 6,
-      "score": 0.9932000041007996,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2403",
-        "display_name": "Immunology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/24",
-        "display_name": "Immunology and Microbiology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10351",
-      "display_name": "Liver Disease Diagnosis and Treatment",
-      "count": 5,
-      "score": 0.9955999851226807,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2721",
-        "display_name": "Hepatology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
       }
     },
     {
@@ -543,13 +507,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T10885",
-      "display_name": "Gene expression and cancer classification",
+      "id": "https://openalex.org/T10937",
+      "display_name": "Telomeres, Telomerase, and Senescence",
       "count": 5,
-      "score": 0.001500000013038516,
+      "score": 0.8119999766349792,
       "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
+        "id": "https://openalex.org/subfields/1307",
+        "display_name": "Cell Biology"
       },
       "field": {
         "id": "https://openalex.org/fields/13",
@@ -558,24 +522,6 @@
       "domain": {
         "id": "https://openalex.org/domains/1",
         "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10966",
-      "display_name": "Liver physiology and pathology",
-      "count": 5,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2721",
-        "display_name": "Hepatology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
       }
     },
     {
@@ -595,47 +541,67 @@
         "id": "https://openalex.org/domains/1",
         "display_name": "Life Sciences"
       }
+    },
+    {
+      "id": "https://openalex.org/T11668",
+      "display_name": "interferon and immune responses",
+      "count": 5,
+      "score": 0.9932000041007996,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2403",
+        "display_name": "Immunology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/24",
+        "display_name": "Immunology and Microbiology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13199",
+      "display_name": "Digestive system and related health",
+      "count": 5,
+      "score": 0.3391000032424927,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2715",
+        "display_name": "Gastroenterology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10129",
+      "display_name": "Glioma Diagnosis and Treatment",
+      "count": 4,
+      "score": 0.9961000084877014,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2730",
+        "display_name": "Oncology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
     }
   ],
   "topic_share": [
     {
-      "id": "https://openalex.org/T12789",
-      "display_name": "Planarian Biology and Electrostimulation",
-      "value": 0.0002143,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11685",
-      "display_name": "Zebrafish Biomedical Research Applications",
-      "value": 0.0002005,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1307",
-        "display_name": "Cell Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11289",
       "display_name": "Single-cell and spatial transcriptomics",
-      "value": 0.0001859,
+      "value": 0.0002049,
       "subfield": {
         "id": "https://openalex.org/subfields/1312",
         "display_name": "Molecular Biology"
@@ -652,7 +618,7 @@
     {
       "id": "https://openalex.org/T11228",
       "display_name": "Bat Biology and Ecology Studies",
-      "value": 0.0001824,
+      "value": 0.0001957,
       "subfield": {
         "id": "https://openalex.org/subfields/1105",
         "display_name": "Ecology, Evolution, Behavior and Systematics"
@@ -667,9 +633,43 @@
       }
     },
     {
+      "id": "https://openalex.org/T12789",
+      "display_name": "Planarian Biology and Electrostimulation",
+      "value": 0.000177,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11685",
+      "display_name": "Zebrafish Biomedical Research Applications",
+      "value": 0.0001741,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1307",
+        "display_name": "Cell Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13199",
       "display_name": "Digestive system and related health",
-      "value": 0.0001357,
+      "value": 0.0001323,
       "subfield": {
         "id": "https://openalex.org/subfields/2715",
         "display_name": "Gastroenterology"
@@ -686,7 +686,7 @@
     {
       "id": "https://openalex.org/T10608",
       "display_name": "Neurogenesis and neuroplasticity mechanisms",
-      "value": 9.96e-05,
+      "value": 8.8e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2806",
         "display_name": "Developmental Neuroscience"
@@ -703,7 +703,7 @@
     {
       "id": "https://openalex.org/T12352",
       "display_name": "Heparin-Induced Thrombocytopenia and Thrombosis",
-      "value": 8.54e-05,
+      "value": 8.43e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
         "display_name": "Hematology"
@@ -720,126 +720,7 @@
     {
       "id": "https://openalex.org/T11313",
       "display_name": "Immune cells in cancer",
-      "value": 8.28e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2403",
-        "display_name": "Immunology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/24",
-        "display_name": "Immunology and Microbiology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T13650",
-      "display_name": "Computational Physics and Python Applications",
-      "value": 8.04e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1712",
-        "display_name": "Software"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10937",
-      "display_name": "Telomeres, Telomerase, and Senescence",
-      "value": 7.53e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1307",
-        "display_name": "Cell Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T13937",
-      "display_name": "Genetics, Bioinformatics, and Biomedical Research",
-      "value": 7.08e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10268",
-      "display_name": "Developmental Biology and Gene Regulation",
-      "value": 6.75e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10505",
-      "display_name": "Pluripotent Stem Cells Research",
-      "value": 6.52e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10345",
-      "display_name": "Hematopoietic Stem Cell Transplantation",
-      "value": 6.42e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2720",
-        "display_name": "Hematology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11668",
-      "display_name": "interferon and immune responses",
-      "value": 6.27e-05,
+      "value": 8.31e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2403",
         "display_name": "Immunology"
@@ -856,7 +737,7 @@
     {
       "id": "https://openalex.org/T13679",
       "display_name": "Tardigrade Biology and Ecology",
-      "value": 5.93e-05,
+      "value": 8.18e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1105",
         "display_name": "Ecology, Evolution, Behavior and Systematics"
@@ -871,9 +752,111 @@
       }
     },
     {
+      "id": "https://openalex.org/T13650",
+      "display_name": "Computational Physics and Python Applications",
+      "value": 7.84e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1712",
+        "display_name": "Software"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13937",
+      "display_name": "Genetics, Bioinformatics, and Biomedical Research",
+      "value": 6.97e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10345",
+      "display_name": "Hematopoietic Stem Cell Transplantation",
+      "value": 6.75e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2720",
+        "display_name": "Hematology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10505",
+      "display_name": "Pluripotent Stem Cells Research",
+      "value": 6.5e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10268",
+      "display_name": "Developmental Biology and Gene Regulation",
+      "value": 6.36e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10937",
+      "display_name": "Telomeres, Telomerase, and Senescence",
+      "value": 6.23e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1307",
+        "display_name": "Cell Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12286",
       "display_name": "Erythrocyte Function and Pathophysiology",
-      "value": 5.88e-05,
+      "value": 5.77e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2737",
         "display_name": "Physiology (medical)"
@@ -888,9 +871,43 @@
       }
     },
     {
+      "id": "https://openalex.org/T10885",
+      "display_name": "Gene expression and cancer classification",
+      "value": 5.75e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1312",
+        "display_name": "Molecular Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13127",
+      "display_name": "Biotin and Related Studies",
+      "value": 5.64e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1307",
+        "display_name": "Cell Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10176",
       "display_name": "Mesenchymal stem cell research",
-      "value": 5.27e-05,
+      "value": 5.29e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1307",
         "display_name": "Cell Biology"
@@ -907,7 +924,7 @@
     {
       "id": "https://openalex.org/T10015",
       "display_name": "Genomics and Phylogenetic Studies",
-      "value": 5.04e-05,
+      "value": 5.21e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1312",
         "display_name": "Molecular Biology"
@@ -922,9 +939,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11668",
+      "display_name": "interferon and immune responses",
+      "value": 5.2e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2403",
+        "display_name": "Immunology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/24",
+        "display_name": "Immunology and Microbiology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11171",
       "display_name": "Diabetes and associated disorders",
-      "value": 4.99e-05,
+      "value": 4.89e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1311",
         "display_name": "Genetics"
@@ -939,26 +973,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10885",
-      "display_name": "Gene expression and cancer classification",
-      "value": 4.71e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1312",
-        "display_name": "Molecular Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10434",
       "display_name": "Chromosomal and Genetic Variations",
-      "value": 4.17e-05,
+      "value": 4.23e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1311",
         "display_name": "Genetics"
@@ -975,7 +992,7 @@
     {
       "id": "https://openalex.org/T10855",
       "display_name": "Amyotrophic Lateral Sclerosis Research",
-      "value": 4.08e-05,
+      "value": 4.03e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -992,27 +1009,10 @@
     {
       "id": "https://openalex.org/T10925",
       "display_name": "Spinal Cord Injury Research",
-      "value": 3.95e-05,
+      "value": 3.86e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12919",
-      "display_name": "Blood disorders and treatments",
-      "value": 3.85e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2720",
-        "display_name": "Hematology"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -1029,6 +1029,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405268811",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405268811",
-  "updated_date": "2026-12-01T18:21:22",
+  "updated_date": "2026-12-15T18:20:52",
   "created_date": "2026-06-25T03:30:22"
 }

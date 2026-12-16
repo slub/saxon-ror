@@ -19,7 +19,7 @@
   "works_count": 9,
   "works_count_with_children": 9,
   "works_count_with_children_and_predecessors": 9,
-  "cited_by_count": 40,
+  "cited_by_count": 38,
   "summary_stats": {
     "2yr_mean_citedness": 0.0,
     "h_index": 4,
@@ -48,13 +48,13 @@
       "year": 2026,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 3
+      "cited_by_count": 2
     },
     {
       "year": 2025,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 3
+      "cited_by_count": 2
     },
     {
       "year": 2024,
@@ -334,7 +334,7 @@
     {
       "id": "https://openalex.org/T11111",
       "display_name": "Spectroscopy and Laser Applications",
-      "value": 3.64e-05,
+      "value": 3.58e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1607",
         "display_name": "Spectroscopy"
@@ -351,7 +351,7 @@
     {
       "id": "https://openalex.org/T10369",
       "display_name": "Advanced MEMS and NEMS Technologies",
-      "value": 3.08e-05,
+      "value": 3.02e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -368,75 +368,7 @@
     {
       "id": "https://openalex.org/T11517",
       "display_name": "Advanced optical system design",
-      "value": 2.4e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3107",
-        "display_name": "Atomic and Molecular Physics, and Optics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10640",
-      "display_name": "Spectroscopy and Chemometric Analyses",
-      "value": 1.97e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1602",
-        "display_name": "Analytical Chemistry"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/16",
-        "display_name": "Chemistry"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11324",
-      "display_name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-      "value": 1.65e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1304",
-        "display_name": "Biophysics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12050",
-      "display_name": "Optical Polarization and Ellipsometry",
-      "value": 1.63e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/3107",
-        "display_name": "Atomic and Molecular Physics, and Optics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/31",
-        "display_name": "Physics and Astronomy"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11666",
-      "display_name": "Color Science and Applications",
-      "value": 1.45e-05,
+      "value": 2.35e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3107",
         "display_name": "Atomic and Molecular Physics, and Optics"
@@ -453,7 +385,7 @@
     {
       "id": "https://openalex.org/T11992",
       "display_name": "CCD and CMOS Imaging Sensors",
-      "value": 1.32e-05,
+      "value": 2.1e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -468,9 +400,77 @@
       }
     },
     {
+      "id": "https://openalex.org/T10640",
+      "display_name": "Spectroscopy and Chemometric Analyses",
+      "value": 1.92e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1602",
+        "display_name": "Analytical Chemistry"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/16",
+        "display_name": "Chemistry"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11324",
+      "display_name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+      "value": 1.61e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1304",
+        "display_name": "Biophysics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12050",
+      "display_name": "Optical Polarization and Ellipsometry",
+      "value": 1.61e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3107",
+        "display_name": "Atomic and Molecular Physics, and Optics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11666",
+      "display_name": "Color Science and Applications",
+      "value": 1.38e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3107",
+        "display_name": "Atomic and Molecular Physics, and Optics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/31",
+        "display_name": "Physics and Astronomy"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T14257",
       "display_name": "Advanced Measurement and Detection Methods",
-      "value": 8.4e-06,
+      "value": 8.2e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -487,7 +487,7 @@
     {
       "id": "https://openalex.org/T10977",
       "display_name": "Optical Imaging and Spectroscopy Techniques",
-      "value": 6.8e-06,
+      "value": 6.6e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -504,7 +504,7 @@
     {
       "id": "https://openalex.org/T10245",
       "display_name": "Metamaterials and Metasurfaces Applications",
-      "value": 4.6e-06,
+      "value": 4.5e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2504",
         "display_name": "Electronic, Optical and Magnetic Materials"
@@ -524,6 +524,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210087430",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210087430",
-  "updated_date": "2026-11-27T18:22:21",
+  "updated_date": "2026-12-11T18:21:43",
   "created_date": "2022-02-02T04:48:36"
 }

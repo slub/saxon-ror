@@ -16,14 +16,14 @@
     "Fachklinik Weinböhla"
   ],
   "repositories": [],
-  "works_count": 2,
-  "works_count_with_children": 2,
-  "works_count_with_children_and_predecessors": 2,
-  "cited_by_count": 3,
+  "works_count": 5,
+  "works_count_with_children": 5,
+  "works_count_with_children_and_predecessors": 5,
+  "cited_by_count": 70,
   "summary_stats": {
     "2yr_mean_citedness": 0.0,
-    "h_index": 1,
-    "i10_index": 0
+    "h_index": 3,
+    "i10_index": 1
   },
   "ids": {
     "openalex": "https://openalex.org/I4210097002",
@@ -45,19 +45,67 @@
   "associated_institutions": [],
   "counts_by_year": [
     {
+      "year": 2026,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 3
+    },
+    {
       "year": 2025,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "year": 2024,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 1
+      "cited_by_count": 3
+    },
+    {
+      "year": 2023,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 2
+    },
+    {
+      "year": 2022,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2021,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 7
     },
     {
       "year": 2020,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 25
+    },
+    {
+      "year": 2019,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 11
+    },
+    {
+      "year": 2018,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 2
+    },
+    {
+      "year": 2017,
+      "works_count": 1,
+      "oa_works_count": 1,
+      "cited_by_count": 1
+    },
+    {
+      "year": 2016,
       "works_count": 0,
       "oa_works_count": 0,
       "cited_by_count": 1
@@ -65,6 +113,18 @@
     {
       "year": 2015,
       "works_count": 1,
+      "oa_works_count": 0,
+      "cited_by_count": 6
+    },
+    {
+      "year": 2014,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 3
+    },
+    {
+      "year": 2013,
+      "works_count": 2,
       "oa_works_count": 0,
       "cited_by_count": 0
     },
@@ -79,18 +139,18 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210097002",
-      "works_count": 2
+      "works_count": 5
     }
   ],
   "topics": [
     {
-      "id": "https://openalex.org/T10023",
-      "display_name": "Schizophrenia research and treatment",
-      "count": 1,
-      "score": 0.04740000143647194,
+      "id": "https://openalex.org/T10745",
+      "display_name": "Heart Rate Variability and Autonomic Control",
+      "count": 3,
+      "score": 0.2312999963760376,
       "subfield": {
-        "id": "https://openalex.org/subfields/2738",
-        "display_name": "Psychiatry and Mental health"
+        "id": "https://openalex.org/subfields/2705",
+        "display_name": "Cardiology and Cardiovascular Medicine"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -104,11 +164,65 @@
     {
       "id": "https://openalex.org/T10043",
       "display_name": "Substance Abuse Treatment and Outcomes",
-      "count": 1,
-      "score": 0.7329000234603882,
+      "count": 2,
+      "score": 0.9833999872207642,
       "subfield": {
         "id": "https://openalex.org/subfields/2713",
         "display_name": "Epidemiology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11950",
+      "display_name": "Cardiovascular Syncope and Autonomic Disorders",
+      "count": 2,
+      "score": 0.9229000210762024,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2705",
+        "display_name": "Cardiology and Cardiovascular Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12580",
+      "display_name": "Vagus Nerve Stimulation Research",
+      "count": 2,
+      "score": 0.003100000089034438,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2808",
+        "display_name": "Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/28",
+        "display_name": "Neuroscience"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10023",
+      "display_name": "Schizophrenia research and treatment",
+      "count": 1,
+      "score": 0.04740000143647194,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2738",
+        "display_name": "Psychiatry and Mental health"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -156,13 +270,13 @@
       }
     },
     {
-      "id": "https://openalex.org/T10745",
-      "display_name": "Heart Rate Variability and Autonomic Control",
+      "id": "https://openalex.org/T11207",
+      "display_name": "Alcohol Consumption and Health Effects",
       "count": 1,
-      "score": 0.2312999963760376,
+      "score": 0.0008999999845400453,
       "subfield": {
-        "id": "https://openalex.org/subfields/2705",
-        "display_name": "Cardiology and Cardiovascular Medicine"
+        "id": "https://openalex.org/subfields/2734",
+        "display_name": "Pathology and Forensic Medicine"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -174,13 +288,31 @@
       }
     },
     {
-      "id": "https://openalex.org/T12580",
-      "display_name": "Vagus Nerve Stimulation Research",
+      "id": "https://openalex.org/T11735",
+      "display_name": "Peripheral Neuropathies and Disorders",
       "count": 1,
-      "score": 0.003100000089034438,
+      "score": 0.5464000105857849,
       "subfield": {
-        "id": "https://openalex.org/subfields/2808",
-        "display_name": "Neurology"
+        "id": "https://openalex.org/subfields/2728",
+        "display_name": "Clinical Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12331",
+      "display_name": "Hereditary Neurological Disorders",
+      "count": 1,
+      "score": 0.059700001031160355,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2804",
+        "display_name": "Cellular and Molecular Neuroscience"
       },
       "field": {
         "id": "https://openalex.org/fields/28",
@@ -196,7 +328,7 @@
     {
       "id": "https://openalex.org/T12580",
       "display_name": "Vagus Nerve Stimulation Research",
-      "value": 2.48e-05,
+      "value": 4.85e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2808",
         "display_name": "Neurology"
@@ -211,26 +343,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10272",
-      "display_name": "Mental Health Treatment and Access",
-      "value": 4.6e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2738",
-        "display_name": "Psychiatry and Mental health"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10745",
-      "display_name": "Heart Rate Variability and Autonomic Control",
-      "value": 4.6e-06,
+      "id": "https://openalex.org/T11950",
+      "display_name": "Cardiovascular Syncope and Autonomic Disorders",
+      "value": 2.97e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2705",
         "display_name": "Cardiology and Cardiovascular Medicine"
@@ -245,9 +360,111 @@
       }
     },
     {
+      "id": "https://openalex.org/T10745",
+      "display_name": "Heart Rate Variability and Autonomic Control",
+      "value": 1.36e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2705",
+        "display_name": "Cardiology and Cardiovascular Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12331",
+      "display_name": "Hereditary Neurological Disorders",
+      "value": 1.22e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2804",
+        "display_name": "Cellular and Molecular Neuroscience"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/28",
+        "display_name": "Neuroscience"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11207",
+      "display_name": "Alcohol Consumption and Health Effects",
+      "value": 7.4e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2734",
+        "display_name": "Pathology and Forensic Medicine"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11735",
+      "display_name": "Peripheral Neuropathies and Disorders",
+      "value": 7.4e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2728",
+        "display_name": "Clinical Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10043",
+      "display_name": "Substance Abuse Treatment and Outcomes",
+      "value": 4.7e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2713",
+        "display_name": "Epidemiology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10272",
+      "display_name": "Mental Health Treatment and Access",
+      "value": 4.5e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2738",
+        "display_name": "Psychiatry and Mental health"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10023",
       "display_name": "Schizophrenia research and treatment",
-      "value": 3.4e-06,
+      "value": 3.3e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/2738",
         "display_name": "Psychiatry and Mental health"
@@ -264,7 +481,7 @@
     {
       "id": "https://openalex.org/T10182",
       "display_name": "Child and Adolescent Psychosocial and Emotional Development",
-      "value": 3.4e-06,
+      "value": 3.1e-06,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -277,23 +494,6 @@
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T10043",
-      "display_name": "Substance Abuse Treatment and Outcomes",
-      "value": 2.5e-06,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2713",
-        "display_name": "Epidemiology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
     }
   ],
   "is_super_system": false,
@@ -301,6 +501,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210097002",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210097002",
-  "updated_date": "2026-11-18T18:22:36",
+  "updated_date": "2026-12-11T18:21:43",
   "created_date": "2022-02-02T04:48:36"
 }
