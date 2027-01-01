@@ -18,9 +18,9 @@
     "CeWOTec gGmbH – Chemnitzer Werkstoff- und OberflächenTechnik"
   ],
   "repositories": [],
-  "works_count": 2,
-  "works_count_with_children": 2,
-  "works_count_with_children_and_predecessors": 2,
+  "works_count": 3,
+  "works_count_with_children": 3,
+  "works_count_with_children_and_predecessors": 3,
   "cited_by_count": 43,
   "summary_stats": {
     "2yr_mean_citedness": 0.0,
@@ -48,8 +48,8 @@
   "counts_by_year": [
     {
       "year": 2025,
-      "works_count": 0,
-      "oa_works_count": 0,
+      "works_count": 1,
+      "oa_works_count": 1,
       "cited_by_count": 1
     },
     {
@@ -117,10 +117,28 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4405287889",
-      "works_count": 2
+      "works_count": 3
     }
   ],
   "topics": [
+    {
+      "id": "https://openalex.org/T10188",
+      "display_name": "Advanced machining processes and optimization",
+      "count": 1,
+      "score": 0.02759999968111515,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2210",
+        "display_name": "Mechanical Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
     {
       "id": "https://openalex.org/T10377",
       "display_name": "Metal and Thin Film Mechanics",
@@ -212,6 +230,42 @@
       }
     },
     {
+      "id": "https://openalex.org/T12106",
+      "display_name": "Surface Treatment and Residual Stress",
+      "count": 1,
+      "score": 0.9140999913215637,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2210",
+        "display_name": "Mechanical Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12427",
+      "display_name": "Metal Alloys Wear and Properties",
+      "count": 1,
+      "score": 0.03229999914765358,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2506",
+        "display_name": "Metals and Alloys"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/25",
+        "display_name": "Materials Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13470",
       "display_name": "Surface Treatment and Coatings",
       "count": 1,
@@ -232,6 +286,40 @@
   ],
   "topic_share": [
     {
+      "id": "https://openalex.org/T12106",
+      "display_name": "Surface Treatment and Residual Stress",
+      "value": 1.32e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2210",
+        "display_name": "Mechanical Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12427",
+      "display_name": "Metal Alloys Wear and Properties",
+      "value": 1.03e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2506",
+        "display_name": "Metals and Alloys"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/25",
+        "display_name": "Materials Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10460",
       "display_name": "Electronic Packaging and Soldering Technologies",
       "value": 8.8e-06,
@@ -249,12 +337,12 @@
       }
     },
     {
-      "id": "https://openalex.org/T10723",
-      "display_name": "Advanced Welding Techniques Analysis",
-      "value": 6.8e-06,
+      "id": "https://openalex.org/T10377",
+      "display_name": "Metal and Thin Film Mechanics",
+      "value": 6.7e-06,
       "subfield": {
-        "id": "https://openalex.org/subfields/2210",
-        "display_name": "Mechanical Engineering"
+        "id": "https://openalex.org/subfields/2211",
+        "display_name": "Mechanics of Materials"
       },
       "field": {
         "id": "https://openalex.org/fields/22",
@@ -266,12 +354,12 @@
       }
     },
     {
-      "id": "https://openalex.org/T10377",
-      "display_name": "Metal and Thin Film Mechanics",
+      "id": "https://openalex.org/T10723",
+      "display_name": "Advanced Welding Techniques Analysis",
       "value": 6.7e-06,
       "subfield": {
-        "id": "https://openalex.org/subfields/2211",
-        "display_name": "Mechanics of Materials"
+        "id": "https://openalex.org/subfields/2210",
+        "display_name": "Mechanical Engineering"
       },
       "field": {
         "id": "https://openalex.org/fields/22",
@@ -317,6 +405,23 @@
       }
     },
     {
+      "id": "https://openalex.org/T10188",
+      "display_name": "Advanced machining processes and optimization",
+      "value": 4.7e-06,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2210",
+        "display_name": "Mechanical Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13470",
       "display_name": "Surface Treatment and Coatings",
       "value": 4.4e-06,
@@ -339,6 +444,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405287889",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405287889",
-  "updated_date": "2026-12-11T18:21:43",
+  "updated_date": "2026-12-21T18:21:24",
   "created_date": "2026-11-21T14:37:35"
 }

@@ -21,14 +21,14 @@
     "Barkhausen Institute"
   ],
   "repositories": [],
-  "works_count": 443,
-  "works_count_with_children": 443,
-  "works_count_with_children_and_predecessors": 443,
-  "cited_by_count": 5201,
+  "works_count": 452,
+  "works_count_with_children": 452,
+  "works_count_with_children_and_predecessors": 452,
+  "cited_by_count": 5495,
   "summary_stats": {
-    "2yr_mean_citedness": 3.7899159663865545,
-    "h_index": 29,
-    "i10_index": 109
+    "2yr_mean_citedness": 3.933333333333333,
+    "h_index": 30,
+    "i10_index": 114
   },
   "ids": {
     "openalex": "https://openalex.org/I4210113131",
@@ -60,39 +60,39 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 98,
-      "oa_works_count": 53,
-      "cited_by_count": 1393
+      "works_count": 104,
+      "oa_works_count": 58,
+      "cited_by_count": 1548
     },
     {
       "year": 2025,
       "works_count": 96,
       "oa_works_count": 40,
-      "cited_by_count": 1222
+      "cited_by_count": 1265
     },
     {
       "year": 2024,
       "works_count": 64,
       "oa_works_count": 33,
-      "cited_by_count": 888
+      "cited_by_count": 931
     },
     {
       "year": 2023,
-      "works_count": 55,
-      "oa_works_count": 34,
-      "cited_by_count": 753
+      "works_count": 56,
+      "oa_works_count": 35,
+      "cited_by_count": 778
     },
     {
       "year": 2022,
       "works_count": 46,
-      "oa_works_count": 21,
-      "cited_by_count": 491
+      "oa_works_count": 22,
+      "cited_by_count": 512
     },
     {
       "year": 2021,
       "works_count": 36,
-      "oa_works_count": 19,
-      "cited_by_count": 303
+      "oa_works_count": 20,
+      "cited_by_count": 308
     },
     {
       "year": 2020,
@@ -104,7 +104,7 @@
       "year": 2019,
       "works_count": 24,
       "oa_works_count": 6,
-      "cited_by_count": 32
+      "cited_by_count": 33
     },
     {
       "year": 2018,
@@ -123,14 +123,14 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210113131",
-      "works_count": 443
+      "works_count": 452
     }
   ],
   "topics": [
     {
       "id": "https://openalex.org/T10964",
       "display_name": "Wireless Communication Security Techniques",
-      "count": 59,
+      "count": 62,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
@@ -148,7 +148,7 @@
     {
       "id": "https://openalex.org/T10891",
       "display_name": "Radar Systems and Signal Processing",
-      "count": 56,
+      "count": 58,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
@@ -166,8 +166,26 @@
     {
       "id": "https://openalex.org/T11424",
       "display_name": "Security and Verification in Computing",
-      "count": 52,
+      "count": 54,
       "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1708",
+        "display_name": "Hardware and Architecture"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10904",
+      "display_name": "Embedded Systems Design Techniques",
+      "count": 46,
+      "score": 0.9976000189781189,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -200,45 +218,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10904",
-      "display_name": "Embedded Systems Design Techniques",
-      "count": 43,
-      "score": 0.9976000189781189,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1708",
-        "display_name": "Hardware and Architecture"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10054",
-      "display_name": "Parallel Computing and Optimization Techniques",
-      "count": 42,
-      "score": 0.9994999766349792,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1708",
-        "display_name": "Hardware and Architecture"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10020",
       "display_name": "Quantum Information and Cryptography",
-      "count": 41,
+      "count": 43,
       "score": 0.9980000257492065,
       "subfield": {
         "id": "https://openalex.org/subfields/3107",
@@ -254,9 +236,27 @@
       }
     },
     {
+      "id": "https://openalex.org/T10054",
+      "display_name": "Parallel Computing and Optimization Techniques",
+      "count": 43,
+      "score": 0.9994999766349792,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1708",
+        "display_name": "Hardware and Architecture"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T11504",
       "display_name": "Advanced Authentication Protocols Security",
-      "count": 38,
+      "count": 39,
       "score": 0.9872999787330627,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
@@ -292,7 +292,7 @@
     {
       "id": "https://openalex.org/T10936",
       "display_name": "Millimeter-Wave Propagation and Modeling",
-      "count": 33,
+      "count": 34,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
@@ -326,27 +326,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10273",
-      "display_name": "IoT and Edge/Fog Computing",
-      "count": 28,
-      "score": 0.9990000128746033,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1705",
-        "display_name": "Computer Networks and Communications"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11458",
       "display_name": "Reconfigurable Intelligent Surfaces and NOMA",
-      "count": 28,
+      "count": 29,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
@@ -364,11 +346,29 @@
     {
       "id": "https://openalex.org/T12122",
       "display_name": "Physical Unclonable Functions (PUFs) and Hardware Security",
-      "count": 28,
+      "count": 29,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10273",
+      "display_name": "IoT and Edge/Fog Computing",
+      "count": 28,
+      "score": 0.9990000128746033,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
       },
       "field": {
         "id": "https://openalex.org/fields/17",
@@ -434,6 +434,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T10262",
+      "display_name": "Microwave Engineering and Waveguides",
+      "count": 22,
+      "score": 0.9990000128746033,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10951",
       "display_name": "Cryptographic Implementations and Security",
       "count": 22,
@@ -445,24 +463,6 @@
       "field": {
         "id": "https://openalex.org/fields/17",
         "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10262",
-      "display_name": "Microwave Engineering and Waveguides",
-      "count": 21,
-      "score": 0.9990000128746033,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2208",
-        "display_name": "Electrical and Electronic Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -508,7 +508,7 @@
     {
       "id": "https://openalex.org/T10237",
       "display_name": "Cryptography and Data Security",
-      "count": 17,
+      "count": 18,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
@@ -526,7 +526,7 @@
     {
       "id": "https://openalex.org/T10772",
       "display_name": "Distributed systems and fault tolerance",
-      "count": 17,
+      "count": 18,
       "score": 0.1559000015258789,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
@@ -535,6 +535,24 @@
       "field": {
         "id": "https://openalex.org/fields/17",
         "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12079",
+      "display_name": "IoT Networks and Protocols",
+      "count": 18,
+      "score": 0.9984999895095825,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
       },
       "domain": {
         "id": "https://openalex.org/domains/3",
@@ -558,31 +576,13 @@
         "id": "https://openalex.org/domains/3",
         "display_name": "Physical Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T12079",
-      "display_name": "IoT Networks and Protocols",
-      "count": 17,
-      "score": 0.9984999895095825,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2208",
-        "display_name": "Electrical and Electronic Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T10964",
       "display_name": "Wireless Communication Security Techniques",
-      "value": 0.0009378,
+      "value": 0.0009783,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -599,7 +599,7 @@
     {
       "id": "https://openalex.org/T12122",
       "display_name": "Physical Unclonable Functions (PUFs) and Hardware Security",
-      "value": 0.0005952,
+      "value": 0.0006112,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -616,7 +616,7 @@
     {
       "id": "https://openalex.org/T12131",
       "display_name": "Wireless Signal Modulation Classification",
-      "value": 0.000477,
+      "value": 0.000473,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -633,7 +633,7 @@
     {
       "id": "https://openalex.org/T12791",
       "display_name": "Full-Duplex Wireless Communications",
-      "value": 0.0004486,
+      "value": 0.0004471,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -650,7 +650,7 @@
     {
       "id": "https://openalex.org/T11458",
       "display_name": "Reconfigurable Intelligent Surfaces and NOMA",
-      "value": 0.0004162,
+      "value": 0.0004266,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -667,7 +667,7 @@
     {
       "id": "https://openalex.org/T11424",
       "display_name": "Security and Verification in Computing",
-      "value": 0.0003984,
+      "value": 0.0004093,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -684,7 +684,7 @@
     {
       "id": "https://openalex.org/T10936",
       "display_name": "Millimeter-Wave Propagation and Modeling",
-      "value": 0.0003692,
+      "value": 0.000378,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -701,7 +701,7 @@
     {
       "id": "https://openalex.org/T10891",
       "display_name": "Radar Systems and Signal Processing",
-      "value": 0.0003466,
+      "value": 0.0003561,
       "subfield": {
         "id": "https://openalex.org/subfields/2202",
         "display_name": "Aerospace Engineering"
@@ -718,7 +718,7 @@
     {
       "id": "https://openalex.org/T12079",
       "display_name": "IoT Networks and Protocols",
-      "value": 0.0003264,
+      "value": 0.0003423,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -735,7 +735,7 @@
     {
       "id": "https://openalex.org/T11504",
       "display_name": "Advanced Authentication Protocols Security",
-      "value": 0.0003132,
+      "value": 0.0003193,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
         "display_name": "Computer Networks and Communications"
@@ -752,7 +752,7 @@
     {
       "id": "https://openalex.org/T11248",
       "display_name": "Advanced Power Amplifier Design",
-      "value": 0.0002408,
+      "value": 0.0002396,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -769,7 +769,7 @@
     {
       "id": "https://openalex.org/T10951",
       "display_name": "Cryptographic Implementations and Security",
-      "value": 0.0002319,
+      "value": 0.0002295,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -786,7 +786,7 @@
     {
       "id": "https://openalex.org/T13983",
       "display_name": "Cybersecurity and Information Systems",
-      "value": 0.0002276,
+      "value": 0.0002252,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
         "display_name": "Computer Networks and Communications"
@@ -801,26 +801,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T13523",
-      "display_name": "Mathematics, Computing, and Information Processing",
-      "value": 0.0002202,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1703",
-        "display_name": "Computational Theory and Mathematics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10904",
       "display_name": "Embedded Systems Design Techniques",
-      "value": 0.0002098,
+      "value": 0.000223,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -835,9 +818,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T13523",
+      "display_name": "Mathematics, Computing, and Information Processing",
+      "value": 0.000218,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1703",
+        "display_name": "Computational Theory and Mathematics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10933",
       "display_name": "Real-Time Systems Scheduling",
-      "value": 0.0002005,
+      "value": 0.0001994,
       "subfield": {
         "id": "https://openalex.org/subfields/1708",
         "display_name": "Hardware and Architecture"
@@ -854,7 +854,7 @@
     {
       "id": "https://openalex.org/T11409",
       "display_name": "Advanced Wireless Network Optimization",
-      "value": 0.0001884,
+      "value": 0.0001877,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -871,92 +871,7 @@
     {
       "id": "https://openalex.org/T10714",
       "display_name": "Software-Defined Networks and 5G",
-      "value": 0.0001719,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1705",
-        "display_name": "Computer Networks and Communications"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10273",
-      "display_name": "IoT and Edge/Fog Computing",
-      "value": 0.0001685,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1705",
-        "display_name": "Computer Networks and Communications"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11873",
-      "display_name": "PAPR reduction in OFDM",
-      "value": 0.0001654,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2208",
-        "display_name": "Electrical and Electronic Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11383",
-      "display_name": "Advanced Antenna and Metasurface Technologies",
-      "value": 0.0001631,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2208",
-        "display_name": "Electrical and Electronic Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10069",
-      "display_name": "Antenna Design and Analysis",
-      "value": 0.0001617,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2208",
-        "display_name": "Electrical and Electronic Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T10829",
-      "display_name": "Interconnection Networks and Systems",
-      "value": 0.0001606,
+      "value": 0.0001706,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
         "display_name": "Computer Networks and Communications"
@@ -973,7 +888,7 @@
     {
       "id": "https://openalex.org/T10020",
       "display_name": "Quantum Information and Cryptography",
-      "value": 0.0001598,
+      "value": 0.0001665,
       "subfield": {
         "id": "https://openalex.org/subfields/3107",
         "display_name": "Atomic and Molecular Physics, and Optics"
@@ -988,9 +903,94 @@
       }
     },
     {
+      "id": "https://openalex.org/T10273",
+      "display_name": "IoT and Edge/Fog Computing",
+      "value": 0.0001664,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11873",
+      "display_name": "PAPR reduction in OFDM",
+      "value": 0.0001645,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11383",
+      "display_name": "Advanced Antenna and Metasurface Technologies",
+      "value": 0.0001615,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10069",
+      "display_name": "Antenna Design and Analysis",
+      "value": 0.0001606,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10829",
+      "display_name": "Interconnection Networks and Systems",
+      "value": 0.00016,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10148",
       "display_name": "Advanced MIMO Systems Optimization",
-      "value": 0.0001521,
+      "value": 0.0001516,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -1010,6 +1010,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210113131",
   "awards_count": 16,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210113131",
-  "updated_date": "2026-12-15T18:20:52",
+  "updated_date": "2026-12-31T18:21:40",
   "created_date": "2022-02-02T04:48:36"
 }

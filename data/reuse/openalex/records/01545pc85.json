@@ -16,14 +16,14 @@
     "Fachkrankenhaus Hubertusburg"
   ],
   "repositories": [],
-  "works_count": 93,
-  "works_count_with_children": 93,
-  "works_count_with_children_and_predecessors": 93,
-  "cited_by_count": 2246,
+  "works_count": 95,
+  "works_count_with_children": 95,
+  "works_count_with_children_and_predecessors": 95,
+  "cited_by_count": 2353,
   "summary_stats": {
     "2yr_mean_citedness": 0.5,
-    "h_index": 27,
-    "i10_index": 47
+    "h_index": 29,
+    "i10_index": 50
   },
   "ids": {
     "openalex": "https://openalex.org/I4210104028",
@@ -48,61 +48,61 @@
       "year": 2026,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 94
+      "cited_by_count": 122
     },
     {
       "year": 2025,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 122
+      "cited_by_count": 150
     },
     {
       "year": 2024,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 172
+      "cited_by_count": 191
     },
     {
       "year": 2023,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 127
+      "cited_by_count": 145
     },
     {
       "year": 2022,
-      "works_count": 1,
-      "oa_works_count": 1,
-      "cited_by_count": 137
+      "works_count": 3,
+      "oa_works_count": 3,
+      "cited_by_count": 140
     },
     {
       "year": 2021,
       "works_count": 5,
       "oa_works_count": 5,
-      "cited_by_count": 161
+      "cited_by_count": 165
     },
     {
       "year": 2020,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 142
+      "cited_by_count": 144
     },
     {
       "year": 2019,
       "works_count": 3,
       "oa_works_count": 0,
-      "cited_by_count": 167
+      "cited_by_count": 168
     },
     {
       "year": 2018,
       "works_count": 2,
       "oa_works_count": 1,
-      "cited_by_count": 138
+      "cited_by_count": 136
     },
     {
       "year": 2017,
       "works_count": 5,
       "oa_works_count": 0,
-      "cited_by_count": 130
+      "cited_by_count": 131
     },
     {
       "year": 2016,
@@ -114,7 +114,7 @@
       "year": 2015,
       "works_count": 5,
       "oa_works_count": 2,
-      "cited_by_count": 144
+      "cited_by_count": 146
     },
     {
       "year": 2014,
@@ -151,7 +151,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210104028",
-      "works_count": 93
+      "works_count": 95
     }
   ],
   "topics": [
@@ -192,6 +192,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T11735",
+      "display_name": "Peripheral Neuropathies and Disorders",
+      "count": 16,
+      "score": 0.03629999980330467,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2728",
+        "display_name": "Clinical Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12331",
       "display_name": "Hereditary Neurological Disorders",
       "count": 16,
@@ -228,10 +246,10 @@
       }
     },
     {
-      "id": "https://openalex.org/T11735",
-      "display_name": "Peripheral Neuropathies and Disorders",
-      "count": 14,
-      "score": 0.03629999980330467,
+      "id": "https://openalex.org/T11271",
+      "display_name": "Myasthenia Gravis and Thymoma",
+      "count": 10,
+      "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -246,9 +264,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11271",
-      "display_name": "Myasthenia Gravis and Thymoma",
-      "count": 9,
+      "id": "https://openalex.org/T11627",
+      "display_name": "Autoimmune Neurological Disorders and Treatments",
+      "count": 6,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
@@ -318,27 +336,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11627",
-      "display_name": "Autoimmune Neurological Disorders and Treatments",
-      "count": 5,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2728",
-        "display_name": "Clinical Neurology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11724",
       "display_name": "Inflammatory Myopathies and Dermatomyositis",
-      "count": 4,
+      "count": 5,
       "score": 0.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2745",
@@ -552,6 +552,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T10094",
+      "display_name": "Epilepsy research and treatment",
+      "count": 2,
+      "score": 0.42649999260902405,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2728",
+        "display_name": "Clinical Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10786",
       "display_name": "Maternal Mental Health During Pregnancy and Postpartum",
       "count": 2,
@@ -586,31 +604,13 @@
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T10858",
-      "display_name": "Clinical Nutrition and Gastroenterology",
-      "count": 2,
-      "score": 0.003700000001117587,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2916",
-        "display_name": "Nutrition and Dietetics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/29",
-        "display_name": "Nursing"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T12331",
       "display_name": "Hereditary Neurological Disorders",
-      "value": 0.0001953,
+      "value": 0.0001947,
       "subfield": {
         "id": "https://openalex.org/subfields/2804",
         "display_name": "Cellular and Molecular Neuroscience"
@@ -627,7 +627,24 @@
     {
       "id": "https://openalex.org/T12569",
       "display_name": "Restless Legs Syndrome Research",
-      "value": 0.00016,
+      "value": 0.0001595,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2728",
+        "display_name": "Clinical Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11271",
+      "display_name": "Myasthenia Gravis and Thymoma",
+      "value": 0.0001503,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -644,7 +661,7 @@
     {
       "id": "https://openalex.org/T10945",
       "display_name": "Lysosomal Storage Disorders Research",
-      "value": 0.0001497,
+      "value": 0.0001493,
       "subfield": {
         "id": "https://openalex.org/subfields/2716",
         "display_name": "Genetics (clinical)"
@@ -659,26 +676,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11271",
-      "display_name": "Myasthenia Gravis and Thymoma",
-      "value": 0.0001358,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2728",
-        "display_name": "Clinical Neurology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10137",
       "display_name": "Multiple Sclerosis Research Studies",
-      "value": 0.0001349,
+      "value": 0.0001344,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -690,66 +690,15 @@
       "domain": {
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11027",
-      "display_name": "Metabolism and Genetic Disorders",
-      "value": 0.0001079,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1308",
-        "display_name": "Clinical Biochemistry"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
       }
     },
     {
       "id": "https://openalex.org/T11735",
       "display_name": "Peripheral Neuropathies and Disorders",
-      "value": 0.0001031,
+      "value": 0.0001174,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12854",
-      "display_name": "Neurology and Historical Studies",
-      "value": 0.0001,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2808",
-        "display_name": "Neurology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/28",
-        "display_name": "Neuroscience"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12849",
-      "display_name": "Parvovirus B19 Infection Studies",
-      "value": 9.86e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2725",
-        "display_name": "Infectious Diseases"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -763,7 +712,7 @@
     {
       "id": "https://openalex.org/T11724",
       "display_name": "Inflammatory Myopathies and Dermatomyositis",
-      "value": 9.3e-05,
+      "value": 0.0001159,
       "subfield": {
         "id": "https://openalex.org/subfields/2745",
         "display_name": "Rheumatology"
@@ -780,7 +729,7 @@
     {
       "id": "https://openalex.org/T11627",
       "display_name": "Autoimmune Neurological Disorders and Treatments",
-      "value": 9.28e-05,
+      "value": 0.000111,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -795,9 +744,60 @@
       }
     },
     {
+      "id": "https://openalex.org/T11027",
+      "display_name": "Metabolism and Genetic Disorders",
+      "value": 0.0001076,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1308",
+        "display_name": "Clinical Biochemistry"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12854",
+      "display_name": "Neurology and Historical Studies",
+      "value": 9.97e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2808",
+        "display_name": "Neurology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/28",
+        "display_name": "Neuroscience"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12849",
+      "display_name": "Parvovirus B19 Infection Studies",
+      "value": 9.83e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2725",
+        "display_name": "Infectious Diseases"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13648",
       "display_name": "Cerebrovascular and genetic disorders",
-      "value": 8.56e-05,
+      "value": 8.51e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -814,7 +814,7 @@
     {
       "id": "https://openalex.org/T13077",
       "display_name": "Cancer-related cognitive impairment studies",
-      "value": 8.43e-05,
+      "value": 8.32e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -831,7 +831,7 @@
     {
       "id": "https://openalex.org/T13118",
       "display_name": "Psychological Treatments and Disorders",
-      "value": 6.81e-05,
+      "value": 6.79e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -848,7 +848,7 @@
     {
       "id": "https://openalex.org/T13481",
       "display_name": "Neurological diseases and metabolism",
-      "value": 6.79e-05,
+      "value": 6.77e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2808",
         "display_name": "Neurology"
@@ -865,7 +865,7 @@
     {
       "id": "https://openalex.org/T11274",
       "display_name": "Botulinum Toxin and Related Neurological Disorders",
-      "value": 5.77e-05,
+      "value": 5.75e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -882,7 +882,7 @@
     {
       "id": "https://openalex.org/T11827",
       "display_name": "Polyomavirus and related diseases",
-      "value": 5.31e-05,
+      "value": 5.3e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -899,7 +899,7 @@
     {
       "id": "https://openalex.org/T13455",
       "display_name": "Decadence, Literature, and Society",
-      "value": 5.03e-05,
+      "value": 5.07e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3312",
         "display_name": "Sociology and Political Science"
@@ -916,7 +916,7 @@
     {
       "id": "https://openalex.org/T12666",
       "display_name": "Historical Psychiatry and Medical Practices",
-      "value": 4.83e-05,
+      "value": 4.82e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3203",
         "display_name": "Clinical Psychology"
@@ -933,7 +933,7 @@
     {
       "id": "https://openalex.org/T12494",
       "display_name": "Alcoholism and Thiamine Deficiency",
-      "value": 4.66e-05,
+      "value": 4.64e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -950,7 +950,7 @@
     {
       "id": "https://openalex.org/T13533",
       "display_name": "Medical Case Reports and Studies",
-      "value": 4.66e-05,
+      "value": 4.63e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2724",
         "display_name": "Internal Medicine"
@@ -967,7 +967,7 @@
     {
       "id": "https://openalex.org/T13397",
       "display_name": "Hallucinations in medical conditions",
-      "value": 4.3e-05,
+      "value": 4.28e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2805",
         "display_name": "Cognitive Neuroscience"
@@ -984,7 +984,7 @@
     {
       "id": "https://openalex.org/T13878",
       "display_name": "Case Reports on Hematomas",
-      "value": 4e-05,
+      "value": 3.98e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -1001,7 +1001,7 @@
     {
       "id": "https://openalex.org/T14488",
       "display_name": "Chemical and Physical Studies",
-      "value": 3.43e-05,
+      "value": 3.42e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1304",
         "display_name": "Biophysics"
@@ -1018,7 +1018,7 @@
     {
       "id": "https://openalex.org/T12308",
       "display_name": "Mental Health and Psychiatry",
-      "value": 2.94e-05,
+      "value": 2.93e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1211",
         "display_name": "Philosophy"
@@ -1038,6 +1038,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210104028",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210104028",
-  "updated_date": "2026-12-14T18:21:29",
+  "updated_date": "2026-12-30T18:21:28",
   "created_date": "2022-02-02T04:48:36"
 }

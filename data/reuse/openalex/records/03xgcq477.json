@@ -18,14 +18,14 @@
     "Leipzig University of Applied Sciences"
   ],
   "repositories": [],
-  "works_count": 2771,
-  "works_count_with_children": 2771,
-  "works_count_with_children_and_predecessors": 2771,
-  "cited_by_count": 29109,
+  "works_count": 2795,
+  "works_count_with_children": 2795,
+  "works_count_with_children_and_predecessors": 3119,
+  "cited_by_count": 30980,
   "summary_stats": {
-    "2yr_mean_citedness": 1.3648068669527897,
-    "h_index": 75,
-    "i10_index": 626
+    "2yr_mean_citedness": 1.4123931623931625,
+    "h_index": 77,
+    "i10_index": 646
   },
   "ids": {
     "openalex": "https://openalex.org/I147765834",
@@ -40,101 +40,110 @@
     "region": "Saxony",
     "country_code": "DE",
     "country": "Germany",
-    "latitude": 51.33961868286133,
-    "longitude": 12.37129020690918
+    "latitude": 51.33962,
+    "longitude": 12.37129
   },
   "international": {},
-  "associated_institutions": [],
+  "associated_institutions": [
+    {
+      "id": "https://openalex.org/I4210158023",
+      "ror": "https://ror.org/05k9vmz93",
+      "display_name": "Hochschule für Telekommunikation Leipzig",
+      "country_code": "DE",
+      "type": "education",
+      "relationship": "predecessor"
+    }
+  ],
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 178,
-      "oa_works_count": 132,
-      "cited_by_count": 3037
+      "works_count": 189,
+      "oa_works_count": 140,
+      "cited_by_count": 3437
     },
     {
       "year": 2025,
-      "works_count": 249,
-      "oa_works_count": 182,
-      "cited_by_count": 2934
+      "works_count": 247,
+      "oa_works_count": 181,
+      "cited_by_count": 3115
     },
     {
       "year": 2024,
-      "works_count": 224,
-      "oa_works_count": 156,
-      "cited_by_count": 2511
+      "works_count": 226,
+      "oa_works_count": 158,
+      "cited_by_count": 2631
     },
     {
       "year": 2023,
       "works_count": 242,
       "oa_works_count": 180,
-      "cited_by_count": 2514
+      "cited_by_count": 2619
     },
     {
       "year": 2022,
-      "works_count": 201,
+      "works_count": 200,
       "oa_works_count": 154,
-      "cited_by_count": 2197
+      "cited_by_count": 2310
     },
     {
       "year": 2021,
       "works_count": 221,
-      "oa_works_count": 150,
-      "cited_by_count": 1986
+      "oa_works_count": 151,
+      "cited_by_count": 2125
     },
     {
       "year": 2020,
       "works_count": 157,
-      "oa_works_count": 91,
-      "cited_by_count": 1624
+      "oa_works_count": 92,
+      "cited_by_count": 1734
     },
     {
       "year": 2019,
       "works_count": 93,
       "oa_works_count": 54,
-      "cited_by_count": 1532
+      "cited_by_count": 1649
     },
     {
       "year": 2018,
-      "works_count": 91,
-      "oa_works_count": 39,
-      "cited_by_count": 1202
+      "works_count": 93,
+      "oa_works_count": 40,
+      "cited_by_count": 1315
     },
     {
       "year": 2017,
       "works_count": 82,
       "oa_works_count": 30,
-      "cited_by_count": 1156
+      "cited_by_count": 1293
     },
     {
       "year": 2016,
       "works_count": 92,
       "oa_works_count": 33,
-      "cited_by_count": 1031
+      "cited_by_count": 1173
     },
     {
       "year": 2015,
-      "works_count": 66,
-      "oa_works_count": 26,
-      "cited_by_count": 753
+      "works_count": 67,
+      "oa_works_count": 27,
+      "cited_by_count": 784
     },
     {
       "year": 2014,
       "works_count": 53,
       "oa_works_count": 24,
-      "cited_by_count": 790
+      "cited_by_count": 810
     },
     {
       "year": 2013,
       "works_count": 70,
       "oa_works_count": 12,
-      "cited_by_count": 686
+      "cited_by_count": 696
     },
     {
       "year": 2012,
-      "works_count": 71,
-      "oa_works_count": 18,
-      "cited_by_count": 637
+      "works_count": 72,
+      "oa_works_count": 19,
+      "cited_by_count": 654
     },
     {
       "year": 2011,
@@ -144,8 +153,8 @@
     },
     {
       "year": 2010,
-      "works_count": 53,
-      "oa_works_count": 16,
+      "works_count": 54,
+      "oa_works_count": 17,
       "cited_by_count": 0
     }
   ],
@@ -153,18 +162,36 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I147765834",
-      "works_count": 2771
+      "works_count": 2795
     }
   ],
   "topics": [
     {
       "id": "https://openalex.org/T10479",
       "display_name": "Structural Behavior of Reinforced Concrete",
-      "count": 115,
+      "count": 116,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/2215",
         "display_name": "Building and Construction"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10687",
+      "display_name": "Innovative concrete reinforcement materials",
+      "count": 84,
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2205",
+        "display_name": "Civil and Structural Engineering"
       },
       "field": {
         "id": "https://openalex.org/fields/22",
@@ -194,27 +221,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10687",
-      "display_name": "Innovative concrete reinforcement materials",
-      "count": 83,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2205",
-        "display_name": "Civil and Structural Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10215",
       "display_name": "Semantic Web and Ontologies",
-      "count": 70,
+      "count": 71,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
@@ -232,7 +241,7 @@
     {
       "id": "https://openalex.org/T11567",
       "display_name": "semigroups and automata theory",
-      "count": 69,
+      "count": 71,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
@@ -250,7 +259,7 @@
     {
       "id": "https://openalex.org/T10080",
       "display_name": "Energy Efficient Wireless Sensor Networks",
-      "count": 62,
+      "count": 63,
       "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
@@ -286,7 +295,7 @@
     {
       "id": "https://openalex.org/T10126",
       "display_name": "Logic, programming, and type systems",
-      "count": 56,
+      "count": 57,
       "score": 0.9990000128746033,
       "subfield": {
         "id": "https://openalex.org/subfields/1712",
@@ -428,10 +437,10 @@
       }
     },
     {
-      "id": "https://openalex.org/T12940",
-      "display_name": "Structural Engineering and Materials Analysis",
+      "id": "https://openalex.org/T10033",
+      "display_name": "Concrete and Cement Materials Research",
       "count": 48,
-      "score": 0.9429000020027161,
+      "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/2205",
         "display_name": "Civil and Structural Engineering"
@@ -446,10 +455,28 @@
       }
     },
     {
-      "id": "https://openalex.org/T10033",
-      "display_name": "Concrete and Cement Materials Research",
-      "count": 47,
-      "score": 0.9994999766349792,
+      "id": "https://openalex.org/T10713",
+      "display_name": "Structural Load-Bearing Analysis",
+      "count": 48,
+      "score": 0.9955999851226807,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2205",
+        "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12940",
+      "display_name": "Structural Engineering and Materials Analysis",
+      "count": 48,
+      "score": 0.9429000020027161,
       "subfield": {
         "id": "https://openalex.org/subfields/2205",
         "display_name": "Civil and Structural Engineering"
@@ -482,24 +509,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T10713",
-      "display_name": "Structural Load-Bearing Analysis",
-      "count": 46,
-      "score": 0.9955999851226807,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2205",
-        "display_name": "Civil and Structural Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10471",
       "display_name": "Climate Change Policy and Economics",
       "count": 42,
@@ -518,10 +527,10 @@
       }
     },
     {
-      "id": "https://openalex.org/T10142",
-      "display_name": "Formal Methods in Verification",
-      "count": 40,
-      "score": 0.7875999808311462,
+      "id": "https://openalex.org/T12002",
+      "display_name": "Computability, Logic, AI Algorithms",
+      "count": 42,
+      "score": 0.9980000257492065,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
         "display_name": "Computational Theory and Mathematics"
@@ -536,10 +545,10 @@
       }
     },
     {
-      "id": "https://openalex.org/T12002",
-      "display_name": "Computability, Logic, AI Algorithms",
-      "count": 39,
-      "score": 0.9980000257492065,
+      "id": "https://openalex.org/T10142",
+      "display_name": "Formal Methods in Verification",
+      "count": 40,
+      "score": 0.7875999808311462,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
         "display_name": "Computational Theory and Mathematics"
@@ -612,7 +621,7 @@
     {
       "id": "https://openalex.org/T13588",
       "display_name": "Regional resilience and development",
-      "value": 0.0008969,
+      "value": 0.000885,
       "subfield": {
         "id": "https://openalex.org/subfields/2002",
         "display_name": "Economics and Econometrics"
@@ -629,7 +638,7 @@
     {
       "id": "https://openalex.org/T12682",
       "display_name": "Smart Materials for Construction",
-      "value": 0.0008793,
+      "value": 0.0008734,
       "subfield": {
         "id": "https://openalex.org/subfields/2205",
         "display_name": "Civil and Structural Engineering"
@@ -646,7 +655,7 @@
     {
       "id": "https://openalex.org/T14330",
       "display_name": "Library Science and Information Systems",
-      "value": 0.0006869,
+      "value": 0.0006825,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -663,7 +672,7 @@
     {
       "id": "https://openalex.org/T12002",
       "display_name": "Computability, Logic, AI Algorithms",
-      "value": 0.0006059,
+      "value": 0.0006485,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
         "display_name": "Computational Theory and Mathematics"
@@ -680,7 +689,7 @@
     {
       "id": "https://openalex.org/T11567",
       "display_name": "semigroups and automata theory",
-      "value": 0.0005971,
+      "value": 0.0006154,
       "subfield": {
         "id": "https://openalex.org/subfields/1703",
         "display_name": "Computational Theory and Mathematics"
@@ -697,7 +706,7 @@
     {
       "id": "https://openalex.org/T12152",
       "display_name": "Concrete Properties and Behavior",
-      "value": 0.0005378,
+      "value": 0.0005348,
       "subfield": {
         "id": "https://openalex.org/subfields/2205",
         "display_name": "Civil and Structural Engineering"
@@ -714,7 +723,7 @@
     {
       "id": "https://openalex.org/T10479",
       "display_name": "Structural Behavior of Reinforced Concrete",
-      "value": 0.0005283,
+      "value": 0.0005252,
       "subfield": {
         "id": "https://openalex.org/subfields/2215",
         "display_name": "Building and Construction"
@@ -731,7 +740,7 @@
     {
       "id": "https://openalex.org/T10687",
       "display_name": "Innovative concrete reinforcement materials",
-      "value": 0.0005228,
+      "value": 0.0005239,
       "subfield": {
         "id": "https://openalex.org/subfields/2205",
         "display_name": "Civil and Structural Engineering"
@@ -748,7 +757,7 @@
     {
       "id": "https://openalex.org/T11975",
       "display_name": "Evolutionary Algorithms and Applications",
-      "value": 0.0005209,
+      "value": 0.0005184,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -765,7 +774,7 @@
     {
       "id": "https://openalex.org/T11225",
       "display_name": "Geothermal Energy Systems and Applications",
-      "value": 0.0004811,
+      "value": 0.0004739,
       "subfield": {
         "id": "https://openalex.org/subfields/2105",
         "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -782,7 +791,7 @@
     {
       "id": "https://openalex.org/T14074",
       "display_name": "Persona Design and Applications",
-      "value": 0.0004652,
+      "value": 0.0004608,
       "subfield": {
         "id": "https://openalex.org/subfields/1709",
         "display_name": "Human-Computer Interaction"
@@ -799,7 +808,7 @@
     {
       "id": "https://openalex.org/T12079",
       "display_name": "IoT Networks and Protocols",
-      "value": 0.0004608,
+      "value": 0.0004564,
       "subfield": {
         "id": "https://openalex.org/subfields/2208",
         "display_name": "Electrical and Electronic Engineering"
@@ -816,24 +825,7 @@
     {
       "id": "https://openalex.org/T13825",
       "display_name": "Economic Policies and Impacts",
-      "value": 0.0004509,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2002",
-        "display_name": "Economics and Econometrics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/20",
-        "display_name": "Economics, Econometrics and Finance"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T13389",
-      "display_name": "German Economic Analysis & Policies",
-      "value": 0.0004438,
+      "value": 0.0004486,
       "subfield": {
         "id": "https://openalex.org/subfields/2002",
         "display_name": "Economics and Econometrics"
@@ -850,7 +842,7 @@
     {
       "id": "https://openalex.org/T12072",
       "display_name": "Machine Learning and Algorithms",
-      "value": 0.0004351,
+      "value": 0.0004483,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -865,26 +857,26 @@
       }
     },
     {
-      "id": "https://openalex.org/T13969",
-      "display_name": "Flooding and Environmental Impact",
-      "value": 0.0003984,
+      "id": "https://openalex.org/T13389",
+      "display_name": "German Economic Analysis & Policies",
+      "value": 0.0004388,
       "subfield": {
-        "id": "https://openalex.org/subfields/2200",
-        "display_name": "General Engineering"
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
       },
       "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
       },
       "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
       }
     },
     {
       "id": "https://openalex.org/T10080",
       "display_name": "Energy Efficient Wireless Sensor Networks",
-      "value": 0.0003964,
+      "value": 0.0004004,
       "subfield": {
         "id": "https://openalex.org/subfields/1705",
         "display_name": "Computer Networks and Communications"
@@ -899,9 +891,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T13969",
+      "display_name": "Engineering Ethics and Professional Codes of Conduct",
+      "value": 0.0003957,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2200",
+        "display_name": "General Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10215",
       "display_name": "Semantic Web and Ontologies",
-      "value": 0.0003903,
+      "value": 0.0003936,
       "subfield": {
         "id": "https://openalex.org/subfields/1702",
         "display_name": "Artificial Intelligence"
@@ -917,8 +926,8 @@
     },
     {
       "id": "https://openalex.org/T14035",
-      "display_name": "Literature, Culture, and Aesthetics",
-      "value": 0.0003828,
+      "display_name": "Transmedia Storytelling, Fan Cultures and Brand Narratives",
+      "value": 0.0003808,
       "subfield": {
         "id": "https://openalex.org/subfields/3315",
         "display_name": "Communication"
@@ -935,7 +944,7 @@
     {
       "id": "https://openalex.org/T12102",
       "display_name": "Fire effects on concrete materials",
-      "value": 0.0003693,
+      "value": 0.0003658,
       "subfield": {
         "id": "https://openalex.org/subfields/2205",
         "display_name": "Civil and Structural Engineering"
@@ -952,7 +961,7 @@
     {
       "id": "https://openalex.org/T12154",
       "display_name": "Pelvic and Acetabular Injuries",
-      "value": 0.0003424,
+      "value": 0.0003411,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -969,7 +978,7 @@
     {
       "id": "https://openalex.org/T10614",
       "display_name": "Transcranial Magnetic Stimulation Studies",
-      "value": 0.0003365,
+      "value": 0.0003346,
       "subfield": {
         "id": "https://openalex.org/subfields/2808",
         "display_name": "Neurology"
@@ -984,26 +993,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11850",
-      "display_name": "Concrete Corrosion and Durability",
-      "value": 0.0003138,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2205",
-        "display_name": "Civil and Structural Engineering"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/22",
-        "display_name": "Engineering"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T13516",
       "display_name": "Publishing and Scholarly Communication",
-      "value": 0.0003105,
+      "value": 0.0003156,
       "subfield": {
         "id": "https://openalex.org/subfields/3309",
         "display_name": "Library and Information Sciences"
@@ -1018,9 +1010,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T11850",
+      "display_name": "Concrete Corrosion and Durability",
+      "value": 0.0003122,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2205",
+        "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12971",
       "display_name": "Material Properties and Processing",
-      "value": 0.0002987,
+      "value": 0.0002968,
       "subfield": {
         "id": "https://openalex.org/subfields/2209",
         "display_name": "Industrial and Manufacturing Engineering"
@@ -1040,6 +1049,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I147765834",
   "awards_count": 278,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I147765834",
-  "updated_date": "2026-12-15T18:20:52",
+  "updated_date": "2026-12-31T18:21:40",
   "created_date": "2016-06-24T00:00:00"
 }

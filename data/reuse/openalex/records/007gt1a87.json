@@ -19,14 +19,14 @@
     "Städtisches Klinikum Dresden"
   ],
   "repositories": [],
-  "works_count": 1419,
-  "works_count_with_children": 1419,
-  "works_count_with_children_and_predecessors": 1419,
-  "cited_by_count": 25810,
+  "works_count": 1435,
+  "works_count_with_children": 1435,
+  "works_count_with_children_and_predecessors": 3113,
+  "cited_by_count": 22229,
   "summary_stats": {
-    "2yr_mean_citedness": 3.5,
+    "2yr_mean_citedness": 3.5422535211267605,
     "h_index": 67,
-    "i10_index": 400
+    "i10_index": 402
   },
   "ids": {
     "openalex": "https://openalex.org/I4210090100",
@@ -47,6 +47,14 @@
   "international": {},
   "associated_institutions": [
     {
+      "id": "https://openalex.org/I4210123854",
+      "ror": "https://ror.org/035xba693",
+      "display_name": "Krankenhaus Dresden-Friedrichstadt",
+      "country_code": "DE",
+      "type": "healthcare",
+      "relationship": "predecessor"
+    },
+    {
       "id": "https://openalex.org/I78650965",
       "ror": "https://ror.org/042aqky30",
       "display_name": "Technische Universität Dresden",
@@ -58,93 +66,93 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 66,
-      "oa_works_count": 34,
-      "cited_by_count": 2986
+      "works_count": 83,
+      "oa_works_count": 36,
+      "cited_by_count": 3166
     },
     {
       "year": 2025,
       "works_count": 87,
       "oa_works_count": 41,
-      "cited_by_count": 2887
+      "cited_by_count": 2876
     },
     {
       "year": 2024,
       "works_count": 70,
       "oa_works_count": 46,
-      "cited_by_count": 2907
+      "cited_by_count": 2888
     },
     {
       "year": 2023,
       "works_count": 72,
       "oa_works_count": 49,
-      "cited_by_count": 2535
+      "cited_by_count": 2478
     },
     {
       "year": 2022,
       "works_count": 96,
       "oa_works_count": 47,
-      "cited_by_count": 2016
+      "cited_by_count": 1961
     },
     {
       "year": 2021,
       "works_count": 106,
       "oa_works_count": 57,
-      "cited_by_count": 1960
+      "cited_by_count": 1889
     },
     {
       "year": 2020,
       "works_count": 149,
-      "oa_works_count": 58,
-      "cited_by_count": 1554
+      "oa_works_count": 56,
+      "cited_by_count": 1482
     },
     {
       "year": 2019,
       "works_count": 118,
       "oa_works_count": 87,
-      "cited_by_count": 958
+      "cited_by_count": 855
     },
     {
       "year": 2018,
       "works_count": 142,
       "oa_works_count": 91,
-      "cited_by_count": 785
+      "cited_by_count": 664
     },
     {
       "year": 2017,
       "works_count": 81,
       "oa_works_count": 45,
-      "cited_by_count": 594
+      "cited_by_count": 470
     },
     {
       "year": 2016,
       "works_count": 47,
       "oa_works_count": 29,
-      "cited_by_count": 558
+      "cited_by_count": 379
     },
     {
       "year": 2015,
       "works_count": 30,
       "oa_works_count": 15,
-      "cited_by_count": 547
+      "cited_by_count": 336
     },
     {
       "year": 2014,
       "works_count": 21,
       "oa_works_count": 6,
-      "cited_by_count": 543
+      "cited_by_count": 304
     },
     {
       "year": 2013,
       "works_count": 21,
       "oa_works_count": 3,
-      "cited_by_count": 567
+      "cited_by_count": 306
     },
     {
       "year": 2012,
       "works_count": 11,
       "oa_works_count": 1,
-      "cited_by_count": 525
+      "cited_by_count": 260
     },
     {
       "year": 2011,
@@ -163,7 +171,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210090100",
-      "works_count": 1419
+      "works_count": 1435
     }
   ],
   "topics": [
@@ -188,8 +196,26 @@
     {
       "id": "https://openalex.org/T10837",
       "display_name": "Dermatology and Skin Diseases",
-      "count": 89,
+      "count": 90,
       "score": 0.9984999895095825,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2708",
+        "display_name": "Dermatology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13597",
+      "display_name": "Medicine and Dermatology Studies History",
+      "count": 70,
+      "score": 0.9872999787330627,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -211,24 +237,6 @@
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
         "display_name": "Hematology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T13597",
-      "display_name": "Medicine and Dermatology Studies History",
-      "count": 64,
-      "score": 0.9872999787330627,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2708",
-        "display_name": "Dermatology"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -386,7 +394,7 @@
     {
       "id": "https://openalex.org/T11322",
       "display_name": "Facial Rejuvenation and Surgery Techniques",
-      "count": 40,
+      "count": 41,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
@@ -438,6 +446,42 @@
       }
     },
     {
+      "id": "https://openalex.org/T14475",
+      "display_name": "History of Science and Medicine",
+      "count": 37,
+      "score": 0.9707000255584717,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1207",
+        "display_name": "History and Philosophy of Science"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11144",
+      "display_name": "melanin and skin pigmentation",
+      "count": 36,
+      "score": 0.9994999766349792,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1307",
+        "display_name": "Cell Biology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/13",
+        "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10776",
       "display_name": "Spinal Fractures and Fixation Techniques",
       "count": 35,
@@ -453,24 +497,6 @@
       "domain": {
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11144",
-      "display_name": "melanin and skin pigmentation",
-      "count": 35,
-      "score": 0.9994999766349792,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1307",
-        "display_name": "Cell Biology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/13",
-        "display_name": "Biochemistry, Genetics and Molecular Biology"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/1",
-        "display_name": "Life Sciences"
       }
     },
     {
@@ -510,28 +536,28 @@
       }
     },
     {
-      "id": "https://openalex.org/T14475",
-      "display_name": "History of Science and Medicine",
-      "count": 32,
-      "score": 0.9707000255584717,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1207",
-        "display_name": "History and Philosophy of Science"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/12",
-        "display_name": "Arts and Humanities"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10926",
       "display_name": "Peripheral Artery Disease Management",
       "count": 31,
       "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2746",
+        "display_name": "Surgery"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12173",
+      "display_name": "Body Contouring and Surgery",
+      "count": 31,
+      "score": 0.9994999766349792,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -564,28 +590,10 @@
       }
     },
     {
-      "id": "https://openalex.org/T12173",
-      "display_name": "Body Contouring and Surgery",
-      "count": 29,
-      "score": 0.9994999766349792,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2746",
-        "display_name": "Surgery"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11037",
       "display_name": "Fungal Infections and Studies",
-      "count": 28,
-      "score": 0.06499999761581421,
+      "count": 29,
+      "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2725",
         "display_name": "Infectious Diseases"
@@ -622,7 +630,7 @@
     {
       "id": "https://openalex.org/T13597",
       "display_name": "Medicine and Dermatology Studies History",
-      "value": 0.001276,
+      "value": 0.001387,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -639,7 +647,7 @@
     {
       "id": "https://openalex.org/T12796",
       "display_name": "Dermatological and COVID-19 studies",
-      "value": 0.001056,
+      "value": 0.0010492,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -656,7 +664,7 @@
     {
       "id": "https://openalex.org/T14015",
       "display_name": "Otitis Media and Relapsing Polychondritis",
-      "value": 0.0010366,
+      "value": 0.0010337,
       "subfield": {
         "id": "https://openalex.org/subfields/2745",
         "display_name": "Rheumatology"
@@ -673,7 +681,7 @@
     {
       "id": "https://openalex.org/T11322",
       "display_name": "Facial Rejuvenation and Surgery Techniques",
-      "value": 0.0008581,
+      "value": 0.0008731,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -690,7 +698,7 @@
     {
       "id": "https://openalex.org/T11253",
       "display_name": "Nail Diseases and Treatments",
-      "value": 0.0006985,
+      "value": 0.0006897,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -707,7 +715,7 @@
     {
       "id": "https://openalex.org/T12433",
       "display_name": "Skin Diseases and Diabetes",
-      "value": 0.0006463,
+      "value": 0.0006428,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -724,7 +732,7 @@
     {
       "id": "https://openalex.org/T12173",
       "display_name": "Body Contouring and Surgery",
-      "value": 0.0006043,
+      "value": 0.0006427,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -741,7 +749,7 @@
     {
       "id": "https://openalex.org/T12625",
       "display_name": "Sympathectomy and Hyperhidrosis Treatments",
-      "value": 0.0005966,
+      "value": 0.0005947,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -758,7 +766,7 @@
     {
       "id": "https://openalex.org/T11868",
       "display_name": "Cancer and Skin Lesions",
-      "value": 0.0005857,
+      "value": 0.0005833,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -775,7 +783,7 @@
     {
       "id": "https://openalex.org/T11453",
       "display_name": "Diagnosis and Treatment of Venous Diseases",
-      "value": 0.0005622,
+      "value": 0.0005595,
       "subfield": {
         "id": "https://openalex.org/subfields/2746",
         "display_name": "Surgery"
@@ -792,7 +800,7 @@
     {
       "id": "https://openalex.org/T11553",
       "display_name": "Acne and Rosacea Treatments and Effects",
-      "value": 0.0005291,
+      "value": 0.0005257,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -809,7 +817,7 @@
     {
       "id": "https://openalex.org/T10285",
       "display_name": "Venous Thromboembolism Diagnosis and Management",
-      "value": 0.0005173,
+      "value": 0.0005158,
       "subfield": {
         "id": "https://openalex.org/subfields/2724",
         "display_name": "Internal Medicine"
@@ -826,7 +834,7 @@
     {
       "id": "https://openalex.org/T11172",
       "display_name": "Dermatologic Treatments and Research",
-      "value": 0.0005138,
+      "value": 0.000511,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -843,7 +851,7 @@
     {
       "id": "https://openalex.org/T12901",
       "display_name": "Tattoo and Body Piercing Complications",
-      "value": 0.0005105,
+      "value": 0.0005074,
       "subfield": {
         "id": "https://openalex.org/subfields/3316",
         "display_name": "Cultural Studies"
@@ -860,7 +868,7 @@
     {
       "id": "https://openalex.org/T11306",
       "display_name": "Nonmelanoma Skin Cancer Studies",
-      "value": 0.0004696,
+      "value": 0.000468,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -877,7 +885,7 @@
     {
       "id": "https://openalex.org/T13834",
       "display_name": "Whipple's Disease and Interleukins",
-      "value": 0.0004602,
+      "value": 0.0004589,
       "subfield": {
         "id": "https://openalex.org/subfields/2734",
         "display_name": "Pathology and Forensic Medicine"
@@ -894,7 +902,7 @@
     {
       "id": "https://openalex.org/T12328",
       "display_name": "Autoimmune and Inflammatory Disorders",
-      "value": 0.0004127,
+      "value": 0.0004112,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -911,7 +919,7 @@
     {
       "id": "https://openalex.org/T12116",
       "display_name": "Dermatological diseases and infestations",
-      "value": 0.0004112,
+      "value": 0.0004091,
       "subfield": {
         "id": "https://openalex.org/subfields/2725",
         "display_name": "Infectious Diseases"
@@ -928,7 +936,7 @@
     {
       "id": "https://openalex.org/T11167",
       "display_name": "Hair Growth and Disorders",
-      "value": 0.0003777,
+      "value": 0.0003756,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -945,7 +953,7 @@
     {
       "id": "https://openalex.org/T12301",
       "display_name": "Facial Nerve Paralysis Treatment and Research",
-      "value": 0.0003643,
+      "value": 0.000363,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -962,7 +970,7 @@
     {
       "id": "https://openalex.org/T10837",
       "display_name": "Dermatology and Skin Diseases",
-      "value": 0.0003447,
+      "value": 0.0003464,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -979,7 +987,7 @@
     {
       "id": "https://openalex.org/T12924",
       "display_name": "Dermatological and Skeletal Disorders",
-      "value": 0.0003434,
+      "value": 0.0003425,
       "subfield": {
         "id": "https://openalex.org/subfields/1311",
         "display_name": "Genetics"
@@ -994,9 +1002,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12324",
+      "display_name": "History of Medicine Studies",
+      "value": 0.0003393,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1202",
+        "display_name": "History"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12352",
       "display_name": "Heparin-Induced Thrombocytopenia and Thrombosis",
-      "value": 0.0003373,
+      "value": 0.0003366,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
         "display_name": "Hematology"
@@ -1013,27 +1038,10 @@
     {
       "id": "https://openalex.org/T11929",
       "display_name": "Cerebral Venous Sinus Thrombosis",
-      "value": 0.0003369,
+      "value": 0.0003356,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T11509",
-      "display_name": "Hip and Femur Fractures",
-      "value": 0.0003171,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2746",
-        "display_name": "Surgery"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -1050,6 +1058,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210090100",
   "awards_count": 1,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210090100",
-  "updated_date": "2026-12-15T18:20:52",
+  "updated_date": "2026-12-31T18:21:40",
   "created_date": "2022-02-02T04:48:36"
 }

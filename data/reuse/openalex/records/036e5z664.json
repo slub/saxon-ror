@@ -30,14 +30,14 @@
     "German Cancer Consortium, Dresden"
   ],
   "repositories": [],
-  "works_count": 1425,
-  "works_count_with_children": 1425,
-  "works_count_with_children_and_predecessors": 1425,
-  "cited_by_count": 60714,
+  "works_count": 1431,
+  "works_count_with_children": 1431,
+  "works_count_with_children_and_predecessors": 1431,
+  "cited_by_count": 61820,
   "summary_stats": {
-    "2yr_mean_citedness": 8.364928909952607,
-    "h_index": 104,
-    "i10_index": 822
+    "2yr_mean_citedness": 8.412322274881516,
+    "h_index": 105,
+    "i10_index": 828
   },
   "ids": {
     "openalex": "https://openalex.org/I4405269127",
@@ -93,75 +93,75 @@
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 180,
-      "oa_works_count": 151,
-      "cited_by_count": 10586
+      "works_count": 186,
+      "oa_works_count": 154,
+      "cited_by_count": 11349
     },
     {
       "year": 2025,
       "works_count": 109,
       "oa_works_count": 96,
-      "cited_by_count": 8872
+      "cited_by_count": 8957
     },
     {
       "year": 2024,
       "works_count": 109,
       "oa_works_count": 101,
-      "cited_by_count": 8115
+      "cited_by_count": 8166
     },
     {
       "year": 2023,
       "works_count": 102,
       "oa_works_count": 88,
-      "cited_by_count": 7379
+      "cited_by_count": 7424
     },
     {
       "year": 2022,
       "works_count": 130,
       "oa_works_count": 109,
-      "cited_by_count": 7080
+      "cited_by_count": 7129
     },
     {
       "year": 2021,
       "works_count": 118,
-      "oa_works_count": 100,
-      "cited_by_count": 6386
+      "oa_works_count": 99,
+      "cited_by_count": 6429
     },
     {
       "year": 2020,
       "works_count": 124,
-      "oa_works_count": 99,
-      "cited_by_count": 4576
+      "oa_works_count": 98,
+      "cited_by_count": 4588
     },
     {
       "year": 2019,
       "works_count": 126,
-      "oa_works_count": 84,
-      "cited_by_count": 3137
+      "oa_works_count": 83,
+      "cited_by_count": 3153
     },
     {
       "year": 2018,
       "works_count": 120,
       "oa_works_count": 71,
-      "cited_by_count": 2064
+      "cited_by_count": 2090
     },
     {
       "year": 2017,
       "works_count": 128,
-      "oa_works_count": 84,
-      "cited_by_count": 1279
+      "oa_works_count": 82,
+      "cited_by_count": 1288
     },
     {
       "year": 2016,
       "works_count": 84,
       "oa_works_count": 45,
-      "cited_by_count": 800
+      "cited_by_count": 806
     },
     {
       "year": 2015,
       "works_count": 60,
       "oa_works_count": 26,
-      "cited_by_count": 324
+      "cited_by_count": 326
     },
     {
       "year": 2014,
@@ -186,7 +186,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4405269127",
-      "works_count": 1425
+      "works_count": 1431
     }
   ],
   "topics": [
@@ -283,7 +283,7 @@
     {
       "id": "https://openalex.org/T10309",
       "display_name": "Acute Myeloid Leukemia Research",
-      "count": 104,
+      "count": 105,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
@@ -299,27 +299,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10336",
-      "display_name": "Cancer Cells and Metastasis",
-      "count": 103,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2730",
-        "display_name": "Oncology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10522",
       "display_name": "Medical Imaging Techniques and Applications",
-      "count": 103,
+      "count": 104,
       "score": 0.9984999895095825,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
@@ -337,7 +319,7 @@
     {
       "id": "https://openalex.org/T11359",
       "display_name": "Effects of Radiation Exposure",
-      "count": 102,
+      "count": 103,
       "score": 0.9765999913215637,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
@@ -355,11 +337,29 @@
     {
       "id": "https://openalex.org/T11395",
       "display_name": "Radiopharmaceutical Chemistry and Applications",
-      "count": 102,
+      "count": 103,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10336",
+      "display_name": "Cancer Cells and Metastasis",
+      "count": 102,
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2730",
+        "display_name": "Oncology"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -425,27 +425,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T11491",
-      "display_name": "CAR-T cell therapy research",
-      "count": 82,
-      "score": 0.9994999766349792,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2730",
-        "display_name": "Oncology"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11287",
       "display_name": "Cancer Genomics and Diagnostics",
-      "count": 80,
+      "count": 81,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/1306",
@@ -458,6 +440,24 @@
       "domain": {
         "id": "https://openalex.org/domains/1",
         "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11491",
+      "display_name": "CAR-T cell therapy research",
+      "count": 81,
+      "score": 0.9994999766349792,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2730",
+        "display_name": "Oncology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
       }
     },
     {
@@ -481,7 +481,7 @@
     {
       "id": "https://openalex.org/T10345",
       "display_name": "Hematopoietic Stem Cell Transplantation",
-      "count": 62,
+      "count": 61,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
@@ -517,7 +517,7 @@
     {
       "id": "https://openalex.org/T12422",
       "display_name": "Radiomics and Machine Learning in Medical Imaging",
-      "count": 56,
+      "count": 57,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
@@ -553,7 +553,7 @@
     {
       "id": "https://openalex.org/T10124",
       "display_name": "Prostate Cancer Diagnosis and Treatment",
-      "count": 45,
+      "count": 46,
       "score": 0.9976000189781189,
       "subfield": {
         "id": "https://openalex.org/subfields/2748",
@@ -607,7 +607,7 @@
     {
       "id": "https://openalex.org/T11369",
       "display_name": "Genetic factors in colorectal cancer",
-      "count": 40,
+      "count": 41,
       "score": 1.0,
       "subfield": {
         "id": "https://openalex.org/subfields/2734",
@@ -626,7 +626,7 @@
       "id": "https://openalex.org/T10031",
       "display_name": "T-cell and B-cell Immunology",
       "count": 38,
-      "score": 0.3970000147819519,
+      "score": 0.36649999022483826,
       "subfield": {
         "id": "https://openalex.org/subfields/2403",
         "display_name": "Immunology"
@@ -645,7 +645,7 @@
     {
       "id": "https://openalex.org/T11176",
       "display_name": "Radiation Therapy and Dosimetry",
-      "value": 0.0014569,
+      "value": 0.0014509,
       "subfield": {
         "id": "https://openalex.org/subfields/3108",
         "display_name": "Radiation"
@@ -662,7 +662,7 @@
     {
       "id": "https://openalex.org/T11491",
       "display_name": "CAR-T cell therapy research",
-      "value": 0.0013573,
+      "value": 0.0013335,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -679,7 +679,7 @@
     {
       "id": "https://openalex.org/T10358",
       "display_name": "Advanced Radiotherapy Techniques",
-      "value": 0.0010185,
+      "value": 0.0010157,
       "subfield": {
         "id": "https://openalex.org/subfields/3108",
         "display_name": "Radiation"
@@ -696,7 +696,7 @@
     {
       "id": "https://openalex.org/T10769",
       "display_name": "BRCA gene mutations in cancer",
-      "value": 0.0007172,
+      "value": 0.0007148,
       "subfield": {
         "id": "https://openalex.org/subfields/1311",
         "display_name": "Genetics"
@@ -713,7 +713,7 @@
     {
       "id": "https://openalex.org/T10631",
       "display_name": "Cancer, Hypoxia, and Metabolism",
-      "value": 0.0006925,
+      "value": 0.0006901,
       "subfield": {
         "id": "https://openalex.org/subfields/1306",
         "display_name": "Cancer Research"
@@ -730,7 +730,7 @@
     {
       "id": "https://openalex.org/T11395",
       "display_name": "Radiopharmaceutical Chemistry and Applications",
-      "value": 0.0006193,
+      "value": 0.0006236,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -747,7 +747,7 @@
     {
       "id": "https://openalex.org/T11914",
       "display_name": "PARP inhibition in cancer therapy",
-      "value": 0.0005822,
+      "value": 0.0005807,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -764,7 +764,7 @@
     {
       "id": "https://openalex.org/T10336",
       "display_name": "Cancer Cells and Metastasis",
-      "value": 0.0005695,
+      "value": 0.0005627,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -781,7 +781,7 @@
     {
       "id": "https://openalex.org/T13561",
       "display_name": "Chemical Reactions and Isotopes",
-      "value": 0.0005505,
+      "value": 0.0005495,
       "subfield": {
         "id": "https://openalex.org/subfields/3003",
         "display_name": "Pharmaceutical Science"
@@ -798,7 +798,7 @@
     {
       "id": "https://openalex.org/T11600",
       "display_name": "Brain Metastases and Treatment",
-      "value": 0.0005497,
+      "value": 0.0005479,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -815,7 +815,7 @@
     {
       "id": "https://openalex.org/T11359",
       "display_name": "Effects of Radiation Exposure",
-      "value": 0.0005398,
+      "value": 0.0005431,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -832,7 +832,7 @@
     {
       "id": "https://openalex.org/T11287",
       "display_name": "Cancer Genomics and Diagnostics",
-      "value": 0.0005131,
+      "value": 0.0005174,
       "subfield": {
         "id": "https://openalex.org/subfields/1306",
         "display_name": "Cancer Research"
@@ -849,7 +849,7 @@
     {
       "id": "https://openalex.org/T10309",
       "display_name": "Acute Myeloid Leukemia Research",
-      "value": 0.0004898,
+      "value": 0.0004933,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
         "display_name": "Hematology"
@@ -866,7 +866,7 @@
     {
       "id": "https://openalex.org/T10129",
       "display_name": "Glioma Diagnosis and Treatment",
-      "value": 0.0004534,
+      "value": 0.0004518,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -883,7 +883,7 @@
     {
       "id": "https://openalex.org/T10307",
       "display_name": "Head and Neck Cancer Studies",
-      "value": 0.0004282,
+      "value": 0.0004268,
       "subfield": {
         "id": "https://openalex.org/subfields/2733",
         "display_name": "Otorhinolaryngology"
@@ -900,7 +900,7 @@
     {
       "id": "https://openalex.org/T12874",
       "display_name": "Digital Imaging for Blood Diseases",
-      "value": 0.0004278,
+      "value": 0.0004231,
       "subfield": {
         "id": "https://openalex.org/subfields/1707",
         "display_name": "Computer Vision and Pattern Recognition"
@@ -917,7 +917,7 @@
     {
       "id": "https://openalex.org/T11020",
       "display_name": "Immune Cell Function and Interaction",
-      "value": 0.0004237,
+      "value": 0.000423,
       "subfield": {
         "id": "https://openalex.org/subfields/2403",
         "display_name": "Immunology"
@@ -934,7 +934,7 @@
     {
       "id": "https://openalex.org/T14078",
       "display_name": "Multiple and Secondary Primary Cancers",
-      "value": 0.0003822,
+      "value": 0.000381,
       "subfield": {
         "id": "https://openalex.org/subfields/2713",
         "display_name": "Epidemiology"
@@ -951,7 +951,7 @@
     {
       "id": "https://openalex.org/T12386",
       "display_name": "Advanced X-ray and CT Imaging",
-      "value": 0.0003654,
+      "value": 0.0003644,
       "subfield": {
         "id": "https://openalex.org/subfields/2204",
         "display_name": "Biomedical Engineering"
@@ -966,9 +966,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12422",
+      "display_name": "Radiomics and Machine Learning in Medical Imaging",
+      "value": 0.0003396,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2741",
+        "display_name": "Radiology, Nuclear Medicine and Imaging"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12829",
       "display_name": "Advanced Breast Cancer Therapies",
-      "value": 0.0003409,
+      "value": 0.0003392,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -985,7 +1002,7 @@
     {
       "id": "https://openalex.org/T10158",
       "display_name": "Cancer Immunotherapy and Biomarkers",
-      "value": 0.0003375,
+      "value": 0.0003358,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -1000,9 +1017,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12422",
-      "display_name": "Radiomics and Machine Learning in Medical Imaging",
-      "value": 0.000337,
+      "id": "https://openalex.org/T10522",
+      "display_name": "Medical Imaging Techniques and Applications",
+      "value": 0.0003286,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -1017,12 +1034,12 @@
       }
     },
     {
-      "id": "https://openalex.org/T10522",
-      "display_name": "Medical Imaging Techniques and Applications",
-      "value": 0.0003265,
+      "id": "https://openalex.org/T11369",
+      "display_name": "Genetic factors in colorectal cancer",
+      "value": 0.0003073,
       "subfield": {
-        "id": "https://openalex.org/subfields/2741",
-        "display_name": "Radiology, Nuclear Medicine and Imaging"
+        "id": "https://openalex.org/subfields/2734",
+        "display_name": "Pathology and Forensic Medicine"
       },
       "field": {
         "id": "https://openalex.org/fields/27",
@@ -1036,7 +1053,7 @@
     {
       "id": "https://openalex.org/T12505",
       "display_name": "Peptidase Inhibition and Analysis",
-      "value": 0.0003004,
+      "value": 0.0002994,
       "subfield": {
         "id": "https://openalex.org/subfields/1303",
         "display_name": "Biochemistry"
@@ -1049,23 +1066,6 @@
         "id": "https://openalex.org/domains/1",
         "display_name": "Life Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T11369",
-      "display_name": "Genetic factors in colorectal cancer",
-      "value": 0.0003003,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2734",
-        "display_name": "Pathology and Forensic Medicine"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
     }
   ],
   "is_super_system": false,
@@ -1073,6 +1073,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4405269127",
   "awards_count": 0,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4405269127",
-  "updated_date": "2026-12-15T18:20:52",
+  "updated_date": "2026-12-31T18:21:40",
   "created_date": "2026-06-25T03:30:22"
 }
