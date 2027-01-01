@@ -6,20 +6,25 @@
   "type": "healthcare",
   "type_id": "https://openalex.org/institution-types/healthcare",
   "lineage": [
+    "https://openalex.org/I4210103243",
     "https://openalex.org/I4210136653"
   ],
-  "homepage_url": "https://www.seenlandklinikum.de/",
+  "homepage_url": "https://www.sana.de/seenlandklinikum",
   "image_url": null,
   "image_thumbnail_url": null,
   "display_name_acronyms": [],
   "display_name_alternatives": [
-    "Lausitzer Seenland Klinikum"
+    "Hoyerswerda Hospital",
+    "Klinikum Hoyerswerda",
+    "Lausitzer Seenland Klinikum",
+    "Lausitzer Seenland Klinikum GmbH",
+    "Seenlandklinikum Hoyerswerda"
   ],
   "repositories": [],
-  "works_count": 89,
-  "works_count_with_children": 89,
-  "works_count_with_children_and_predecessors": 89,
-  "cited_by_count": 1243,
+  "works_count": 90,
+  "works_count_with_children": 90,
+  "works_count_with_children_and_predecessors": 90,
+  "cited_by_count": 1266,
   "summary_stats": {
     "2yr_mean_citedness": 4.25,
     "h_index": 17,
@@ -29,7 +34,7 @@
     "openalex": "https://openalex.org/I4210136653",
     "ror": "https://ror.org/03p8xz723",
     "grid": "grid.507539.d",
-    "wikipedia": "",
+    "wikipedia": null,
     "wikidata": "https://www.wikidata.org/wiki/Q81654821"
   },
   "geo": {
@@ -38,23 +43,40 @@
     "region": "Saxony",
     "country_code": "DE",
     "country": "Germany",
-    "latitude": 51.44236373901367,
-    "longitude": 14.272871017456055
+    "latitude": 51.43787,
+    "longitude": 14.23549
   },
   "international": {},
-  "associated_institutions": [],
+  "associated_institutions": [
+    {
+      "id": "https://openalex.org/I4210103243",
+      "ror": "https://ror.org/01b4gqk18",
+      "display_name": "Sana Kliniken AG",
+      "country_code": "DE",
+      "type": "healthcare",
+      "relationship": "parent"
+    },
+    {
+      "id": "https://openalex.org/I78650965",
+      "ror": "https://ror.org/042aqky30",
+      "display_name": "Technische Universität Dresden",
+      "country_code": "DE",
+      "type": "education",
+      "relationship": "related"
+    }
+  ],
   "counts_by_year": [
     {
       "year": 2026,
-      "works_count": 2,
-      "oa_works_count": 1,
-      "cited_by_count": 171
+      "works_count": 3,
+      "oa_works_count": 2,
+      "cited_by_count": 184
     },
     {
       "year": 2025,
       "works_count": 5,
       "oa_works_count": 5,
-      "cited_by_count": 143
+      "cited_by_count": 146
     },
     {
       "year": 2024,
@@ -66,19 +88,19 @@
       "year": 2023,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 114
+      "cited_by_count": 115
     },
     {
       "year": 2022,
       "works_count": 4,
       "oa_works_count": 0,
-      "cited_by_count": 71
+      "cited_by_count": 72
     },
     {
       "year": 2021,
       "works_count": 1,
       "oa_works_count": 0,
-      "cited_by_count": 81
+      "cited_by_count": 82
     },
     {
       "year": 2020,
@@ -90,7 +112,7 @@
       "year": 2019,
       "works_count": 7,
       "oa_works_count": 0,
-      "cited_by_count": 50
+      "cited_by_count": 52
     },
     {
       "year": 2018,
@@ -108,7 +130,7 @@
       "year": 2016,
       "works_count": 5,
       "oa_works_count": 0,
-      "cited_by_count": 44
+      "cited_by_count": 45
     },
     {
       "year": 2015,
@@ -145,7 +167,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210136653",
-      "works_count": 89
+      "works_count": 90
     }
   ],
   "topics": [
@@ -492,6 +514,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T10550",
+      "display_name": "Ovarian cancer diagnosis and treatment",
+      "count": 3,
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2730",
+        "display_name": "Oncology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10685",
       "display_name": "Viral-associated cancers and disorders",
       "count": 3,
@@ -580,31 +620,13 @@
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T11658",
-      "display_name": "Esophageal and GI Pathology",
-      "count": 3,
-      "score": 0.40310001373291016,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2746",
-        "display_name": "Surgery"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/27",
-        "display_name": "Medicine"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/4",
-        "display_name": "Health Sciences"
-      }
     }
   ],
   "topic_share": [
     {
       "id": "https://openalex.org/T13759",
       "display_name": "Medical Imaging and Pathology Studies",
-      "value": 0.0001505,
+      "value": 0.00015,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -621,7 +643,7 @@
     {
       "id": "https://openalex.org/T12655",
       "display_name": "Female Genital Mutilation/Cutting Issues",
-      "value": 0.0001138,
+      "value": 0.0001129,
       "subfield": {
         "id": "https://openalex.org/subfields/2739",
         "display_name": "Public Health, Environmental and Occupational Health"
@@ -638,7 +660,7 @@
     {
       "id": "https://openalex.org/T11571",
       "display_name": "Sarcoidosis and Beryllium Toxicity Research",
-      "value": 8.93e-05,
+      "value": 8.9e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -655,7 +677,7 @@
     {
       "id": "https://openalex.org/T11356",
       "display_name": "Pleural and Pulmonary Diseases",
-      "value": 7.47e-05,
+      "value": 7.44e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -672,7 +694,7 @@
     {
       "id": "https://openalex.org/T13314",
       "display_name": "Lymphadenopathy Diagnosis and Analysis",
-      "value": 6.72e-05,
+      "value": 6.68e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2734",
         "display_name": "Pathology and Forensic Medicine"
@@ -689,7 +711,7 @@
     {
       "id": "https://openalex.org/T12291",
       "display_name": "Pericarditis and Cardiac Tamponade",
-      "value": 6.02e-05,
+      "value": 5.99e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2705",
         "display_name": "Cardiology and Cardiovascular Medicine"
@@ -706,7 +728,7 @@
     {
       "id": "https://openalex.org/T11260",
       "display_name": "Tracheal and airway disorders",
-      "value": 5.15e-05,
+      "value": 5.13e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -723,7 +745,7 @@
     {
       "id": "https://openalex.org/T12818",
       "display_name": "Pneumothorax, Barotrauma, Emphysema",
-      "value": 5.02e-05,
+      "value": 5e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -740,7 +762,7 @@
     {
       "id": "https://openalex.org/T12317",
       "display_name": "Actinomycetales infections and treatment",
-      "value": 4.86e-05,
+      "value": 4.76e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2726",
         "display_name": "Microbiology (medical)"
@@ -757,7 +779,7 @@
     {
       "id": "https://openalex.org/T10727",
       "display_name": "Ultrasound Imaging and Elastography",
-      "value": 4.72e-05,
+      "value": 4.69e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2741",
         "display_name": "Radiology, Nuclear Medicine and Imaging"
@@ -774,7 +796,7 @@
     {
       "id": "https://openalex.org/T11271",
       "display_name": "Myasthenia Gravis and Thymoma",
-      "value": 4.53e-05,
+      "value": 4.51e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2728",
         "display_name": "Clinical Neurology"
@@ -791,7 +813,7 @@
     {
       "id": "https://openalex.org/T11021",
       "display_name": "ECG Monitoring and Analysis",
-      "value": 4.48e-05,
+      "value": 4.43e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2705",
         "display_name": "Cardiology and Cardiovascular Medicine"
@@ -808,7 +830,7 @@
     {
       "id": "https://openalex.org/T12355",
       "display_name": "Genetic and rare skin diseases.",
-      "value": 4.06e-05,
+      "value": 4.05e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -825,7 +847,7 @@
     {
       "id": "https://openalex.org/T11447",
       "display_name": "Blind Source Separation Techniques",
-      "value": 3.99e-05,
+      "value": 3.98e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1711",
         "display_name": "Signal Processing"
@@ -842,7 +864,7 @@
     {
       "id": "https://openalex.org/T10459",
       "display_name": "Sexual function and dysfunction studies",
-      "value": 3.86e-05,
+      "value": 3.84e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2738",
         "display_name": "Psychiatry and Mental health"
@@ -859,7 +881,7 @@
     {
       "id": "https://openalex.org/T11316",
       "display_name": "Mycobacterium research and diagnosis",
-      "value": 3.7e-05,
+      "value": 3.66e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2713",
         "display_name": "Epidemiology"
@@ -876,7 +898,7 @@
     {
       "id": "https://openalex.org/T11991",
       "display_name": "Soft tissue tumor case studies",
-      "value": 3.39e-05,
+      "value": 3.38e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -893,7 +915,7 @@
     {
       "id": "https://openalex.org/T12992",
       "display_name": "Metastasis and carcinoma case studies",
-      "value": 3.28e-05,
+      "value": 3.26e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -910,7 +932,7 @@
     {
       "id": "https://openalex.org/T11730",
       "display_name": "Autoimmune Bullous Skin Diseases",
-      "value": 3.18e-05,
+      "value": 3.16e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2708",
         "display_name": "Dermatology"
@@ -927,7 +949,7 @@
     {
       "id": "https://openalex.org/T10870",
       "display_name": "Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis",
-      "value": 2.95e-05,
+      "value": 2.94e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2740",
         "display_name": "Pulmonary and Respiratory Medicine"
@@ -944,7 +966,7 @@
     {
       "id": "https://openalex.org/T11909",
       "display_name": "Histiocytic Disorders and Treatments",
-      "value": 2.92e-05,
+      "value": 2.91e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2720",
         "display_name": "Hematology"
@@ -961,7 +983,7 @@
     {
       "id": "https://openalex.org/T12578",
       "display_name": "Diagnosis and treatment of tuberculosis",
-      "value": 2.77e-05,
+      "value": 2.76e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2725",
         "display_name": "Infectious Diseases"
@@ -978,7 +1000,7 @@
     {
       "id": "https://openalex.org/T11827",
       "display_name": "Polyomavirus and related diseases",
-      "value": 2.66e-05,
+      "value": 2.65e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2730",
         "display_name": "Oncology"
@@ -995,7 +1017,7 @@
     {
       "id": "https://openalex.org/T10351",
       "display_name": "Liver Disease Diagnosis and Treatment",
-      "value": 2.56e-05,
+      "value": 2.55e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/2721",
         "display_name": "Hepatology"
@@ -1012,7 +1034,7 @@
     {
       "id": "https://openalex.org/T14299",
       "display_name": "Complex Systems and Dynamics",
-      "value": 2.46e-05,
+      "value": 2.43e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3109",
         "display_name": "Statistical and Nonlinear Physics"
@@ -1032,6 +1054,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210136653",
   "awards_count": 1,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210136653",
-  "updated_date": "2026-12-15T18:20:52",
+  "updated_date": "2026-12-31T18:21:40",
   "created_date": "2022-02-02T04:48:36"
 }

@@ -13,21 +13,25 @@
   "image_url": null,
   "image_thumbnail_url": null,
   "display_name_acronyms": [
-    "IMW"
+    "IMW",
+    "MOEZ"
   ],
   "display_name_alternatives": [
+    "Fraunhofer Center for Central and Eastern Europe",
     "Fraunhofer Center for International Management and Knowledge Economy",
     "Fraunhofer IMW",
-    "Fraunhofer-Zentrum für Internationales Management und Wissensökonomie"
+    "Fraunhofer MOEZ",
+    "Fraunhofer-Zentrum für Internationales Management und Wissensökonomie",
+    "Fraunhofer-Zentrum für Mittel- und Osteuropa"
   ],
   "repositories": [],
-  "works_count": 230,
-  "works_count_with_children": 230,
-  "works_count_with_children_and_predecessors": 230,
-  "cited_by_count": 8490,
+  "works_count": 253,
+  "works_count_with_children": 253,
+  "works_count_with_children_and_predecessors": 253,
+  "cited_by_count": 8649,
   "summary_stats": {
-    "2yr_mean_citedness": 2.888888888888889,
-    "h_index": 37,
+    "2yr_mean_citedness": 2.9444444444444446,
+    "h_index": 38,
     "i10_index": 93
   },
   "ids": {
@@ -78,43 +82,43 @@
       "year": 2026,
       "works_count": 4,
       "oa_works_count": 3,
-      "cited_by_count": 1399
+      "cited_by_count": 1515
     },
     {
       "year": 2025,
       "works_count": 12,
       "oa_works_count": 9,
-      "cited_by_count": 1330
+      "cited_by_count": 1362
     },
     {
       "year": 2024,
       "works_count": 32,
       "oa_works_count": 24,
-      "cited_by_count": 1397
+      "cited_by_count": 1420
     },
     {
       "year": 2023,
       "works_count": 22,
       "oa_works_count": 14,
-      "cited_by_count": 1178
+      "cited_by_count": 1183
     },
     {
       "year": 2022,
       "works_count": 22,
       "oa_works_count": 11,
-      "cited_by_count": 1056
+      "cited_by_count": 1076
     },
     {
       "year": 2021,
       "works_count": 19,
       "oa_works_count": 14,
-      "cited_by_count": 855
+      "cited_by_count": 894
     },
     {
       "year": 2020,
       "works_count": 19,
-      "oa_works_count": 10,
-      "cited_by_count": 495
+      "oa_works_count": 9,
+      "cited_by_count": 497
     },
     {
       "year": 2019,
@@ -126,48 +130,54 @@
       "year": 2018,
       "works_count": 20,
       "oa_works_count": 9,
-      "cited_by_count": 191
+      "cited_by_count": 189
     },
     {
       "year": 2017,
       "works_count": 24,
       "oa_works_count": 7,
-      "cited_by_count": 116
+      "cited_by_count": 111
     },
     {
       "year": 2016,
       "works_count": 26,
       "oa_works_count": 3,
-      "cited_by_count": 34
+      "cited_by_count": 30
     },
     {
       "year": 2015,
       "works_count": 3,
       "oa_works_count": 2,
-      "cited_by_count": 13
+      "cited_by_count": 7
     },
     {
       "year": 2014,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 15
+      "cited_by_count": 10
     },
     {
       "year": 2013,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 14
+      "cited_by_count": 2
     },
     {
       "year": 2012,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 8
+      "cited_by_count": 1
+    },
+    {
+      "year": 2011,
+      "works_count": 17,
+      "oa_works_count": 17,
+      "cited_by_count": 0
     },
     {
       "year": 2010,
-      "works_count": 1,
-      "oa_works_count": 1,
+      "works_count": 8,
+      "oa_works_count": 8,
       "cited_by_count": 0
     }
   ],
@@ -175,7 +185,7 @@
     {
       "role": "institution",
       "id": "https://openalex.org/I4210146911",
-      "works_count": 230
+      "works_count": 253
     }
   ],
   "topics": [
@@ -191,6 +201,24 @@
       "field": {
         "id": "https://openalex.org/fields/14",
         "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12722",
+      "display_name": "Innovation Policy and R&D",
+      "count": 23,
+      "score": 0.9980000257492065,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
       },
       "domain": {
         "id": "https://openalex.org/domains/2",
@@ -217,7 +245,7 @@
     },
     {
       "id": "https://openalex.org/T13151",
-      "display_name": "Corporate Strategy and Business Model Case Studies",
+      "display_name": "Business Strategy, Business Plans and Startups",
       "count": 23,
       "score": 0.9678000211715698,
       "subfield": {
@@ -236,11 +264,47 @@
     {
       "id": "https://openalex.org/T10003",
       "display_name": "Innovation and Knowledge Management",
-      "count": 17,
+      "count": 22,
       "score": 0.9848999977111816,
       "subfield": {
         "id": "https://openalex.org/subfields/1408",
         "display_name": "Strategy and Management"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13276",
+      "display_name": "University-Industry-Government Innovation Models",
+      "count": 17,
+      "score": 0.9916999936103821,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1405",
+        "display_name": "Management of Technology and Innovation"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T14185",
+      "display_name": "Research, Science, and Academia",
+      "count": 17,
+      "score": 0.6029999852180481,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1405",
+        "display_name": "Management of Technology and Innovation"
       },
       "field": {
         "id": "https://openalex.org/fields/14",
@@ -288,6 +352,24 @@
       }
     },
     {
+      "id": "https://openalex.org/T12851",
+      "display_name": "Firm Innovation and Growth",
+      "count": 13,
+      "score": 0.05700000002980232,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T10763",
       "display_name": "Digital Transformation in Industry",
       "count": 12,
@@ -324,24 +406,6 @@
       }
     },
     {
-      "id": "https://openalex.org/T14185",
-      "display_name": "Research, Science, and Academia",
-      "count": 11,
-      "score": 0.6029999852180481,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1405",
-        "display_name": "Management of Technology and Innovation"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T10178",
       "display_name": "Cancer survivorship and care",
       "count": 9,
@@ -363,7 +427,7 @@
       "id": "https://openalex.org/T11891",
       "display_name": "Big Data and Business Intelligence",
       "count": 9,
-      "score": 0.8295999765396118,
+      "score": 0.8823000192642212,
       "subfield": {
         "id": "https://openalex.org/subfields/1404",
         "display_name": "Management Information Systems"
@@ -432,17 +496,17 @@
       }
     },
     {
-      "id": "https://openalex.org/T13276",
-      "display_name": "University-Industry-Government Innovation Models",
+      "id": "https://openalex.org/T14143",
+      "display_name": "Economic and Technological Innovation",
       "count": 8,
-      "score": 0.9916999936103821,
+      "score": 1.0,
       "subfield": {
-        "id": "https://openalex.org/subfields/1405",
-        "display_name": "Management of Technology and Innovation"
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
       },
       "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
       },
       "domain": {
         "id": "https://openalex.org/domains/2",
@@ -483,24 +547,6 @@
       "domain": {
         "id": "https://openalex.org/domains/4",
         "display_name": "Health Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T14143",
-      "display_name": "Economic and Technological Innovation",
-      "count": 7,
-      "score": 1.0,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2002",
-        "display_name": "Economics and Econometrics"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/20",
-        "display_name": "Economics, Econometrics and Finance"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
       }
     },
     {
@@ -592,19 +638,20 @@
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
       }
-    },
+    }
+  ],
+  "topic_share": [
     {
-      "id": "https://openalex.org/T12376",
-      "display_name": "Corporate Management and Leadership",
-      "count": 6,
-      "score": 0.5727999806404114,
+      "id": "https://openalex.org/T12722",
+      "display_name": "Innovation Policy and R&D",
+      "value": 0.0004701,
       "subfield": {
-        "id": "https://openalex.org/subfields/1407",
-        "display_name": "Organizational Behavior and Human Resource Management"
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
       },
       "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
       },
       "domain": {
         "id": "https://openalex.org/domains/2",
@@ -612,29 +659,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T10028",
-      "display_name": "Topic Modeling",
-      "count": 5,
-      "score": 0.6776999831199646,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1702",
-        "display_name": "Artificial Intelligence"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
-    }
-  ],
-  "topic_share": [
-    {
       "id": "https://openalex.org/T11437",
       "display_name": "Digital Platforms and Economics",
-      "value": 0.0003666,
+      "value": 0.0003637,
       "subfield": {
         "id": "https://openalex.org/subfields/1408",
         "display_name": "Strategy and Management"
@@ -649,9 +676,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T13276",
+      "display_name": "University-Industry-Government Innovation Models",
+      "value": 0.0002979,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1405",
+        "display_name": "Management of Technology and Innovation"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T12885",
       "display_name": "Digital Innovation in Industries",
-      "value": 0.0002684,
+      "value": 0.0002641,
       "subfield": {
         "id": "https://openalex.org/subfields/1405",
         "display_name": "Management of Technology and Innovation"
@@ -668,7 +712,7 @@
     {
       "id": "https://openalex.org/T14389",
       "display_name": "Innovation, Technology, and Society",
-      "value": 0.0002526,
+      "value": 0.0002514,
       "subfield": {
         "id": "https://openalex.org/subfields/3312",
         "display_name": "Sociology and Political Science"
@@ -683,9 +727,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T12052",
+      "display_name": "Polish socio-economic development",
+      "value": 0.0002398,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T14143",
       "display_name": "Economic and Technological Innovation",
-      "value": 0.0002089,
+      "value": 0.0002348,
       "subfield": {
         "id": "https://openalex.org/subfields/2002",
         "display_name": "Economics and Econometrics"
@@ -701,8 +762,8 @@
     },
     {
       "id": "https://openalex.org/T14029",
-      "display_name": "Thoreau and American Literature",
-      "value": 0.0001847,
+      "display_name": "Health Information Privacy, Confidentiality and Data Protection",
+      "value": 0.0001921,
       "subfield": {
         "id": "https://openalex.org/subfields/3605",
         "display_name": "Health Information Management"
@@ -719,7 +780,7 @@
     {
       "id": "https://openalex.org/T14347",
       "display_name": "Big Data and Digital Economy",
-      "value": 0.0001673,
+      "value": 0.0001649,
       "subfield": {
         "id": "https://openalex.org/subfields/1710",
         "display_name": "Information Systems"
@@ -734,26 +795,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T12376",
-      "display_name": "Corporate Management and Leadership",
-      "value": 0.0001593,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1407",
-        "display_name": "Organizational Behavior and Human Resource Management"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/14",
-        "display_name": "Business, Management and Accounting"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T13975",
       "display_name": "Energy, Economy, and Technology Trends",
-      "value": 0.0001565,
+      "value": 0.0001545,
       "subfield": {
         "id": "https://openalex.org/subfields/2105",
         "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -770,7 +814,7 @@
     {
       "id": "https://openalex.org/T12392",
       "display_name": "Sharing Economy and Platforms",
-      "value": 0.0001555,
+      "value": 0.0001544,
       "subfield": {
         "id": "https://openalex.org/subfields/1406",
         "display_name": "Marketing"
@@ -787,7 +831,7 @@
     {
       "id": "https://openalex.org/T11114",
       "display_name": "Service and Product Innovation",
-      "value": 0.0001524,
+      "value": 0.0001517,
       "subfield": {
         "id": "https://openalex.org/subfields/1406",
         "display_name": "Marketing"
@@ -802,12 +846,12 @@
       }
     },
     {
-      "id": "https://openalex.org/T13276",
-      "display_name": "University-Industry-Government Innovation Models",
-      "value": 0.0001413,
+      "id": "https://openalex.org/T12376",
+      "display_name": "Corporate Management and Leadership",
+      "value": 0.0001301,
       "subfield": {
-        "id": "https://openalex.org/subfields/1405",
-        "display_name": "Management of Technology and Innovation"
+        "id": "https://openalex.org/subfields/1407",
+        "display_name": "Organizational Behavior and Human Resource Management"
       },
       "field": {
         "id": "https://openalex.org/fields/14",
@@ -820,8 +864,8 @@
     },
     {
       "id": "https://openalex.org/T14014",
-      "display_name": "Transportation Systems and Infrastructure",
-      "value": 0.0001303,
+      "display_name": "Technology Obsolescence and Equipment Renewal Management",
+      "value": 0.000129,
       "subfield": {
         "id": "https://openalex.org/subfields/1405",
         "display_name": "Management of Technology and Innovation"
@@ -836,9 +880,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T13389",
+      "display_name": "German Economic Analysis & Policies",
+      "value": 0.0001254,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T14336",
       "display_name": "Land Use and Management",
-      "value": 0.0001269,
+      "value": 0.0001246,
       "subfield": {
         "id": "https://openalex.org/subfields/3305",
         "display_name": "Geography, Planning and Development"
@@ -853,9 +914,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T13389",
-      "display_name": "German Economic Analysis & Policies",
-      "value": 0.0001268,
+      "id": "https://openalex.org/T12851",
+      "display_name": "Firm Innovation and Growth",
+      "value": 0.0001155,
       "subfield": {
         "id": "https://openalex.org/subfields/2002",
         "display_name": "Economics and Econometrics"
@@ -872,7 +933,7 @@
     {
       "id": "https://openalex.org/T11759",
       "display_name": "Occupational Therapy Practice and Research",
-      "value": 0.000116,
+      "value": 0.0001153,
       "subfield": {
         "id": "https://openalex.org/subfields/3609",
         "display_name": "Occupational Therapy"
@@ -887,26 +948,9 @@
       }
     },
     {
-      "id": "https://openalex.org/T14222",
-      "display_name": "Knowledge Management and Technology",
-      "value": 0.0001146,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1802",
-        "display_name": "Information Systems and Management"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/18",
-        "display_name": "Decision Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
       "id": "https://openalex.org/T11891",
       "display_name": "Big Data and Business Intelligence",
-      "value": 0.0001125,
+      "value": 0.0001113,
       "subfield": {
         "id": "https://openalex.org/subfields/1404",
         "display_name": "Management Information Systems"
@@ -923,7 +967,7 @@
     {
       "id": "https://openalex.org/T14345",
       "display_name": "Scientific Research and Philosophical Inquiry",
-      "value": 0.0001112,
+      "value": 0.0001098,
       "subfield": {
         "id": "https://openalex.org/subfields/1405",
         "display_name": "Management of Technology and Innovation"
@@ -939,8 +983,8 @@
     },
     {
       "id": "https://openalex.org/T13151",
-      "display_name": "Corporate Strategy and Business Model Case Studies",
-      "value": 0.0001068,
+      "display_name": "Business Strategy, Business Plans and Startups",
+      "value": 0.0001061,
       "subfield": {
         "id": "https://openalex.org/subfields/1408",
         "display_name": "Strategy and Management"
@@ -955,9 +999,26 @@
       }
     },
     {
+      "id": "https://openalex.org/T14467",
+      "display_name": "Public Administration, ICT, and Policy Development",
+      "value": 0.0001002,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2002",
+        "display_name": "Economics and Econometrics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/20",
+        "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
       "id": "https://openalex.org/T13064",
       "display_name": "Dutch Social and Cultural Studies",
-      "value": 9.28e-05,
+      "value": 9.25e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/3304",
         "display_name": "Education"
@@ -974,7 +1035,7 @@
     {
       "id": "https://openalex.org/T13642",
       "display_name": "Organizational Downsizing and Restructuring",
-      "value": 9.17e-05,
+      "value": 9.13e-05,
       "subfield": {
         "id": "https://openalex.org/subfields/1407",
         "display_name": "Organizational Behavior and Human Resource Management"
@@ -989,46 +1050,12 @@
       }
     },
     {
-      "id": "https://openalex.org/T13406",
-      "display_name": "Human Resources and Workforce",
-      "value": 8.96e-05,
+      "id": "https://openalex.org/T10003",
+      "display_name": "Innovation and Knowledge Management",
+      "value": 9.05e-05,
       "subfield": {
-        "id": "https://openalex.org/subfields/3305",
-        "display_name": "Geography, Planning and Development"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/33",
-        "display_name": "Social Sciences"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T13498",
-      "display_name": "Economic Development and Digital Transformation",
-      "value": 8.79e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/2000",
-        "display_name": "General Economics, Econometrics and Finance"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/20",
-        "display_name": "Economics, Econometrics and Finance"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/2",
-        "display_name": "Social Sciences"
-      }
-    },
-    {
-      "id": "https://openalex.org/T12786",
-      "display_name": "Innovation and Socioeconomic Development",
-      "value": 8.6e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1403",
-        "display_name": "Business and International Management"
+        "id": "https://openalex.org/subfields/1408",
+        "display_name": "Strategy and Management"
       },
       "field": {
         "id": "https://openalex.org/fields/14",
@@ -1038,23 +1065,6 @@
         "id": "https://openalex.org/domains/2",
         "display_name": "Social Sciences"
       }
-    },
-    {
-      "id": "https://openalex.org/T13083",
-      "display_name": "Advanced Text Analysis Techniques",
-      "value": 8.09e-05,
-      "subfield": {
-        "id": "https://openalex.org/subfields/1702",
-        "display_name": "Artificial Intelligence"
-      },
-      "field": {
-        "id": "https://openalex.org/fields/17",
-        "display_name": "Computer Science"
-      },
-      "domain": {
-        "id": "https://openalex.org/domains/3",
-        "display_name": "Physical Sciences"
-      }
     }
   ],
   "is_super_system": false,
@@ -1062,6 +1072,6 @@
   "works_api_url": "https://api.openalex.org/works?filter=institutions.id:I4210146911",
   "awards_count": 1,
   "awards_api_url": "https://api.openalex.org/awards?filter=institution_awarded.id:I4210146911",
-  "updated_date": "2026-12-15T18:20:52",
+  "updated_date": "2026-12-31T18:21:40",
   "created_date": "2022-02-02T04:48:36"
 }
